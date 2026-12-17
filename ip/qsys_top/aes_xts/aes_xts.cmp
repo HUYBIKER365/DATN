@@ -1,0 +1,18 @@
+	component aes_xts is
+		port (
+			clk       : in  std_logic                      := 'X';             -- clk
+			rst_n     : in  std_logic                      := 'X';             -- reset_n
+			valid_in  : in  std_logic                      := 'X';             -- valid
+			data_in   : in  std_logic_vector(127 downto 0) := (others => 'X'); -- data
+			ready_in  : out std_logic;                                         -- ready
+			valid_out : out std_logic;                                         -- valid
+			data_out  : out std_logic_vector(127 downto 0);                    -- data
+			ready_out : in  std_logic                      := 'X';             -- ready
+			address   : in  std_logic_vector(6 downto 0)   := (others => 'X'); -- address
+			read      : in  std_logic                      := 'X';             -- read
+			write     : in  std_logic                      := 'X';             -- write
+			writedata : in  std_logic_vector(31 downto 0)  := (others => 'X'); -- writedata
+			readdata  : out std_logic_vector(31 downto 0)                      -- readdata
+		);
+	end component aes_xts;
+

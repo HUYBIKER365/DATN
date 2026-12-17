@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preferences>
+ <debug showDebugMenu="0" />
+ <window width="1453" height="865" x="-7" y="-7" />
+ <systemtable filter="All Interfaces" />
+ <library
+   expandedCategories="Library/Basic Functions/Bridges and Adaptors/Avalon Streaming,Library,Library/Basic Functions/Bridges and Adaptors,Project,Library/Processors and Peripherals/Hard Processor Components,Library/Basic Functions/Bridges and Adaptors/Avalon Streaming Credit,Library/Basic Functions,Existing IP Variants,Library/DSP,Library/DSP/Video and Vision Processing,Library/Processors and Peripherals,Library/Basic Functions/Bridges and Adaptors/AXI Streaming" />
+ <sysinfo autosync="1" />
+ <generation path="" />
+</preferences>

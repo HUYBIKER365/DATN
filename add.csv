@@ -1,0 +1,8 @@
+,dma0.mm_read,dma1.mm_write,subsys_hps.hps2fpga,subsys_hps.lwhps2fpga
+dma0.csr,,,,0x0002_00a0 - 0x0002_00bf
+dma0.descriptor_slave,,,,0x0002_0060 - 0x0002_007f
+dma1.csr,,,,0x0002_0080 - 0x0002_009f
+dma1.descriptor_slave,,,,0x0002_0040 - 0x0002_005f
+lz4.avalon_slave_0,,,,0x0002_0000 - 0x0002_003f
+subsys_hps.f2sdram_adapter_axi4_sub,0x0000_0000_0000_0000 - 0x0000_0000_ffff_ffff,0x0000_0000_0000_0000 - 0x0000_0000_ffff_ffff,,
+subsys_periph.pb_cpu_0_s0,,,,0x0000_0000 - 0x0001_ffff

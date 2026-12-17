@@ -1,0 +1,83 @@
+set_global_assignment -entity "dma1" -library "dma1" -name IP_TOOL_NAME "QsysPrimePro"
+set_global_assignment -entity "dma1" -library "dma1" -name IP_TOOL_VERSION "26.1.1"
+set_global_assignment -entity "dma1" -library "dma1" -name IP_TOOL_ENV "QsysPrimePro"
+set_global_assignment -entity "dma1" -library "dma1" -name IP_TOOL_VENDOR_NAME "Altera"
+set_global_assignment -entity "dma1" -library "dma1" -name IP_TOP_LEVEL_COMPONENT_NAME "altera_msgdma"
+set_global_assignment -entity "dma1" -library "dma1" -name PRE_COMPILED_MODULE "ON"
+set_global_assignment -entity "dma1" -library "dma1" -name OCS_IP_FILE [file join $::quartus(qip_path) "../dma1.ip"]
+set_global_assignment -entity "dma1" -library "dma1" -name OCS_IP_TYPE "altera_msgdma"
+set_global_assignment -entity "dma1" -library "dma1" -name OCS_IP_VERSION "19.3.3"
+set_global_assignment -entity "dma1" -library "dma1" -name OCS_IP_HASH "xiw6sjy"
+set_global_assignment -library "dma1" -name SOPCINFO_FILE [file join $::quartus(qip_path) "dma1.sopcinfo"]
+set_global_assignment -entity "dma1" -library "dma1" -name SLD_INFO "QSYS_NAME dma1 HAS_SOPCINFO 1 GENERATION_ID 0"
+set_global_assignment -library "dma1" -name MISC_FILE [file join $::quartus(qip_path) "dma1.cmp"]
+set_global_assignment -library "dma1" -name SLD_FILE [file join $::quartus(qip_path) "dma1.regmap"]
+set_global_assignment -entity "dma1" -library "dma1" -name IP_TARGETED_DEVICE_FAMILY "Agilex 5"
+set_global_assignment -entity "dma1" -library "dma1" -name IP_GENERATED_DEVICE_FAMILY "{Agilex 5}"
+set_global_assignment -entity "dma1" -library "dma1" -name IP_QSYS_MODE "STANDALONE"
+set_global_assignment -name SYNTHESIS_ONLY_QIP ON
+set_global_assignment -library "dma1" -name MISC_FILE [file join $::quartus(qip_path) "../dma1.ip"]
+
+set_global_assignment -entity "dispatcher" -library "modular_sgdma_dispatcher_1922" -name IP_COMPONENT_NAME "ZGlzcGF0Y2hlcg=="
+set_global_assignment -entity "dispatcher" -library "modular_sgdma_dispatcher_1922" -name IP_COMPONENT_DISPLAY_NAME "TW9kdWxhciBTR0RNQSBEaXNwYXRjaGVyIElQ"
+set_global_assignment -entity "dispatcher" -library "modular_sgdma_dispatcher_1922" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "dispatcher" -library "modular_sgdma_dispatcher_1922" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "dispatcher" -library "modular_sgdma_dispatcher_1922" -name IP_COMPONENT_AUTHOR "QWx0ZXJh"
+set_global_assignment -entity "dispatcher" -library "modular_sgdma_dispatcher_1922" -name IP_COMPONENT_VERSION "MTkuMi4y"
+set_global_assignment -entity "dispatcher" -library "modular_sgdma_dispatcher_1922" -name IP_COMPONENT_DESCRIPTION "U0dETUEgc2NoZWR1bGluZyBibG9jaw=="
+set_global_assignment -entity "dispatcher" -library "modular_sgdma_dispatcher_1922" -name IP_COMPONENT_GROUP "QmFzaWMgRnVuY3Rpb25zL0RNQS9tU0dETUEgU3ViLWNvcmU="
+set_global_assignment -entity "dispatcher" -library "modular_sgdma_dispatcher_1922" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL2RvY3MvcHJvZ3JhbW1hYmxlLzY4MzEzMC9jdXJyZW50L21vZHVsYXItc2NhdHRlci1nYXRoZXItZG1hLWRpc3BhdGNoZXItY29yZS5odG1s"
+set_global_assignment -entity "dispatcher" -library "modular_sgdma_dispatcher_1922" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL2RvY3MvcHJvZ3JhbW1hYmxlLzY4MzEzMC9jdXJyZW50L21vZHVsYXItc2NhdHRlci1nYXRoZXItZG1hLWNvcmUtcmV2aXNpb24uaHRtbA=="
+set_global_assignment -entity "write_master" -library "dma_write_master_1921" -name IP_COMPONENT_NAME "d3JpdGVfbWFzdGVy"
+set_global_assignment -entity "write_master" -library "dma_write_master_1921" -name IP_COMPONENT_DISPLAY_NAME "V3JpdGUgTWFzdGVyIElQ"
+set_global_assignment -entity "write_master" -library "dma_write_master_1921" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "write_master" -library "dma_write_master_1921" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "write_master" -library "dma_write_master_1921" -name IP_COMPONENT_AUTHOR "QWx0ZXJh"
+set_global_assignment -entity "write_master" -library "dma_write_master_1921" -name IP_COMPONENT_VERSION "MTkuMi4x"
+set_global_assignment -entity "write_master" -library "dma_write_master_1921" -name IP_COMPONENT_DESCRIPTION "QSBtb2R1bGUgcmVzcG9uc2libGUgZm9yIHdyaXRpbmcgc3RyZWFtaW5nIGRhdGEgdG8gbWVtb3J5"
+set_global_assignment -entity "write_master" -library "dma_write_master_1921" -name IP_COMPONENT_GROUP "QmFzaWMgRnVuY3Rpb25zL0RNQS9tU0dETUEgU3ViLWNvcmU="
+set_global_assignment -entity "write_master" -library "dma_write_master_1921" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL2RvY3MvcHJvZ3JhbW1hYmxlLzY4MzEzMC9jdXJyZW50L21vZHVsYXItc2NhdHRlci1nYXRoZXItZG1hLXdyaXRlLW1hc3Rlci1jb3JlLmh0bWw="
+set_global_assignment -entity "write_master" -library "dma_write_master_1921" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL2RvY3MvcHJvZ3JhbW1hYmxlLzY4MzEzMC9jdXJyZW50L21vZHVsYXItc2NhdHRlci1nYXRoZXItZG1hLWNvcmUtcmV2aXNpb24uaHRtbA=="
+set_global_assignment -entity "dma1_altera_msgdma_1933_xiw6sjy" -library "altera_msgdma_1933" -name IP_COMPONENT_NAME "ZG1hMV9hbHRlcmFfbXNnZG1hXzE5MzNfeGl3NnNqeQ=="
+set_global_assignment -entity "dma1_altera_msgdma_1933_xiw6sjy" -library "altera_msgdma_1933" -name IP_COMPONENT_DISPLAY_NAME "TW9kdWxhciBTY2F0dGVyLUdhdGhlciBETUEgSVA="
+set_global_assignment -entity "dma1_altera_msgdma_1933_xiw6sjy" -library "altera_msgdma_1933" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "dma1_altera_msgdma_1933_xiw6sjy" -library "altera_msgdma_1933" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "dma1_altera_msgdma_1933_xiw6sjy" -library "altera_msgdma_1933" -name IP_COMPONENT_AUTHOR "QWx0ZXJh"
+set_global_assignment -entity "dma1_altera_msgdma_1933_xiw6sjy" -library "altera_msgdma_1933" -name IP_COMPONENT_VERSION "MTkuMy4z"
+set_global_assignment -entity "dma1_altera_msgdma_1933_xiw6sjy" -library "altera_msgdma_1933" -name IP_COMPONENT_DESCRIPTION "TW9kdWxhciBTR0RNQSB3aXRoIGNvbmZpZ3VyYXRpb24gbW9kZSBvZiBBdmFsb24tTU0gdG8gQXZhbG9uLU1NLCBBdmFsb24tTU0gdG8gQXZhbG9uLVNULCBvciBBdmFsb24tU1QgdG8gQXZhbG9uLU1NIGRhdGEgcGF0aHM="
+set_global_assignment -entity "dma1_altera_msgdma_1933_xiw6sjy" -library "altera_msgdma_1933" -name IP_COMPONENT_GROUP "QmFzaWMgRnVuY3Rpb25zL0RNQQ=="
+set_global_assignment -entity "dma1_altera_msgdma_1933_xiw6sjy" -library "altera_msgdma_1933" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL2RvY3MvcHJvZ3JhbW1hYmxlLzY4MzEzMC9jdXJyZW50L21vZHVsYXItc2NhdHRlci1nYXRoZXItZG1hLWNvcmUuaHRtbA=="
+set_global_assignment -entity "dma1_altera_msgdma_1933_xiw6sjy" -library "altera_msgdma_1933" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL2RvY3MvcHJvZ3JhbW1hYmxlLzY4MzEzMC9jdXJyZW50L21vZHVsYXItc2NhdHRlci1nYXRoZXItZG1hLWNvcmUtcmV2aXNpb24uaHRtbA=="
+set_global_assignment -entity "dma1" -library "dma1" -name IP_COMPONENT_NAME "ZG1hMQ=="
+set_global_assignment -entity "dma1" -library "dma1" -name IP_COMPONENT_DISPLAY_NAME "c3lzdGVt"
+set_global_assignment -entity "dma1" -library "dma1" -name IP_COMPONENT_REPORT_HIERARCHY "On"
+set_global_assignment -entity "dma1" -library "dma1" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "dma1" -library "dma1" -name IP_COMPONENT_AUTHOR "QWx0ZXJh"
+set_global_assignment -entity "dma1" -library "dma1" -name IP_COMPONENT_VERSION "MS4w"
+
+
+set_global_assignment -library "modular_sgdma_dispatcher_1922" -name VERILOG_FILE [file join $::quartus(qip_path) "modular_sgdma_dispatcher_1922/synth/dispatcher.v"]
+set_global_assignment -library "modular_sgdma_dispatcher_1922" -name VERILOG_FILE [file join $::quartus(qip_path) "modular_sgdma_dispatcher_1922/synth/descriptor_buffers.v"]
+set_global_assignment -library "modular_sgdma_dispatcher_1922" -name VERILOG_FILE [file join $::quartus(qip_path) "modular_sgdma_dispatcher_1922/synth/csr_block.v"]
+set_global_assignment -library "modular_sgdma_dispatcher_1922" -name VERILOG_FILE [file join $::quartus(qip_path) "modular_sgdma_dispatcher_1922/synth/response_block.v"]
+set_global_assignment -library "modular_sgdma_dispatcher_1922" -name VERILOG_FILE [file join $::quartus(qip_path) "modular_sgdma_dispatcher_1922/synth/fifo_with_byteenables.v"]
+set_global_assignment -library "modular_sgdma_dispatcher_1922" -name VERILOG_FILE [file join $::quartus(qip_path) "modular_sgdma_dispatcher_1922/synth/read_signal_breakout.v"]
+set_global_assignment -library "modular_sgdma_dispatcher_1922" -name VERILOG_FILE [file join $::quartus(qip_path) "modular_sgdma_dispatcher_1922/synth/write_signal_breakout.v"]
+set_global_assignment -library "dma_write_master_1921" -name VERILOG_FILE [file join $::quartus(qip_path) "dma_write_master_1921/synth/write_master.v"]
+set_global_assignment -library "dma_write_master_1921" -name VERILOG_FILE [file join $::quartus(qip_path) "dma_write_master_1921/synth/byte_enable_generator.v"]
+set_global_assignment -library "dma_write_master_1921" -name VERILOG_FILE [file join $::quartus(qip_path) "dma_write_master_1921/synth/ST_to_MM_Adapter.v"]
+set_global_assignment -library "dma_write_master_1921" -name VERILOG_FILE [file join $::quartus(qip_path) "dma_write_master_1921/synth/write_burst_control.v"]
+set_global_assignment -library "altera_msgdma_1933" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_msgdma_1933/synth/dma1_altera_msgdma_1933_xiw6sjy.v"]
+set_global_assignment -library "dma1" -name VERILOG_FILE [file join $::quartus(qip_path) "synth/dma1.v"]
+
+
+set_global_assignment -entity "dma1_altera_msgdma_1933_xiw6sjy" -library "altera_msgdma_1933" -name IP_TOOL_NAME "altera_msgdma"
+set_global_assignment -entity "dma1_altera_msgdma_1933_xiw6sjy" -library "altera_msgdma_1933" -name IP_TOOL_VERSION "19.3.3"
+set_global_assignment -entity "dma1_altera_msgdma_1933_xiw6sjy" -library "altera_msgdma_1933" -name IP_TOOL_ENV "QsysPrimePro"
+set_global_assignment -entity "write_master" -library "dma_write_master_1921" -name IP_TOOL_NAME "dma_write_master"
+set_global_assignment -entity "write_master" -library "dma_write_master_1921" -name IP_TOOL_VERSION "19.2.1"
+set_global_assignment -entity "write_master" -library "dma_write_master_1921" -name IP_TOOL_ENV "QsysPrimePro"
+set_global_assignment -entity "dispatcher" -library "modular_sgdma_dispatcher_1922" -name IP_TOOL_NAME "modular_sgdma_dispatcher"
+set_global_assignment -entity "dispatcher" -library "modular_sgdma_dispatcher_1922" -name IP_TOOL_VERSION "19.2.2"
+set_global_assignment -entity "dispatcher" -library "modular_sgdma_dispatcher_1922" -name IP_TOOL_ENV "QsysPrimePro"
+

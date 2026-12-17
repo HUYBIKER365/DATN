@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ip name="altera_ace5lite_cache_coherency_translator">
+ <timestamp>2026-08-16T23:40:45.912906800</timestamp>
+ <file>ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0.ip</file>
+ <old_version>2.1.1</old_version>
+ <new_version>2.1.5</new_version>
+</ip>

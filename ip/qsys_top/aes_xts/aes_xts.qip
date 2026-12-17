@@ -1,0 +1,43 @@
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_TOOL_NAME "QsysPrimePro"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_TOOL_VERSION "26.1"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_TOOL_ENV "QsysPrimePro"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_TOOL_VENDOR_NAME "Altera Corporation"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_TOP_LEVEL_COMPONENT_NAME "aes_xts"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name PRE_COMPILED_MODULE "ON"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name OCS_IP_FILE [file join $::quartus(qip_path) "../aes_xts.ip"]
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name OCS_IP_TYPE "aes_xts"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name OCS_IP_VERSION "1.0"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name OCS_IP_HASH "njvflmi"
+set_global_assignment -library "aes_xts" -name SOPCINFO_FILE [file join $::quartus(qip_path) "aes_xts.sopcinfo"]
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name SLD_INFO "QSYS_NAME aes_xts HAS_SOPCINFO 1 GENERATION_ID 0"
+set_global_assignment -library "aes_xts" -name MISC_FILE [file join $::quartus(qip_path) "aes_xts.cmp"]
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_TARGETED_DEVICE_FAMILY "Agilex 5"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_GENERATED_DEVICE_FAMILY "{Agilex 5}"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_QSYS_MODE "STANDALONE"
+set_global_assignment -name SYNTHESIS_ONLY_QIP ON
+set_global_assignment -library "aes_xts" -name MISC_FILE [file join $::quartus(qip_path) "../aes_xts.ip"]
+
+set_global_assignment -entity "aes_xts_top_module" -library "aes_xts_10" -name IP_COMPONENT_NAME "YWVzX3h0c190b3BfbW9kdWxl"
+set_global_assignment -entity "aes_xts_top_module" -library "aes_xts_10" -name IP_COMPONENT_DISPLAY_NAME "QUVTX1hUUw=="
+set_global_assignment -entity "aes_xts_top_module" -library "aes_xts_10" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "aes_xts_top_module" -library "aes_xts_10" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "aes_xts_top_module" -library "aes_xts_10" -name IP_COMPONENT_VERSION "MS4w"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_COMPONENT_NAME "YWVzX3h0cw=="
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_COMPONENT_DISPLAY_NAME "c3lzdGVt"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_COMPONENT_REPORT_HIERARCHY "On"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_COMPONENT_AUTHOR "QWx0ZXJhIENvcnBvcmF0aW9u"
+set_global_assignment -entity "aes_xts" -library "aes_xts" -name IP_COMPONENT_VERSION "MS4w"
+
+
+set_global_assignment -library "aes_xts_10" -name SOURCE_FILE [file join $::quartus(qip_path) "aes_xts_10/synth/aes_inv_sbox.hex"]
+set_global_assignment -library "aes_xts_10" -name VERILOG_FILE [file join $::quartus(qip_path) "aes_xts_10/synth/aes_pipeline_cores.v"]
+set_global_assignment -library "aes_xts_10" -name VERILOG_FILE [file join $::quartus(qip_path) "aes_xts_10/synth/aes_round_transforms.v"]
+set_global_assignment -library "aes_xts_10" -name SOURCE_FILE [file join $::quartus(qip_path) "aes_xts_10/synth/aes_sbox.hex"]
+set_global_assignment -library "aes_xts_10" -name VERILOG_FILE [file join $::quartus(qip_path) "aes_xts_10/synth/aes_sbox_m20k.v"]
+set_global_assignment -library "aes_xts_10" -name VERILOG_FILE [file join $::quartus(qip_path) "aes_xts_10/synth/aes_setup_engine.v"]
+set_global_assignment -library "aes_xts_10" -name VERILOG_FILE [file join $::quartus(qip_path) "aes_xts_10/synth/aes_xts_top_module.v"]
+set_global_assignment -library "aes_xts_10" -name VERILOG_FILE [file join $::quartus(qip_path) "aes_xts_10/synth/auth_fifo.v"]
+set_global_assignment -library "aes_xts_10" -name VERILOG_FILE [file join $::quartus(qip_path) "aes_xts_10/synth/ghash_core.v"]
+set_global_assignment -library "aes_xts" -name VERILOG_FILE [file join $::quartus(qip_path) "synth/aes_xts.v"]
+

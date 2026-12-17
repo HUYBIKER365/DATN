@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preferences>
+ <debug showDebugMenu="0" />
+ <window width="1453" height="865" x="-7" y="-7" />
+ <systemtable
+   filter="All Interfaces"
+   showAvalonDomains="1"
+   showClockDomains="0"
+   showResetDomains="0" />
+ <library
+   expandedCategories="Library/Interconnect,Project/Systems,Library,Existing IP Variants,Existing IP Variants/C:,Library/University Program,Project,Library/Verification" />
+ <sysinfo autosync="1" />
+ <generation path="" />
+</preferences>

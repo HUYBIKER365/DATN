@@ -1,0 +1,9 @@
+Synthesis Status : Successful - Sun Dec  6 01:21:21 2026
+Revision Name : golden_top
+Top-level Entity Name : golden_top
+Family : Agilex 5
+Quartus Prime Version : 26.1.1 Build 130 08/06/2026 SC Pro Edition
+Device : A5EB013BB23BE4SCS
+Logic utilization estimate (in ALMs) : 4,570 / 46,800 ( 10 % )
+Total dedicated logic registers : 7694
+Estimated DSP Blocks Post-Merging : 0

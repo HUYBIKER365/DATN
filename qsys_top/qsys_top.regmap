@@ -1,0 +1,956 @@
+<?xml version="1.0"?>
+<device xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" schemaVersion="1.0" xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_0.xsd">
+<name>qsys_top</name>
+<peripherals>
+<peripheral>
+      <name>qsys_top_subsys_periph_sysid_control_slave_altera_avalon_sysid</name><baseAddress>0x00000000</baseAddress> 
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>8</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>     
+         <name>ID</name>  
+         <displayName>System ID</displayName>
+            <description>A unique 32-bit value that is based on the contents of the QSys system. The id is similar to a check-sum value; QSys systems with different components, different configuration options, or both, produce different id values.</description>
+         <addressOffset>0x0</addressOffset>
+         <size>32</size>
+         <access>read-only</access>
+         <resetValue>${sysid_id_value}</resetValue>
+         <resetMask>0xffffffff</resetMask> 
+         <fields>
+           <field><name>id</name>
+            <bitOffset>0x0</bitOffset>
+            <bitWidth>32</bitWidth>
+            <access>read-only</access>
+        </field>
+       </fields>
+     </register> 
+        <register>
+         <name>TIMESTAMP</name>  
+         <displayName>Time stamp</displayName>
+         <description>A unique 32-bit value that is based on the system generation time. The value is equivalent to the number of seconds after Jan. 1, 1970.</description>
+         <addressOffset>0x4</addressOffset>
+         <size>32</size>
+         <access>read-only</access>
+         <resetValue>${sysid_timestamp_value}</resetValue>
+         <resetMask>0xffffffff</resetMask> 
+         <fields>
+           <field><name>timestamp</name>
+            <bitOffset>0x0</bitOffset>
+            <bitWidth>32</bitWidth>
+            <access>read-only</access>
+        </field>
+       </fields>
+     </register>            
+    </registers>
+   </peripheral>
+  <peripheral>
+   		<name>qsys_top_dma1_csr_msgdma_dispatcher_csr</name>
+   		<version>1.0</version>
+   		<description>msgdma_dispatcher_csr</description>
+   		<baseAddress>0x0</baseAddress> 
+   		<addressBlock>
+   			<offset>0x0</offset>
+   			<size>32</size>
+   			<usage>registers</usage>
+   		</addressBlock>
+   		<registers>	
+   			<register>
+   				<name>dispatcher_status</name>
+   				<displayName>Status Register</displayName>
+   				<description>Status Register</description>
+   				<addressOffset>0x0</addressOffset>
+   				<size>32</size>
+   				<access>read-write</access>
+   				<resetValue>0x0000000a</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>busy</name>
+   						<description>Set when the dispatcher still has commands buffered or one of the hosts is still transferring data.</description>
+   						<lsb>0</lsb>
+   						<msb>0</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>descriptor_buffer_empty</name>
+   						<description>Set when both the read and write command buffers are empty.</description>
+   						<lsb>1</lsb>
+   						<msb>1</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>descriptor_buffer_full</name>
+   						<description>Set when either the read or write command buffers are full.</description>
+   						<lsb>2</lsb>
+   						<msb>2</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>response_buffer_empty</name>
+   						<description>Set when the response buffer is empty.</description>
+   						<lsb>3</lsb>
+   						<msb>3</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>response_buffer_full</name>
+   						<description>Set when the response buffer is full.</description>
+   						<lsb>4</lsb>
+   						<msb>4</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>stopped</name>
+   						<description>Set when mSGDMA is programmed to stop manually, or when the dispatcher is programmed to stop on errors or early termination.</description>
+   						<lsb>5</lsb>
+   						<msb>5</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>resetting</name>
+   						<description>Set when mSGDMA is in the middle of a reset cycle.</description>
+   						<lsb>6</lsb>
+   						<msb>6</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>stopped_on_error</name>
+   						<description>Set when the dispatcher is programmed to stop on errors and when an error beat enters the write host sink port.</description>
+   						<lsb>7</lsb>
+   						<msb>7</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>stopped_on_early_termination</name>
+   						<description>Set when the dispatcher is programmed to stop on early termination and when an early termination packet transfer is received by the write host.</description>
+   						<lsb>8</lsb>
+   						<msb>8</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>irq</name>
+   						<description>Set when interrupt condition occurs.</description>
+   						<lsb>9</lsb>
+   						<msb>9</msb>
+   						<access>read-write</access>
+   						<modifiedWriteValues>oneToClear</modifiedWriteValues>
+   					</field>
+   					<field>
+   						<name>reserved</name>
+   						<description>Reserved</description>
+   						<lsb>10</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_control</name>
+   				<displayName>Control Register</displayName>
+   				<description>Control Register</description>
+   				<addressOffset>0x4</addressOffset>
+   				<size>32</size>
+   				<access>read-write</access>
+   				<resetValue>0x00000000</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>stop_dispatcher</name>
+   						<description>Set this bit to stop the mSGDMA in the middle of a transaction.</description>
+   						<lsb>0</lsb>
+   						<msb>0</msb>
+   						<access>read-write</access>
+   					</field>
+   					<field>
+   						<name>reset_dispatcher</name>
+   						<description>Set this bit to reset the registers and FIFOs of the dispatcher and host modules.</description>
+   						<lsb>1</lsb>
+   						<msb>1</msb>
+   						<access>read-write</access>
+   					</field>
+   					<field>
+   						<name>stop_on_error</name>
+   						<description>Set this bit to stop the mSGDMA from issuing more read/write commands to the host modules if an error enters the write host module sink port.</description>
+   						<lsb>2</lsb>
+   						<msb>2</msb>
+   						<access>read-write</access>
+   					</field>
+   					<field>
+   						<name>stop_on_early_termination</name>
+   						<description>Set this bit to stop the mSGDMA from issuing more read/write commands to the host modules if an early termination packet is received by write host.</description>
+   						<lsb>3</lsb>
+   						<msb>3</msb>
+   						<access>read-write</access>
+   					</field>
+   					<field>
+   						<name>global_interrupt_enable_mask</name>
+   						<description>Set this bit to allow interrupts to propagate to the interrupt sender port.</description>
+   						<lsb>4</lsb>
+   						<msb>4</msb>
+   						<access>read-write</access>
+   					</field>
+   					<field>
+   						<name>stop_descriptors</name>
+   						<description>Set this bit to stop the mSGDMA dispatcher from issuing more descriptors to the read or write hosts.</description>
+   						<lsb>5</lsb>
+   						<msb>5</msb>
+   						<access>read-write</access>
+   					</field>
+   					<field>
+   						<name>reserved</name>
+   						<description>Reserved</description>
+   						<lsb>6</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_read_write_fill_level</name>
+   				<displayName>Read and Write Fill Level Register</displayName>
+   				<description>Read and Write Fill Level Register</description>
+   				<addressOffset>0x8</addressOffset>
+   				<size>32</size>
+   				<access>read-only</access>
+   				<resetValue>0x00000000</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>read_fill_level</name>
+   						<description>Indicates the number of valid descriptor entries in the read command fifo that are yet to be executed.</description>
+   						<lsb>0</lsb>
+   						<msb>15</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>write_fill_level</name>
+   						<description>Indicates the number of valid descriptor entries in the write command fifo that are yet to be executed.</description>
+   						<lsb>16</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_response_fill_level</name>
+   				<displayName>Response Fill Level Register</displayName>
+   				<description>Response Fill Level Register</description>
+   				<addressOffset>0xc</addressOffset>
+   				<size>32</size>
+   				<access>read-only</access>
+   				<resetValue>0x00000000</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>response_fill_level</name>
+   						<description>Indicates number of valid response entries in the response fifo that are yet to be retrieved. If the Response Port is disabled, this field output is 0.</description>
+   						<lsb>0</lsb>
+   						<msb>15</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>reserved</name>
+   						<description>Reserved</description>
+   						<lsb>16</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_sequence_number</name>
+   				<displayName>Sequence Number Register</displayName>
+   				<description>Sequence Number Register</description>
+   				<addressOffset>0x10</addressOffset>
+   				<size>32</size>
+   				<access>read-only</access>
+   				<resetValue>0x00000000</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>read_sequence_number</name>
+   						<description>Indicates the sequence number of the next descriptor for the read host to operate on. If the transfer mode is Streaming to Memory-Mapped, this field output is 0. This field is applicable only when Extended Feature Support parameter is enabled.</description>
+   						<lsb>0</lsb>
+   						<msb>15</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>write_sequence_number</name>
+   						<description>Indicates the sequence number of the next descriptor for the write host to operate on. If the transfer mode is Memory-Mapped to Streaming, this field output is 0. This field is applicable only when Extended Feature Support parameter is enabled.</description>
+   						<lsb>16</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_comp_config_1</name>
+   				<displayName>Component Configuration 1 Register</displayName>
+   				<description>Component Configuration 1 Register</description>
+   				<addressOffset>0x14</addressOffset>
+   				<size>32</size>
+   				<access>read-only</access>
+   				<resetValue>0x00708878</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>burst_enable</name>
+   						<description>The build time configured burst transfer mode.</description>
+   						<lsb>0</lsb>
+   						<msb>0</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>burst_wrapping_support</name>
+   						<description>The build time configured burst wrapping support.</description>
+   						<lsb>1</lsb>
+   						<msb>1</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>channel_enable</name>
+   						<description>The build time configured channel support in data streaming interface.</description>
+   						<lsb>2</lsb>
+   						<msb>2</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>channel_width</name>
+   						<description>The build time configured number of channel used in data streaming interface.</description>
+   						<lsb>3</lsb>
+   						<msb>5</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>data_fifo_depth</name>
+   						<description>The build time configured depth of internal data path fifo.</description>
+   						<lsb>6</lsb>
+   						<msb>9</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>data_width</name>
+   						<description>The build time configured width of data path.</description>
+   						<lsb>10</lsb>
+   						<msb>12</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>descriptor_fifo_depth</name>
+   						<description>The build time configured depth of descriptor fifo.</description>
+   						<lsb>13</lsb>
+   						<msb>15</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>dma_mode</name>
+   						<description>The build time configured dma transfer mode.</description>
+   						<lsb>16</lsb>
+   						<msb>17</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>enhanced_features</name>
+   						<description>The build time configured extended features support.</description>
+   						<lsb>18</lsb>
+   						<msb>18</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>error_enable</name>
+   						<description>The build time configured error support in data streaming interface.</description>
+   						<lsb>19</lsb>
+   						<msb>19</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>error_width</name>
+   						<description>The build time configured number of error lines in data streaming interface.</description>
+   						<lsb>20</lsb>
+   						<msb>22</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>max_burst_count</name>
+   						<description>The build time configured maximum burst count.</description>
+   						<lsb>23</lsb>
+   						<msb>26</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>max_byte</name>
+   						<description>The build time configured maximum transfer length.</description>
+   						<lsb>27</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_comp_config_2</name>
+   				<displayName>Component Configuration 2 Register</displayName>
+   				<description>Component Configuration 2 Register</description>
+   				<addressOffset>0x18</addressOffset>
+   				<size>32</size>
+   				<access>read-only</access>
+   				<resetValue>0x00300000</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>stride_enable</name>
+   						<description>The build time configured stride addressing support.</description>
+   						<lsb>0</lsb>
+   						<msb>0</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>max_stride</name>
+   						<description>The build time configured maximum stride count.</description>
+   						<lsb>1</lsb>
+   						<msb>15</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>packet_enable</name>
+   						<description>The build time configured packet transfer mode.</description>
+   						<lsb>16</lsb>
+   						<msb>16</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>prefetcher_enable</name>
+   						<description>The build time configured pre-fetching mode.</description>
+   						<lsb>17</lsb>
+   						<msb>17</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>programmable_burst_enable</name>
+   						<description>The build time configured dynamic burst programming support.</description>
+   						<lsb>18</lsb>
+   						<msb>18</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>response_port</name>
+   						<description>The build time configured response port and its port interface type.</description>
+   						<lsb>19</lsb>
+   						<msb>20</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>transfer_type</name>
+   						<description>The build time configured transaction type.</description>
+   						<lsb>21</lsb>
+   						<msb>22</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>sideband_information</name>
+   						<description>The build time configured sideband support in response port.</description>
+   						<lsb>23</lsb>
+   						<msb>23</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>reserved</name>
+   						<description>Reserved</description>
+   						<lsb>24</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_comp_spec</name>
+   				<displayName>Component Specification Register</displayName>
+   				<description>Component Specification Register</description>
+   				<addressOffset>0x1c</addressOffset>
+   				<size>32</size>
+   				<access>read-only</access>
+   				<resetValue>0x0000da01</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>comp_version</name>
+   						<description>Specifies component version number.</description>
+   						<lsb>0</lsb>
+   						<msb>7</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>comp_type</name>
+   						<description>Specifies component type number.</description>
+   						<lsb>8</lsb>
+   						<msb>15</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>reserved</name>
+   						<description>Reserved</description>
+   						<lsb>16</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   		</registers>
+   	</peripheral>
+   <peripheral>
+   		<name>qsys_top_dma0_csr_msgdma_dispatcher_csr</name>
+   		<version>1.0</version>
+   		<description>msgdma_dispatcher_csr</description>
+   		<baseAddress>0x0</baseAddress> 
+   		<addressBlock>
+   			<offset>0x0</offset>
+   			<size>32</size>
+   			<usage>registers</usage>
+   		</addressBlock>
+   		<registers>	
+   			<register>
+   				<name>dispatcher_status</name>
+   				<displayName>Status Register</displayName>
+   				<description>Status Register</description>
+   				<addressOffset>0x0</addressOffset>
+   				<size>32</size>
+   				<access>read-write</access>
+   				<resetValue>0x0000000a</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>busy</name>
+   						<description>Set when the dispatcher still has commands buffered or one of the hosts is still transferring data.</description>
+   						<lsb>0</lsb>
+   						<msb>0</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>descriptor_buffer_empty</name>
+   						<description>Set when both the read and write command buffers are empty.</description>
+   						<lsb>1</lsb>
+   						<msb>1</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>descriptor_buffer_full</name>
+   						<description>Set when either the read or write command buffers are full.</description>
+   						<lsb>2</lsb>
+   						<msb>2</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>response_buffer_empty</name>
+   						<description>Set when the response buffer is empty.</description>
+   						<lsb>3</lsb>
+   						<msb>3</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>response_buffer_full</name>
+   						<description>Set when the response buffer is full.</description>
+   						<lsb>4</lsb>
+   						<msb>4</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>stopped</name>
+   						<description>Set when mSGDMA is programmed to stop manually, or when the dispatcher is programmed to stop on errors or early termination.</description>
+   						<lsb>5</lsb>
+   						<msb>5</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>resetting</name>
+   						<description>Set when mSGDMA is in the middle of a reset cycle.</description>
+   						<lsb>6</lsb>
+   						<msb>6</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>stopped_on_error</name>
+   						<description>Set when the dispatcher is programmed to stop on errors and when an error beat enters the write host sink port.</description>
+   						<lsb>7</lsb>
+   						<msb>7</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>stopped_on_early_termination</name>
+   						<description>Set when the dispatcher is programmed to stop on early termination and when an early termination packet transfer is received by the write host.</description>
+   						<lsb>8</lsb>
+   						<msb>8</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>irq</name>
+   						<description>Set when interrupt condition occurs.</description>
+   						<lsb>9</lsb>
+   						<msb>9</msb>
+   						<access>read-write</access>
+   						<modifiedWriteValues>oneToClear</modifiedWriteValues>
+   					</field>
+   					<field>
+   						<name>reserved</name>
+   						<description>Reserved</description>
+   						<lsb>10</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_control</name>
+   				<displayName>Control Register</displayName>
+   				<description>Control Register</description>
+   				<addressOffset>0x4</addressOffset>
+   				<size>32</size>
+   				<access>read-write</access>
+   				<resetValue>0x00000000</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>stop_dispatcher</name>
+   						<description>Set this bit to stop the mSGDMA in the middle of a transaction.</description>
+   						<lsb>0</lsb>
+   						<msb>0</msb>
+   						<access>read-write</access>
+   					</field>
+   					<field>
+   						<name>reset_dispatcher</name>
+   						<description>Set this bit to reset the registers and FIFOs of the dispatcher and host modules.</description>
+   						<lsb>1</lsb>
+   						<msb>1</msb>
+   						<access>read-write</access>
+   					</field>
+   					<field>
+   						<name>stop_on_error</name>
+   						<description>Set this bit to stop the mSGDMA from issuing more read/write commands to the host modules if an error enters the write host module sink port.</description>
+   						<lsb>2</lsb>
+   						<msb>2</msb>
+   						<access>read-write</access>
+   					</field>
+   					<field>
+   						<name>stop_on_early_termination</name>
+   						<description>Set this bit to stop the mSGDMA from issuing more read/write commands to the host modules if an early termination packet is received by write host.</description>
+   						<lsb>3</lsb>
+   						<msb>3</msb>
+   						<access>read-write</access>
+   					</field>
+   					<field>
+   						<name>global_interrupt_enable_mask</name>
+   						<description>Set this bit to allow interrupts to propagate to the interrupt sender port.</description>
+   						<lsb>4</lsb>
+   						<msb>4</msb>
+   						<access>read-write</access>
+   					</field>
+   					<field>
+   						<name>stop_descriptors</name>
+   						<description>Set this bit to stop the mSGDMA dispatcher from issuing more descriptors to the read or write hosts.</description>
+   						<lsb>5</lsb>
+   						<msb>5</msb>
+   						<access>read-write</access>
+   					</field>
+   					<field>
+   						<name>reserved</name>
+   						<description>Reserved</description>
+   						<lsb>6</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_read_write_fill_level</name>
+   				<displayName>Read and Write Fill Level Register</displayName>
+   				<description>Read and Write Fill Level Register</description>
+   				<addressOffset>0x8</addressOffset>
+   				<size>32</size>
+   				<access>read-only</access>
+   				<resetValue>0x00000000</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>read_fill_level</name>
+   						<description>Indicates the number of valid descriptor entries in the read command fifo that are yet to be executed.</description>
+   						<lsb>0</lsb>
+   						<msb>15</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>write_fill_level</name>
+   						<description>Indicates the number of valid descriptor entries in the write command fifo that are yet to be executed.</description>
+   						<lsb>16</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_response_fill_level</name>
+   				<displayName>Response Fill Level Register</displayName>
+   				<description>Response Fill Level Register</description>
+   				<addressOffset>0xc</addressOffset>
+   				<size>32</size>
+   				<access>read-only</access>
+   				<resetValue>0x00000000</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>response_fill_level</name>
+   						<description>Indicates number of valid response entries in the response fifo that are yet to be retrieved. If the Response Port is disabled, this field output is 0.</description>
+   						<lsb>0</lsb>
+   						<msb>15</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>reserved</name>
+   						<description>Reserved</description>
+   						<lsb>16</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_sequence_number</name>
+   				<displayName>Sequence Number Register</displayName>
+   				<description>Sequence Number Register</description>
+   				<addressOffset>0x10</addressOffset>
+   				<size>32</size>
+   				<access>read-only</access>
+   				<resetValue>0x00000000</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>read_sequence_number</name>
+   						<description>Indicates the sequence number of the next descriptor for the read host to operate on. If the transfer mode is Streaming to Memory-Mapped, this field output is 0. This field is applicable only when Extended Feature Support parameter is enabled.</description>
+   						<lsb>0</lsb>
+   						<msb>15</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>write_sequence_number</name>
+   						<description>Indicates the sequence number of the next descriptor for the write host to operate on. If the transfer mode is Memory-Mapped to Streaming, this field output is 0. This field is applicable only when Extended Feature Support parameter is enabled.</description>
+   						<lsb>16</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_comp_config_1</name>
+   				<displayName>Component Configuration 1 Register</displayName>
+   				<description>Component Configuration 1 Register</description>
+   				<addressOffset>0x14</addressOffset>
+   				<size>32</size>
+   				<access>read-only</access>
+   				<resetValue>0x00708878</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>burst_enable</name>
+   						<description>The build time configured burst transfer mode.</description>
+   						<lsb>0</lsb>
+   						<msb>0</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>burst_wrapping_support</name>
+   						<description>The build time configured burst wrapping support.</description>
+   						<lsb>1</lsb>
+   						<msb>1</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>channel_enable</name>
+   						<description>The build time configured channel support in data streaming interface.</description>
+   						<lsb>2</lsb>
+   						<msb>2</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>channel_width</name>
+   						<description>The build time configured number of channel used in data streaming interface.</description>
+   						<lsb>3</lsb>
+   						<msb>5</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>data_fifo_depth</name>
+   						<description>The build time configured depth of internal data path fifo.</description>
+   						<lsb>6</lsb>
+   						<msb>9</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>data_width</name>
+   						<description>The build time configured width of data path.</description>
+   						<lsb>10</lsb>
+   						<msb>12</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>descriptor_fifo_depth</name>
+   						<description>The build time configured depth of descriptor fifo.</description>
+   						<lsb>13</lsb>
+   						<msb>15</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>dma_mode</name>
+   						<description>The build time configured dma transfer mode.</description>
+   						<lsb>16</lsb>
+   						<msb>17</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>enhanced_features</name>
+   						<description>The build time configured extended features support.</description>
+   						<lsb>18</lsb>
+   						<msb>18</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>error_enable</name>
+   						<description>The build time configured error support in data streaming interface.</description>
+   						<lsb>19</lsb>
+   						<msb>19</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>error_width</name>
+   						<description>The build time configured number of error lines in data streaming interface.</description>
+   						<lsb>20</lsb>
+   						<msb>22</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>max_burst_count</name>
+   						<description>The build time configured maximum burst count.</description>
+   						<lsb>23</lsb>
+   						<msb>26</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>max_byte</name>
+   						<description>The build time configured maximum transfer length.</description>
+   						<lsb>27</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_comp_config_2</name>
+   				<displayName>Component Configuration 2 Register</displayName>
+   				<description>Component Configuration 2 Register</description>
+   				<addressOffset>0x18</addressOffset>
+   				<size>32</size>
+   				<access>read-only</access>
+   				<resetValue>0x00300000</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>stride_enable</name>
+   						<description>The build time configured stride addressing support.</description>
+   						<lsb>0</lsb>
+   						<msb>0</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>max_stride</name>
+   						<description>The build time configured maximum stride count.</description>
+   						<lsb>1</lsb>
+   						<msb>15</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>packet_enable</name>
+   						<description>The build time configured packet transfer mode.</description>
+   						<lsb>16</lsb>
+   						<msb>16</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>prefetcher_enable</name>
+   						<description>The build time configured pre-fetching mode.</description>
+   						<lsb>17</lsb>
+   						<msb>17</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>programmable_burst_enable</name>
+   						<description>The build time configured dynamic burst programming support.</description>
+   						<lsb>18</lsb>
+   						<msb>18</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>response_port</name>
+   						<description>The build time configured response port and its port interface type.</description>
+   						<lsb>19</lsb>
+   						<msb>20</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>transfer_type</name>
+   						<description>The build time configured transaction type.</description>
+   						<lsb>21</lsb>
+   						<msb>22</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>sideband_information</name>
+   						<description>The build time configured sideband support in response port.</description>
+   						<lsb>23</lsb>
+   						<msb>23</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>reserved</name>
+   						<description>Reserved</description>
+   						<lsb>24</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   			<register>
+   				<name>dispatcher_comp_spec</name>
+   				<displayName>Component Specification Register</displayName>
+   				<description>Component Specification Register</description>
+   				<addressOffset>0x1c</addressOffset>
+   				<size>32</size>
+   				<access>read-only</access>
+   				<resetValue>0x0000da01</resetValue>
+   				<resetMask>0xffffffff</resetMask>
+   				<fields>
+   					<field>
+   						<name>comp_version</name>
+   						<description>Specifies component version number.</description>
+   						<lsb>0</lsb>
+   						<msb>7</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>comp_type</name>
+   						<description>Specifies component type number.</description>
+   						<lsb>8</lsb>
+   						<msb>15</msb>
+   						<access>read-only</access>
+   					</field>
+   					<field>
+   						<name>reserved</name>
+   						<description>Reserved</description>
+   						<lsb>16</lsb>
+   						<msb>31</msb>
+   						<access>read-only</access>
+   					</field>
+   				</fields>
+   			</register>
+   		</registers>
+   	</peripheral>
+   </peripherals>
+</device>

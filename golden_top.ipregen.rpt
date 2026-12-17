@@ -1,0 +1,859 @@
+IP Upgrade report for golden_top
+Sun Aug 16 23:49:49 2026
+Quartus Prime Version 26.1.0 Build 110 03/26/2026 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. IP Upgrade Summary
+  3. Successfully Upgraded IP Components
+  4. IP Upgrade Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2026  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++---------------------------------------------------------------------------+
+; IP Upgrade Summary                                                        ;
++------------------------------+--------------------------------------------+
+; IP Components Upgrade Status ; Passed - Sun Aug 16 23:49:49 2026          ;
+; Quartus Prime Version        ; 26.1.0 Build 110 03/26/2026 SC Pro Edition ;
+; Revision Name                ; golden_top                                 ;
+; Top-level Entity Name        ; golden_top                                 ;
+; Family                       ; Agilex 5                                   ;
++------------------------------+--------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Successfully Upgraded IP Components                                                                                                                                                                                                                               ;
++------------------------------------------------+--------------------------------------------+---------+---------------------------------------------------------------+---------------------------------------------------------------+-----------------+---------+
+; Entity Name                                    ; Component Name                             ; Version ; Original Source File                                          ; Generation File Path                                          ; New Source File ; Message ;
++------------------------------------------------+--------------------------------------------+---------+---------------------------------------------------------------+---------------------------------------------------------------+-----------------+---------+
+; agilex_hps                                     ; intel_agilex_5_soc                         ; 9.0.0   ; hps_subsys/ip/hps_subsys/agilex_hps.ip                        ; hps_subsys/ip/hps_subsys/agilex_hps.ip                        ;                 ;         ;
+; sysid                                          ; altera_avalon_sysid_qsys                   ; 19.1.8  ; peripheral_subsys/ip/peripheral_subsys/sysid.ip               ; peripheral_subsys/ip/peripheral_subsys/sysid.ip               ;                 ;         ;
+; qsys_top_ace5lite_cache_coherency_translator_0 ; altera_ace5lite_cache_coherency_translator ; 2.1.1   ; ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0.ip ; ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0.ip ;                 ;         ;
+; emif_io96b_hps                                 ; emif_io96b_hps                             ; 4.0.0   ; hps_subsys/ip/qsys_top/emif_io96b_hps.ip                      ; hps_subsys/ip/qsys_top/emif_io96b_hps.ip                      ;                 ;         ;
+; ocm                                            ; intel_onchip_memory                        ; 1.4.10  ; ip/qsys_top/ocm.ip                                            ; ip/qsys_top/ocm.ip                                            ;                 ;         ;
+; pll                                            ; altera_iopll                               ; 20.0.0  ; ip/pll.ip                                                     ; ip/pll.ip                                                     ;                 ;         ;
+; peripheral_subsys                              ; QsysPrimePro                               ; 25.1.1  ; peripheral_subsys/peripheral_subsys.qsys                      ; peripheral_subsys/peripheral_subsys.qsys                      ;                 ;         ;
++------------------------------------------------+--------------------------------------------+---------+---------------------------------------------------------------+---------------------------------------------------------------+-----------------+---------+
+
+
++---------------------+
+; IP Upgrade Messages ;
++---------------------+
+Info (11902): Backing up file "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/hps_subsys/agilex_hps.ip" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/hps_subsys/agilex_hps.BAK.ip"
+Info (11902): Backing up file "hps_subsys/ip/hps_subsys/agilex_hps/synth/agilex_hps.v" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/hps_subsys/agilex_hps.BAK.v"
+Info (11902): Backing up file "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid.ip" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid.BAK.ip"
+Info (11902): Backing up file "peripheral_subsys/ip/peripheral_subsys/sysid/synth/sysid.v" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid.BAK.v"
+Info (11902): Backing up file "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0.ip" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0.BAK.ip"
+Info (11902): Backing up file "ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0/synth/qsys_top_ace5lite_cache_coherency_translator_0.v" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0.BAK.v"
+Info (11902): Backing up file "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps.ip" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps.BAK.ip"
+Info (11902): Backing up file "hps_subsys/ip/qsys_top/emif_io96b_hps/synth/emif_io96b_hps.v" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps.BAK.v"
+Info (11902): Backing up file "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/ocm.ip" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/ocm.BAK.ip"
+Info (11902): Backing up file "ip/qsys_top/ocm/synth/ocm.v" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/ocm.BAK.v"
+Info (11902): Backing up file "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/pll.ip" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/pll.BAK.ip"
+Info (11902): Backing up file "ip/pll/synth/pll.v" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/pll.BAK.v"
+Info (11902): Backing up file "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/peripheral_subsys.qsys" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/peripheral_subsys.BAK.qsys"
+Info (11902): Backing up file "peripheral_subsys/peripheral_subsys/synth/peripheral_subsys.v" to "C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/peripheral_subsys.BAK.v"
+Info (20325): ***************************************************************
+Info (20325): Quartus is a registered trademark of Altera Corporation in the
+Info (20325): US and other countries.  Portions of the Quartus Prime software
+Info (20325): code, and other portions of the code included in this download
+Info (20325): or on this DVD, are licensed to Altera Corporation and are the
+Info (20325): copyrighted property of third parties. For license details,
+Info (20325): refer to the Altera Software License Subscription Agreements
+Info (20325): on the Quartus Prime software download page.
+Info (20325): ***************************************************************
+Info (20325): 2026.08.16.23:43:29 Info: Batch generation will generate the listed files in this order: peripheral_subsys/peripheral_subsys.qsys, C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/hps_subsys/agilex_hps.ip, peripheral_subsys/ip/peripheral_subsys/sysid.ip, ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0.ip, hps_subsys/ip/qsys_top/emif_io96b_hps.ip, ip/qsys_top/ocm.ip, ip/pll.ip
+Info (20325): 2026.08.16.23:43:41 Info: IP upgrade skipped for Platform Designer system peripheral_subsys/peripheral_subsys.qsys
+Info (20325): 2026.08.16.23:43:42 Info: Starting to upgrade the IP cores in the Platform Designer system
+Info (20325): 2026.08.16.23:43:42 Info: Finished upgrading the ip cores
+Info (20325): 2026.08.16.23:43:59 Info: Starting to upgrade the IP cores in the Platform Designer system
+Info (20325): 2026.08.16.23:43:59 Info: Finished upgrading the ip cores
+Info (20325): 2026.08.16.23:43:59 Info: Starting to upgrade the IP cores in the Platform Designer system
+Info (20325): 2026.08.16.23:43:59 Info: Finished upgrading the ip cores
+Info (20325): 2026.08.16.23:44:00 Info: Starting to upgrade the IP cores in the Platform Designer system
+Info (20325): 2026.08.16.23:44:00 Info: Finished upgrading the ip cores
+Info (20325): 2026.08.16.23:44:20 Info: Starting to upgrade the IP cores in the Platform Designer system
+Info (20325): 2026.08.16.23:44:20 Info: Finished upgrading the ip cores
+Info (20325): 2026.08.16.23:44:21 Info: Starting to upgrade the IP cores in the Platform Designer system
+Info (20325): 2026.08.16.23:44:21 Info: Finished upgrading the ip cores
+Info (20325): 2026.08.16.23:44:23 Info: Starting to upgrade the IP cores in the Platform Designer system
+Info (20325): 2026.08.16.23:44:23 Info: Finished upgrading the ip cores
+Info (20325): ***************************************************************
+Info (20325): Quartus is a registered trademark of Altera Corporation in the
+Info (20325): US and other countries.  Portions of the Quartus Prime software
+Info (20325): code, and other portions of the code included in this download
+Info (20325): or on this DVD, are licensed to Altera Corporation and are the
+Info (20325): copyrighted property of third parties. For license details,
+Info (20325): refer to the Altera Software License Subscription Agreements
+Info (20325): on the Quartus Prime software download page.
+Info (20325): ***************************************************************
+Info (20325): 2026.08.16.23:44:23 Info: Batch generation will generate the listed files in this order: peripheral_subsys/peripheral_subsys.qsys, C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid.ip, ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0.ip, hps_subsys/ip/qsys_top/emif_io96b_hps.ip, ip/qsys_top/ocm.ip, ip/pll.ip
+Info (20325): 2026.08.16.23:45:08 Info: Parallel IP Generation is enabled.
+Info (20325): 2026.08.16.23:45:08 Info: Platform Designer will attempt to use 6 processors for parallel IP generation based on available number of processors and the total number of IP to be generated.
+Info (20325): 2026.08.16.23:45:08 Info:
+Info (20325): 2026.08.16.23:45:08 Info: Starting: Platform Designer system generation
+Info (20325): 2026.08.16.23:45:38 Info:
+Info (20325): 2026.08.16.23:45:38 Info: Generating on localhost:62101
+Info (20325): 2026.08.16.23:45:38 Info: Saving generation log to C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid/sysid_generation.rpt
+Info (20325): 2026.08.16.23:45:38 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:45:38 Info: Starting: Create simulation model
+Info (20325): 2026.08.16.23:45:38 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\ip\peripheral_subsys\sysid.ip --simulation=VERILOG --allow-mixed-language-simulation --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\ip\peripheral_subsys\sysid --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:38 Info: sysid.altera_avalon_sysid_qsys_inst: Live Timestamp is turned off. Timestamp is fixed to 0
+Info (20325): 2026.08.16.23:45:38 Info: sysid.altera_avalon_sysid_qsys_inst: Edit the System ID parameter to provide a unique ID
+Info (20325): 2026.08.16.23:45:38 Info: sysid: "Transforming system: sysid"
+Info (20325): 2026.08.16.23:45:38 Info: sysid: "Naming system components in system: sysid"
+Info (20325): 2026.08.16.23:45:38 Info: sysid: "Processing generation queue"
+Info (20325): 2026.08.16.23:45:38 Info: sysid: "Generating: sysid"
+Info (20325): 2026.08.16.23:45:38 Info: sysid: "Generating: altera_avalon_sysid_qsys"
+Info (20325): 2026.08.16.23:45:38 Info: sysid: Done "sysid" with 2 modules, 2 files
+Warning (20326): 2026.08.16.23:45:38 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:45:38 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid/sim/ directory:
+Info (20325): 2026.08.16.23:45:38 Info: common/modelsim_files.tcl
+Info (20325): 2026.08.16.23:45:38 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid/sim/ directory:
+Info (20325): 2026.08.16.23:45:38 Info: common/riviera_files.tcl
+Info (20325): 2026.08.16.23:45:38 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid/sim/.
+Info (20325): 2026.08.16.23:45:38 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:45:38 Info: Finished: Create simulation model
+Info (20325): 2026.08.16.23:45:38 Info: Starting: Create simulation script
+Info (20325): 2026.08.16.23:45:38 Info: sim-script-gen --system-file=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\ip\peripheral_subsys\sysid.ip --output-directory=C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid/sim/ --use-relative-paths=true
+Warning (20326): 2026.08.16.23:45:38 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:45:38 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid/sim/ directory:
+Info (20325): 2026.08.16.23:45:38 Info: mentor/msim_setup.tcl
+Info (20325): 2026.08.16.23:45:38 Info: mentor/run_msim_setup.tcl
+Info (20325): 2026.08.16.23:45:38 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid/sim/ directory:
+Info (20325): 2026.08.16.23:45:38 Info: aldec/rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:45:38 Info: aldec/run_rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:45:38 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid/sim/.
+Info (20325): 2026.08.16.23:45:38 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:45:38 Info: Finished: Create simulation script
+Info (20325): 2026.08.16.23:45:38 Info: Starting: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:45:38 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\ip\peripheral_subsys\sysid.ip --block-symbol-file --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\ip\peripheral_subsys\sysid --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:38 Info: sysid.altera_avalon_sysid_qsys_inst: Live Timestamp is turned off. Timestamp is fixed to 0
+Info (20325): 2026.08.16.23:45:38 Info: sysid.altera_avalon_sysid_qsys_inst: Edit the System ID parameter to provide a unique ID
+Info (20325): 2026.08.16.23:45:38 Info: Finished: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:45:38 Info:
+Info (20325): 2026.08.16.23:45:38 Info: Starting: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:45:38 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\ip\peripheral_subsys\sysid.ip --synthesis=VERILOG --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\ip\peripheral_subsys\sysid --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:38 Info: sysid.altera_avalon_sysid_qsys_inst: Live Timestamp is turned off. Timestamp is fixed to 0
+Info (20325): 2026.08.16.23:45:38 Info: sysid.altera_avalon_sysid_qsys_inst: Edit the System ID parameter to provide a unique ID
+Info (20325): 2026.08.16.23:45:38 Info: sysid: "Transforming system: sysid"
+Info (20325): 2026.08.16.23:45:38 Info: sysid: "Naming system components in system: sysid"
+Info (20325): 2026.08.16.23:45:38 Info: sysid: "Processing generation queue"
+Info (20325): 2026.08.16.23:45:38 Info: sysid: "Generating: sysid"
+Info (20325): 2026.08.16.23:45:38 Info: sysid: "Generating: altera_avalon_sysid_qsys"
+Info (20325): 2026.08.16.23:45:38 Info: sysid: Done "sysid" with 2 modules, 2 files
+Info (20325): 2026.08.16.23:45:38 Info: Finished: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:45:38 Info: Generation of C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid.ip (sysid) took 8291 ms
+Info (20325): 2026.08.16.23:45:38 Info:
+Info (20325): 2026.08.16.23:45:38 Info: Generating on localhost:62099
+Info (20325): 2026.08.16.23:45:38 Info: Saving generation log to C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0/qsys_top_ace5lite_cache_coherency_translator_0_generation.rpt
+Info (20325): 2026.08.16.23:45:38 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:45:38 Info: Starting: Create simulation model
+Info (20325): 2026.08.16.23:45:38 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\qsys_top_ace5lite_cache_coherency_translator_0.ip --simulation=VERILOG --allow-mixed-language-simulation --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\qsys_top_ace5lite_cache_coherency_translator_0 --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:38 Info: qsys_top_ace5lite_cache_coherency_translator_0: "Transforming system: qsys_top_ace5lite_cache_coherency_translator_0"
+Info (20325): 2026.08.16.23:45:38 Info: qsys_top_ace5lite_cache_coherency_translator_0: "Naming system components in system: qsys_top_ace5lite_cache_coherency_translator_0"
+Info (20325): 2026.08.16.23:45:38 Info: qsys_top_ace5lite_cache_coherency_translator_0: "Processing generation queue"
+Info (20325): 2026.08.16.23:45:38 Info: qsys_top_ace5lite_cache_coherency_translator_0: "Generating: qsys_top_ace5lite_cache_coherency_translator_0"
+Info (20325): 2026.08.16.23:45:38 Info: qsys_top_ace5lite_cache_coherency_translator_0: "Generating: altera_ace5lite_cache_coherency_translator"
+Info (20325): 2026.08.16.23:45:38 Info: qsys_top_ace5lite_cache_coherency_translator_0: Done "qsys_top_ace5lite_cache_coherency_translator_0" with 2 modules, 4 files
+Warning (20326): 2026.08.16.23:45:38 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:45:38 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0/sim/ directory:
+Info (20325): 2026.08.16.23:45:38 Info: common/riviera_files.tcl
+Info (20325): 2026.08.16.23:45:38 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0/sim/ directory:
+Info (20325): 2026.08.16.23:45:38 Info: common/modelsim_files.tcl
+Info (20325): 2026.08.16.23:45:38 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0/sim/.
+Info (20325): 2026.08.16.23:45:38 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:45:38 Info: Finished: Create simulation model
+Info (20325): 2026.08.16.23:45:38 Info: Starting: Create simulation script
+Info (20325): 2026.08.16.23:45:38 Info: sim-script-gen --system-file=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\qsys_top_ace5lite_cache_coherency_translator_0.ip --output-directory=C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0/sim/ --use-relative-paths=true
+Warning (20326): 2026.08.16.23:45:38 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:45:38 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0/sim/ directory:
+Info (20325): 2026.08.16.23:45:38 Info: aldec/rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:45:38 Info: aldec/run_rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:45:38 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0/sim/ directory:
+Info (20325): 2026.08.16.23:45:38 Info: mentor/msim_setup.tcl
+Info (20325): 2026.08.16.23:45:38 Info: mentor/run_msim_setup.tcl
+Info (20325): 2026.08.16.23:45:38 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0/sim/.
+Info (20325): 2026.08.16.23:45:38 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:45:38 Info: Finished: Create simulation script
+Info (20325): 2026.08.16.23:45:38 Info: Starting: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:45:38 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\qsys_top_ace5lite_cache_coherency_translator_0.ip --block-symbol-file --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\qsys_top_ace5lite_cache_coherency_translator_0 --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:38 Info: Finished: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:45:38 Info:
+Info (20325): 2026.08.16.23:45:38 Info: Starting: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:45:38 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\qsys_top_ace5lite_cache_coherency_translator_0.ip --synthesis=VERILOG --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\qsys_top_ace5lite_cache_coherency_translator_0 --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:38 Info: qsys_top_ace5lite_cache_coherency_translator_0: "Transforming system: qsys_top_ace5lite_cache_coherency_translator_0"
+Info (20325): 2026.08.16.23:45:38 Info: qsys_top_ace5lite_cache_coherency_translator_0: "Naming system components in system: qsys_top_ace5lite_cache_coherency_translator_0"
+Info (20325): 2026.08.16.23:45:38 Info: qsys_top_ace5lite_cache_coherency_translator_0: "Processing generation queue"
+Info (20325): 2026.08.16.23:45:38 Info: qsys_top_ace5lite_cache_coherency_translator_0: "Generating: qsys_top_ace5lite_cache_coherency_translator_0"
+Info (20325): 2026.08.16.23:45:38 Info: qsys_top_ace5lite_cache_coherency_translator_0: "Generating: altera_ace5lite_cache_coherency_translator"
+Info (20325): 2026.08.16.23:45:38 Info: qsys_top_ace5lite_cache_coherency_translator_0: Done "qsys_top_ace5lite_cache_coherency_translator_0" with 2 modules, 4 files
+Info (20325): 2026.08.16.23:45:38 Info: Finished: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:45:38 Info: Generation of C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0.ip (qsys_top_ace5lite_cache_coherency_translator_0) took 8164 ms
+Info (20325): 2026.08.16.23:45:38 Info:
+Info (20325): 2026.08.16.23:45:38 Info: Generating on localhost:62098
+Info (20325): 2026.08.16.23:45:38 Info: Saving generation log to C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/ocm/ocm_generation.rpt
+Info (20325): 2026.08.16.23:45:38 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:45:38 Info: Starting: Create simulation model
+Info (20325): 2026.08.16.23:45:38 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\ocm.ip --simulation=VERILOG --allow-mixed-language-simulation --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\ocm --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:38 Info: ocm: "Transforming system: ocm"
+Info (20325): 2026.08.16.23:45:38 Info: ocm: "Naming system components in system: ocm"
+Info (20325): 2026.08.16.23:45:38 Info: ocm: "Processing generation queue"
+Info (20325): 2026.08.16.23:45:38 Info: ocm: "Generating: ocm"
+Info (20325): 2026.08.16.23:45:38 Info: ocm: "Generating: ocm_intel_onchip_memory_1411_wg6wkyy"
+Info (20325): 2026.08.16.23:45:38 Info: ocm: Done "ocm" with 2 modules, 4 files
+Warning (20326): 2026.08.16.23:45:38 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:45:38 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/ocm/sim/ directory:
+Info (20325): 2026.08.16.23:45:38 Info: common/modelsim_files.tcl
+Info (20325): 2026.08.16.23:45:38 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/ocm/sim/ directory:
+Info (20325): 2026.08.16.23:45:38 Info: common/riviera_files.tcl
+Info (20325): 2026.08.16.23:45:38 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/ocm/sim/.
+Info (20325): 2026.08.16.23:45:38 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:45:38 Info: Finished: Create simulation model
+Info (20325): 2026.08.16.23:45:38 Info: Starting: Create simulation script
+Info (20325): 2026.08.16.23:45:38 Info: sim-script-gen --system-file=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\ocm.ip --output-directory=C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/ocm/sim/ --use-relative-paths=true
+Warning (20326): 2026.08.16.23:45:38 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:45:38 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/ocm/sim/ directory:
+Info (20325): 2026.08.16.23:45:38 Info: mentor/msim_setup.tcl
+Info (20325): 2026.08.16.23:45:38 Info: mentor/run_msim_setup.tcl
+Info (20325): 2026.08.16.23:45:38 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/ocm/sim/ directory:
+Info (20325): 2026.08.16.23:45:38 Info: aldec/rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:45:38 Info: aldec/run_rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:45:38 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/ocm/sim/.
+Info (20325): 2026.08.16.23:45:38 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:45:38 Info: Finished: Create simulation script
+Info (20325): 2026.08.16.23:45:38 Info: Starting: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:45:38 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\ocm.ip --block-symbol-file --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\ocm --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:38 Info: Finished: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:45:38 Info:
+Info (20325): 2026.08.16.23:45:38 Info: Starting: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:45:38 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\ocm.ip --synthesis=VERILOG --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\qsys_top\ocm --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:38 Info: ocm: "Transforming system: ocm"
+Info (20325): 2026.08.16.23:45:38 Info: ocm: "Naming system components in system: ocm"
+Info (20325): 2026.08.16.23:45:38 Info: ocm: "Processing generation queue"
+Info (20325): 2026.08.16.23:45:38 Info: ocm: "Generating: ocm"
+Info (20325): 2026.08.16.23:45:38 Info: ocm: "Generating: ocm_intel_onchip_memory_1411_wg6wkyy"
+Info (20325): 2026.08.16.23:45:38 Info: ocm: Done "ocm" with 2 modules, 4 files
+Info (20325): 2026.08.16.23:45:38 Info: Finished: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:45:38 Info: Generation of C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/ocm.ip (ocm) took 8432 ms
+Info (20325): 2026.08.16.23:45:43 Info:
+Info (20325): 2026.08.16.23:45:43 Info: Generating on localhost:62097
+Info (20325): 2026.08.16.23:45:43 Info: Saving generation log to C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/pll/pll_generation.rpt
+Info (20325): 2026.08.16.23:45:43 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:45:43 Info: Starting: Create simulation model
+Info (20325): 2026.08.16.23:45:43 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\pll.ip --simulation=VERILOG --allow-mixed-language-simulation --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\pll --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:43 Info: pll.iopll_0: Able to implement PLL with user settings
+Info (20325): 2026.08.16.23:45:43 Info: pll: "Transforming system: pll"
+Info (20325): 2026.08.16.23:45:43 Info: pll: "Naming system components in system: pll"
+Info (20325): 2026.08.16.23:45:43 Info: pll: "Processing generation queue"
+Info (20325): 2026.08.16.23:45:43 Info: pll: "Generating: pll"
+Info (20325): 2026.08.16.23:45:43 Info: pll: "Generating: pll_altera_iopll_2110_qiwn23q"
+Info (20325): 2026.08.16.23:45:43 Info: pll: Done "pll" with 2 modules, 2 files
+Warning (20326): 2026.08.16.23:45:43 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:45:43 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/pll/sim/ directory:
+Info (20325): 2026.08.16.23:45:43 Info: common/riviera_files.tcl
+Info (20325): 2026.08.16.23:45:43 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/pll/sim/ directory:
+Info (20325): 2026.08.16.23:45:43 Info: common/modelsim_files.tcl
+Info (20325): 2026.08.16.23:45:43 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/pll/sim/.
+Info (20325): 2026.08.16.23:45:43 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:45:43 Info: Finished: Create simulation model
+Info (20325): 2026.08.16.23:45:43 Info: Starting: Create simulation script
+Info (20325): 2026.08.16.23:45:43 Info: sim-script-gen --system-file=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\pll.ip --output-directory=C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/pll/sim/ --use-relative-paths=true
+Warning (20326): 2026.08.16.23:45:43 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:45:43 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/pll/sim/ directory:
+Info (20325): 2026.08.16.23:45:43 Info: aldec/rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:45:43 Info: aldec/run_rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:45:43 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/pll/sim/ directory:
+Info (20325): 2026.08.16.23:45:43 Info: mentor/msim_setup.tcl
+Info (20325): 2026.08.16.23:45:43 Info: mentor/run_msim_setup.tcl
+Info (20325): 2026.08.16.23:45:43 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/pll/sim/.
+Info (20325): 2026.08.16.23:45:43 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:45:43 Info: Finished: Create simulation script
+Info (20325): 2026.08.16.23:45:43 Info: Starting: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:45:43 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\pll.ip --block-symbol-file --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\pll --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:43 Info: pll.iopll_0: Able to implement PLL with user settings
+Info (20325): 2026.08.16.23:45:43 Info: Finished: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:45:43 Info:
+Info (20325): 2026.08.16.23:45:43 Info: Starting: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:45:43 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\pll.ip --synthesis=VERILOG --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\ip\pll --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:43 Info: pll.iopll_0: Able to implement PLL with user settings
+Info (20325): 2026.08.16.23:45:43 Info: pll: "Transforming system: pll"
+Info (20325): 2026.08.16.23:45:43 Info: pll: "Naming system components in system: pll"
+Info (20325): 2026.08.16.23:45:43 Info: pll: "Processing generation queue"
+Info (20325): 2026.08.16.23:45:43 Info: pll: "Generating: pll"
+Info (20325): 2026.08.16.23:45:43 Info: pll: "Generating: pll_altera_iopll_2110_qiwn23q"
+Info (20325): 2026.08.16.23:45:43 Info: pll: Done "pll" with 2 modules, 6 files
+Info (20325): 2026.08.16.23:45:43 Info: Finished: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:45:43 Info: Generation of C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/pll.ip (pll) took 9936 ms
+Info (20325): 2026.08.16.23:45:54 Info:
+Info (20325): 2026.08.16.23:45:54 Info: Generating on localhost:62096
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys: pb_cpu_0 declares interface parameter optimizedReadsWithBE on interface m0 which is missing in file pb_cpu_0.ip
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys: sysid.ip declares system info CPU_INFO_ID which is missing in module sysid
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys: sysid declares module assignment embeddedsw.CMacro.TIMESTAMP which is missing in file sysid.ip
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys: sysid declares module assignment embeddedsw.dts.params.timestamp which is missing in file sysid.ip
+Info (20325): 2026.08.16.23:45:54 Info: Saving generation log to C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/peripheral_subsys/peripheral_subsys_generation.rpt
+Info (20325): 2026.08.16.23:45:54 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:45:54 Info: Starting: Create simulation model
+Info (20325): 2026.08.16.23:45:54 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\peripheral_subsys.qsys --simulation=VERILOG --allow-mixed-language-simulation --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\peripheral_subsys --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:54 Info: Loading peripheral_subsys/peripheral_subsys.qsys
+Info (20325): 2026.08.16.23:45:54 Info: Reading input file
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module button_pio
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module dipsw_pio
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module led_pio
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module pb_cpu_0
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module periph_clk
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module periph_rst_in
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module sysid
+Info (20325): 2026.08.16.23:45:54 Info: Building connections
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing connections
+Info (20325): 2026.08.16.23:45:54 Info: Validating
+Info (20325): 2026.08.16.23:45:54 Info: Done reading input file
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.button_pio: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.dipsw_pio: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.led_pio: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.pb_cpu_0: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.periph_clk: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.periph_rst_in: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys.pb_cpu_0.m0/sysid.control_slave: pb_cpu_0.m0 has read and write while sysid.control_slave is read-only
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Transforming system: peripheral_subsys"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Naming system components in system: peripheral_subsys"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Processing generation queue"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: button_pio"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: dipsw_pio"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: led_pio"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: pb_cpu_0"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: periph_clk"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: periph_rst_in"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: sysid"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_mm_interconnect_1920_553jo7i"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: altera_reset_controller"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_master_translator_193_lgcew2q"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_slave_translator_191_xg7rzxi"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_master_agent_1940_r3ep6da"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_slave_agent_1930_jxauz3i"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_avalon_sc_fifo_1932_22gxxgi"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_router_1921_iesulwy"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_router_1921_wxl7gvy"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_traffic_limiter_1922_y23fybq"
+Info (20325): 2026.08.16.23:45:54 Info: my_altera_avalon_sc_fifo_dest_id_fifo: "Generating: my_altera_avalon_sc_fifo_dest_id_fifo"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_demultiplexer_1921_uppfuvi"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_multiplexer_1922_ufdjdoq"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_demultiplexer_1921_4xqokvi"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_multiplexer_1922_cbyifnq"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_traffic_limiter_altera_avalon_sc_fifo_1922_25262sa"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: Done "peripheral_subsys" with 23 modules, 23 files
+Warning (20326): 2026.08.16.23:45:54 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:45:54 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/peripheral_subsys/sim/ directory:
+Info (20325): 2026.08.16.23:45:54 Info: common/modelsim_files.tcl
+Info (20325): 2026.08.16.23:45:54 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/peripheral_subsys/sim/ directory:
+Info (20325): 2026.08.16.23:45:54 Info: common/riviera_files.tcl
+Info (20325): 2026.08.16.23:45:54 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/peripheral_subsys/sim/.
+Info (20325): 2026.08.16.23:45:54 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:45:54 Info: Finished: Create simulation model
+Info (20325): 2026.08.16.23:45:54 Info: Starting: Create simulation script
+Info (20325): 2026.08.16.23:45:54 Info: sim-script-gen --system-file=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\peripheral_subsys.qsys --output-directory=C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/peripheral_subsys/sim/ --use-relative-paths=true
+Warning (20326): 2026.08.16.23:45:54 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:45:54 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/peripheral_subsys/sim/ directory:
+Info (20325): 2026.08.16.23:45:54 Info: mentor/msim_setup.tcl
+Info (20325): 2026.08.16.23:45:54 Info: mentor/run_msim_setup.tcl
+Info (20325): 2026.08.16.23:45:54 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/peripheral_subsys/sim/ directory:
+Info (20325): 2026.08.16.23:45:54 Info: aldec/rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:45:54 Info: aldec/run_rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:45:54 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/peripheral_subsys/sim/.
+Info (20325): 2026.08.16.23:45:54 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:45:54 Info: Finished: Create simulation script
+Info (20325): 2026.08.16.23:45:54 Info: Starting: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:45:54 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\peripheral_subsys.qsys --block-symbol-file --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\peripheral_subsys --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:54 Info: Loading peripheral_subsys/peripheral_subsys.qsys
+Info (20325): 2026.08.16.23:45:54 Info: Reading input file
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module button_pio
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module dipsw_pio
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module led_pio
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module pb_cpu_0
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module periph_clk
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module periph_rst_in
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module sysid
+Info (20325): 2026.08.16.23:45:54 Info: Building connections
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing connections
+Info (20325): 2026.08.16.23:45:54 Info: Validating
+Info (20325): 2026.08.16.23:45:54 Info: Done reading input file
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.button_pio: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.dipsw_pio: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.led_pio: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.pb_cpu_0: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.periph_clk: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.periph_rst_in: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys.pb_cpu_0.m0/sysid.control_slave: pb_cpu_0.m0 has read and write while sysid.control_slave is read-only
+Info (20325): 2026.08.16.23:45:54 Info: Finished: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:45:54 Info:
+Info (20325): 2026.08.16.23:45:54 Info: Starting: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:45:54 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\peripheral_subsys.qsys --synthesis=VERILOG --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\peripheral_subsys\peripheral_subsys --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:45:54 Info: Loading peripheral_subsys/peripheral_subsys.qsys
+Info (20325): 2026.08.16.23:45:54 Info: Reading input file
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module button_pio
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module dipsw_pio
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module led_pio
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module pb_cpu_0
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module periph_clk
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module periph_rst_in
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing module sysid
+Info (20325): 2026.08.16.23:45:54 Info: Building connections
+Info (20325): 2026.08.16.23:45:54 Info: Parameterizing connections
+Info (20325): 2026.08.16.23:45:54 Info: Validating
+Info (20325): 2026.08.16.23:45:54 Info: Done reading input file
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.button_pio: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.dipsw_pio: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.led_pio: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.pb_cpu_0: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.periph_clk: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Warning (20326): 2026.08.16.23:45:54 Warning: peripheral_subsys.periph_rst_in: Project Setting information doesn't match IP Variant file. Double-click to open System Info tab.
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys.pb_cpu_0.m0/sysid.control_slave: pb_cpu_0.m0 has read and write while sysid.control_slave is read-only
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Transforming system: peripheral_subsys"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Naming system components in system: peripheral_subsys"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Processing generation queue"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: button_pio"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: dipsw_pio"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: led_pio"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: pb_cpu_0"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: periph_clk"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: periph_rst_in"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: sysid"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_mm_interconnect_1920_553jo7i"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: altera_reset_controller"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_master_translator_193_lgcew2q"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_slave_translator_191_xg7rzxi"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_master_agent_1940_r3ep6da"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_slave_agent_1930_jxauz3i"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_avalon_sc_fifo_1932_22gxxgi"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_router_1921_iesulwy"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_router_1921_wxl7gvy"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_traffic_limiter_1922_y23fybq"
+Info (20325): 2026.08.16.23:45:54 Info: my_altera_avalon_sc_fifo_dest_id_fifo: "Generating: my_altera_avalon_sc_fifo_dest_id_fifo"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_demultiplexer_1921_uppfuvi"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_multiplexer_1922_ufdjdoq"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_demultiplexer_1921_4xqokvi"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_multiplexer_1922_cbyifnq"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: "Generating: peripheral_subsys_altera_merlin_traffic_limiter_altera_avalon_sc_fifo_1922_25262sa"
+Info (20325): 2026.08.16.23:45:54 Info: peripheral_subsys: Done "peripheral_subsys" with 23 modules, 23 files
+Info (20325): 2026.08.16.23:45:54 Info: Finished: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:45:54 Info: Generation of C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/peripheral_subsys.qsys (peripheral_subsys) took 24847 ms
+Info (20325): 2026.08.16.23:48:56 Info:
+Info (20325): 2026.08.16.23:48:56 Info: Generating on localhost:62100
+Info (20325): 2026.08.16.23:48:56 Info: Saving generation log to C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps/emif_io96b_hps_generation.rpt
+Info (20325): 2026.08.16.23:48:56 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:48:56 Info: Starting: Create simulation model
+Info (20325): 2026.08.16.23:48:56 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\hps_subsys\ip\qsys_top\emif_io96b_hps.ip --simulation=VERILOG --allow-mixed-language-simulation --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\hps_subsys\ip\qsys_top\emif_io96b_hps --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: "Transforming system: emif_io96b_hps"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: "Naming system components in system: emif_io96b_hps"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: "Processing generation queue"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: "Generating: emif_io96b_hps"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: qsys-generate emif_io96b_hps_emif_io96b_hps_420_dyxenzq.qsys --simulation=VERILOG --generate-all-simulation-scripts --part=A5EB013BB23BE4SCS --qglobal-search-path=C:/GHRD/hps_subsys/ip/hps_subsys/**/* --search-path=C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/**/*,C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/**/*,$ --clear-output-directory
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: ***************************************************************
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: Quartus is a registered trademark of Altera Corporation in the
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: US and other countries.  Portions of the Quartus Prime software
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: code, and other portions of the code included in this download
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: or on this DVD, are licensed to Altera Corporation and are the
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: copyrighted property of third parties. For license details,
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: refer to the Altera Software License Subscription Agreements
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: on the Quartus Prime software download page.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: ***************************************************************
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:46:20 Warning: Quartus project not specified. Use --quartus-project and --rev to specify a Quartus project and revision.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:46:35 Info: Parallel IP Generation is enabled.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:46:35 Info: Platform Designer will attempt to use 4 processors for parallel IP generation based on available number of processors and the total number of IP to be generated.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:46:35 Info:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:46:35 Info: Starting: Platform Designer system generation
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: Generating on localhost:56515
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Warning: Quartus project not specified. Use --quartus-project and --rev to specify a Quartus project and revision.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: Saving generation log to C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge_generation.rpt
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: Starting: Create simulation model
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: qsys-generate C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0012_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge.ip --simulation=VERILOG --allow-mixed-language-simulation --output-directory=C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0012_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge: "Transforming system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge: "Naming system components in system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge: "Processing generation queue"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge_qsys_interface_bridge_10_tos2vpi"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge: Done "emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge" with 2 modules, 2 files
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: common/modelsim_files.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: common/riviera_files.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:05 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge/sim/.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: Finished: Create simulation model
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: Starting: Create simulation script
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: sim-script-gen --system-file=C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0012_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge.ip --output-directory=C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge/sim/ --use-relative-paths=true
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: mentor/msim_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: mentor/run_msim_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: aldec/rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: aldec/run_rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge/sim/.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: Finished: Create simulation script
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:06 Info: Generation of C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge.ip (emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge) took 4578 ms
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generating on localhost:56514
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Warning: Quartus project not specified. Use --quartus-project and --rev to specify a Quartus project and revision.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: All Generic Component instances match their respective ip files.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Saving generation log to C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_generation.rpt
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Starting: Create simulation model
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: qsys-generate C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0012_packageGeneration\emif_io96b_hps_emif_io96b_hps_420_dyxenzq.qsys --simulation=VERILOG --allow-mixed-language-simulation --output-directory=C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0012_packageGeneration\emif_io96b_hps_emif_io96b_hps_420_dyxenzq --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Loading 0012_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq.qsys
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Reading input file
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Parameterizing module emif_0_ddr4comp
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Parameterizing module emif_0_ddr5comp
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Parameterizing module emif_0_ddr5dimm
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Parameterizing module emif_0_lpddr4
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Parameterizing module emif_0_lpddr5
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Parameterizing module emif_1_ddr4comp
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Parameterizing module emif_1_ddr5comp
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Parameterizing module emif_1_ddr5dimm
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Parameterizing module emif_1_lpddr4
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Parameterizing module emif_1_lpddr5
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Parameterizing module refclk_bridge
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Parameterizing module refclk_gpio
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Building connections
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Parameterizing connections
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Validating
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Done reading input file
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Transforming system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Naming system components in system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Processing generation queue"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: Done "emif_io96b_hps_emif_io96b_hps_420_dyxenzq" with 4 modules, 1 files
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: common/modelsim_files.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: common/riviera_files.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/sim/.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Finished: Create simulation model
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Starting: Create simulation script
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: sim-script-gen --system-file=C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0012_packageGeneration\emif_io96b_hps_emif_io96b_hps_420_dyxenzq.qsys --output-directory=C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/sim/ --use-relative-paths=true
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: mentor/msim_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: mentor/run_msim_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: aldec/rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: aldec/run_rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/sim/.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Finished: Create simulation script
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generation of C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq.qsys (emif_io96b_hps_emif_io96b_hps_420_dyxenzq) took 7242 ms
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generating on localhost:56513
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Warning: Quartus project not specified. Use --quartus-project and --rev to specify a Quartus project and revision.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Saving generation log to C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio_generation.rpt
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Starting: Create simulation model
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: qsys-generate C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0012_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio.ip --simulation=VERILOG --allow-mixed-language-simulation --output-directory=C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0012_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio.refclk_gpio: GPIO supports a maximum interface frequency of 250 MHZ.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: "Transforming system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: "Naming system components in system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: "Processing generation queue"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio_altera_gpio_2300_ctzjwfq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: "Generating: altera_gpio"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: Done "emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio" with 3 modules, 3 files
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: common/riviera_files.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: common/modelsim_files.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio/sim/.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Finished: Create simulation model
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Starting: Create simulation script
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: sim-script-gen --system-file=C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0012_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio.ip --output-directory=C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio/sim/ --use-relative-paths=true
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: aldec/rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: aldec/run_rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: mentor/msim_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: mentor/run_msim_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio/sim/.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Finished: Create simulation script
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:08 Info: Generation of C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio.ip (emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio) took 5436 ms
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Generating on localhost:56512
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Warning: Quartus project not specified. Use --quartus-project and --rev to specify a Quartus project and revision.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Saving generation log to C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_generation.rpt
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Starting: Create simulation model
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: qsys-generate C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0012_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4.ip --simulation=VERILOG --allow-mixed-language-simulation --output-directory=C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0012_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4 --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4.emif_0_lpddr4: Configuring this IP for device A5EB013BB23BE4SCS (Agilex 5). This device has speedgrade 4.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Transforming system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Naming system components in system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Processing generation queue"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_emif_io96b_lpddr4_420_cy5n3cq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: cal_0: "Generating: cal_0"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_emif_io96b_lpddr4_emif_io96b_cal_420_65qugki"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_emif_io96b_cal_232_s5h5wki"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: jamb: "Generating: jamb"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_emif_io96b_cal_alt_mem_if_jtag_master_232_ch65psa"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_alt_mem_if_jtag_master_191_2xbfrbi"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: altera_avalon_st_jtag_interface"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_timing_adapter_1950_bbjt6kq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_altera_avalon_sc_fifo_1932_onpcouq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: altera_avalon_st_bytes_to_packets"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: altera_avalon_st_packets_to_bytes"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: altera_avalon_packets_to_master"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_channel_adapter_1922_rd56ufy"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_channel_adapter_1922_5vp3d5a"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: altera_reset_controller"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: Done "emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4" with 15 modules, 159 files
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: common/riviera_files.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: common/modelsim_files.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/sim/.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Finished: Create simulation model
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Starting: Create simulation script
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: sim-script-gen --system-file=C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0012_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4.ip --output-directory=C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/sim/ --use-relative-paths=true
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: aldec/rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: aldec/run_rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: mentor/msim_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: mentor/run_msim_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/sim/.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Finished: Create simulation script
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:24 Info: Generation of C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0012_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4.ip (emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4) took 13464 ms
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:25 Info: Finished: Platform Designer system generation
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: Done "emif_io96b_hps" with 2 modules, 5 files
+Warning (20326): 2026.08.16.23:48:56 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:48:56 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: common/riviera_files.tcl
+Info (20325): 2026.08.16.23:48:56 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: common/modelsim_files.tcl
+Info (20325): 2026.08.16.23:48:56 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps/sim/.
+Info (20325): 2026.08.16.23:48:56 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:48:56 Info: Finished: Create simulation model
+Info (20325): 2026.08.16.23:48:56 Info: Starting: Create simulation script
+Info (20325): 2026.08.16.23:48:56 Info: sim-script-gen --system-file=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\hps_subsys\ip\qsys_top\emif_io96b_hps.ip --output-directory=C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps/sim/ --use-relative-paths=true
+Warning (20326): 2026.08.16.23:48:56 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.16.23:48:56 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: aldec/rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: aldec/run_rivierapro_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps/sim/ directory:
+Info (20325): 2026.08.16.23:48:56 Info: mentor/msim_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: mentor/run_msim_setup.tcl
+Info (20325): 2026.08.16.23:48:56 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps/sim/.
+Info (20325): 2026.08.16.23:48:56 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.16.23:48:56 Info: Finished: Create simulation script
+Info (20325): 2026.08.16.23:48:56 Info: Starting: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:48:56 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\hps_subsys\ip\qsys_top\emif_io96b_hps.ip --block-symbol-file --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\hps_subsys\ip\qsys_top\emif_io96b_hps --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:48:56 Info: Finished: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:48:56 Info:
+Info (20325): 2026.08.16.23:48:56 Info: Starting: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:48:56 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\hps_subsys\ip\qsys_top\emif_io96b_hps.ip --synthesis=VERILOG --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\hps_subsys\ip\qsys_top\emif_io96b_hps --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: "Transforming system: emif_io96b_hps"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: "Naming system components in system: emif_io96b_hps"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: "Processing generation queue"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: "Generating: emif_io96b_hps"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: qsys-generate emif_io96b_hps_emif_io96b_hps_420_dyxenzq.qsys --synthesis=VERILOG --package-subsystem --generate-all-simulation-scripts --part=A5EB013BB23BE4SCS --qglobal-search-path=C:/GHRD/hps_subsys/ip/hps_subsys/**/* --search-path=C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/**/*,C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0025_packageGeneration/**/*,$ --clear-output-directory
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: ***************************************************************
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: Quartus is a registered trademark of Altera Corporation in the
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: US and other countries.  Portions of the Quartus Prime software
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: code, and other portions of the code included in this download
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: or on this DVD, are licensed to Altera Corporation and are the
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: copyrighted property of third parties. For license details,
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: refer to the Altera Software License Subscription Agreements
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: on the Quartus Prime software download page.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: ***************************************************************
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:47:59 Warning: Quartus project not specified. Use --quartus-project and --rev to specify a Quartus project and revision.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:10 Info: Parallel IP Generation is enabled.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:10 Info: Platform Designer will attempt to use 4 processors for parallel IP generation based on available number of processors and the total number of IP to be generated.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:10 Info:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:10 Info: Starting: Platform Designer system generation
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info: Generating on localhost:60277
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Warning: Quartus project not specified. Use --quartus-project and --rev to specify a Quartus project and revision.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info: Saving generation log to C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0025_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge_generation.rpt
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info: Starting: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info: qsys-generate C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0025_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge.ip --synthesis=VERILOG --output-directory=C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0025_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge: "Transforming system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge: "Naming system components in system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge: "Processing generation queue"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge_qsys_interface_bridge_10_tos2vpi"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge: Done "emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge" with 2 modules, 2 files
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info: Finished: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:33 Info: Generation of C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0025_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge.ip (emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge) took 1031 ms
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Generating on localhost:60274
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Warning: Quartus project not specified. Use --quartus-project and --rev to specify a Quartus project and revision.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Saving generation log to C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0025_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio_generation.rpt
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Starting: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: qsys-generate C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0025_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio.ip --synthesis=VERILOG --output-directory=C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0025_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio.refclk_gpio: GPIO supports a maximum interface frequency of 250 MHZ.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: "Transforming system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: "Naming system components in system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: "Processing generation queue"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio_altera_gpio_2300_ctzjwfq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: "Generating: altera_gpio"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio: Done "emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio" with 3 modules, 3 files
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Finished: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Generation of C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0025_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio.ip (emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio) took 1689 ms
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Generating on localhost:60276
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Warning: Quartus project not specified. Use --quartus-project and --rev to specify a Quartus project and revision.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: All Generic Component instances match their respective ip files.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Saving generation log to C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0025_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_generation.rpt
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Starting: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: qsys-generate C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0025_packageGeneration\emif_io96b_hps_emif_io96b_hps_420_dyxenzq.qsys --synthesis=VERILOG --output-directory=C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0025_packageGeneration\emif_io96b_hps_emif_io96b_hps_420_dyxenzq --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Loading 0025_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq.qsys
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Reading input file
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Parameterizing module emif_0_ddr4comp
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Parameterizing module emif_0_ddr5comp
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Parameterizing module emif_0_ddr5dimm
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Parameterizing module emif_0_lpddr4
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Parameterizing module emif_0_lpddr5
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Parameterizing module emif_1_ddr4comp
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Parameterizing module emif_1_ddr5comp
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Parameterizing module emif_1_ddr5dimm
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Parameterizing module emif_1_lpddr4
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Parameterizing module emif_1_lpddr5
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Parameterizing module refclk_bridge
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Parameterizing module refclk_gpio
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Building connections
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Parameterizing connections
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Validating
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: Done reading input file
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Transforming system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:36 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Naming system components in system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:37 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Processing generation queue"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:37 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:37 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:37 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:37 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:37 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq: Done "emif_io96b_hps_emif_io96b_hps_420_dyxenzq" with 4 modules, 1 files
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:37 Info: Finished: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:37 Info: Generation of C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0025_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq.qsys (emif_io96b_hps_emif_io96b_hps_420_dyxenzq) took 3748 ms
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info:
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: Generating on localhost:60275
+Warning (20326): 2026.08.16.23:48:56 Warning: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Warning: Quartus project not specified. Use --quartus-project and --rev to specify a Quartus project and revision.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: Saving generation log to C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0025_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_generation.rpt
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: Starting: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: qsys-generate C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0025_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4.ip --synthesis=VERILOG --output-directory=C:\Users\Lytn04\AppData\Local\Temp\alt0681_3005197538755072273.dir\0025_packageGeneration\ip\emif_io96b_hps_emif_io96b_hps_420_dyxenzq\emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4 --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4.emif_0_lpddr4: Configuring this IP for device A5EB013BB23BE4SCS (Agilex 5). This device has speedgrade 4.
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Transforming system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Naming system components in system: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Processing generation queue"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_emif_io96b_lpddr4_420_cy5n3cq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: cal_0: "Generating: cal_0"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_emif_io96b_lpddr4_emif_io96b_cal_420_65qugki"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_emif_io96b_cal_232_s5h5wki"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: jamb: "Generating: jamb"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_emif_io96b_cal_alt_mem_if_jtag_master_232_ch65psa"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_alt_mem_if_jtag_master_191_2xbfrbi"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: altera_avalon_st_jtag_interface"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_timing_adapter_1950_bbjt6kq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_altera_avalon_sc_fifo_1932_onpcouq"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: altera_avalon_st_bytes_to_packets"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: altera_avalon_st_packets_to_bytes"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: altera_avalon_packets_to_master"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_channel_adapter_1922_rd56ufy"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_channel_adapter_1922_5vp3d5a"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: "Generating: altera_reset_controller"
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4: Done "emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4" with 15 modules, 165 files
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: Finished: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:50 Info: Generation of C:/Users/Lytn04/AppData/Local/Temp/alt0681_3005197538755072273.dir/0025_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4.ip (emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4) took 8286 ms
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: generate_all_instances: 2026.08.16.23:48:51 Info: Finished: Platform Designer system generation
+Info (20325): 2026.08.16.23:48:56 Info: emif_io96b_hps: Done "emif_io96b_hps" with 2 modules, 9 files
+Info (20325): 2026.08.16.23:48:56 Info: Finished: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:48:56 Info: Generation of C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps.ip (emif_io96b_hps) took 170704 ms
+Info (20325): 2026.08.16.23:48:58 Info: Finished: Platform Designer system generation
+Info (20325): ***************************************************************
+Info (20325): Quartus is a registered trademark of Altera Corporation in the
+Info (20325): US and other countries.  Portions of the Quartus Prime software
+Info (20325): code, and other portions of the code included in this download
+Info (20325): or on this DVD, are licensed to Altera Corporation and are the
+Info (20325): copyrighted property of third parties. For license details,
+Info (20325): refer to the Altera Software License Subscription Agreements
+Info (20325): on the Quartus Prime software download page.
+Info (20325): ***************************************************************
+Info (20325): 2026.08.16.23:49:28 Info: Saving generation log to C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/hps_subsys/agilex_hps/agilex_hps_generation.rpt
+Info (20325): 2026.08.16.23:49:28 Info: Generated by version: 26.1 build 110
+Info (20325): 2026.08.16.23:49:28 Info: Starting: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:49:28 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\hps_subsys\ip\hps_subsys\agilex_hps.ip --block-symbol-file --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\hps_subsys\ip\hps_subsys\agilex_hps --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:49:37 Info: Finished: Create block symbol file (.bsf)
+Info (20325): 2026.08.16.23:49:37 Info:
+Info (20325): 2026.08.16.23:49:37 Info: Starting: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:49:37 Info: qsys-generate C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\hps_subsys\ip\hps_subsys\agilex_hps.ip --synthesis=VERILOG --output-directory=C:\Users\Lytn04\Desktop\Agilex_5\DE25-Nano_revB_v.1.0.0_ResourcePackage\Demonstration\SoC_FPGA\GHRD\hps_subsys\ip\hps_subsys\agilex_hps --family="Agilex 5" --part=A5EB013BB23BE4SCS
+Info (20325): 2026.08.16.23:49:45 Info: agilex_hps: "Transforming system: agilex_hps"
+Info (20325): 2026.08.16.23:49:47 Info: agilex_hps: "Naming system components in system: agilex_hps"
+Info (20325): 2026.08.16.23:49:47 Info: agilex_hps: "Processing generation queue"
+Info (20325): 2026.08.16.23:49:47 Info: agilex_hps: "Generating: agilex_hps"
+Info (20325): 2026.08.16.23:49:47 Info: agilex_hps: "Generating: agilex_hps_intel_agilex_5_soc_1400_suibqey"
+Info (20325): 2026.08.16.23:49:47 Info: agilex_hps: "Generating: agilex_hps_intel_sundancemesa_hps_100_z5bqzvi"
+Info (20325): 2026.08.16.23:49:48 Info: agilex_hps: "Generating: agilex_hps_intel_sundancemesa_mpfe_100_u4663zy"
+Info (20325): 2026.08.16.23:49:48 Info: agilex_hps: Done "agilex_hps" with 4 modules, 27 files
+Info (20325): 2026.08.16.23:49:49 Info: Finished: Create HDL design files for synthesis
+Info (20325): 2026.08.16.23:49:49 Info: Generation of C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/hps_subsys/ip/hps_subsys/agilex_hps.ip (agilex_hps) took 21020 ms
+Info (11131): Completed upgrading IP component intel_agilex_5_soc with file "hps_subsys/ip/hps_subsys/agilex_hps.ip"
+Info (11131): Completed upgrading IP component altera_avalon_sysid_qsys with file "peripheral_subsys/ip/peripheral_subsys/sysid.ip"
+Info (11131): Completed upgrading IP component altera_ace5lite_cache_coherency_translator with file "ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0.ip"
+Info (11131): Completed upgrading IP component emif_io96b_hps with file "hps_subsys/ip/qsys_top/emif_io96b_hps.ip"
+Info (11131): Completed upgrading IP component intel_onchip_memory with file "ip/qsys_top/ocm.ip"
+Info (11131): Completed upgrading IP component altera_iopll with file "ip/pll.ip"
+Info (11131): Completed upgrading IP component QsysPrimePro with file "peripheral_subsys/peripheral_subsys.qsys"
+Info (23030): Evaluation of Tcl script c:/altera_pro/26.1/quartus/common/tcl/internal/ip_regen/ip_regen.tcl was successful
+Info: Quartus Prime Shell was successful. 0 errors, 52 warnings
+    Info: Peak virtual memory: 467 megabytes
+    Info: Processing ended: Sun Aug 16 23:49:51 2026
+    Info: Elapsed time: 00:06:34
+    Info: System process ID: 28640
+
+

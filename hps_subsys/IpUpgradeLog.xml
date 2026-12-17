@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ip name="Hard Processor System IP">
+ <timestamp>2026-08-16T23:43:59.044297900</timestamp>
+ <file></file>
+ <old_version>9.0.0</old_version>
+ <new_version>14.0.0</new_version>
+ <changes>
+  <change>10.0.0</change>
+  <change>Modify default PLL clock configurations for speed grade 1, 2 and 3 devices to optimal configurations.</change>
+  <change>Add several RTL tie-offs to unused inputs.</change>
+  <change>11.1.0</change>
+  <change>Fix internal tieoff causing HPS peripheral operation to fail.</change>
+  <change>Remove internal tieoffs for hardened and unmapped ports which cannot be driven to GND or VCC.</change>
+  <change>Added error checking for inconsistencies between several PinMux related parameters.</change>
+  <change>12.0.0</change>
+  <change>Manually limit reset fanout for fpga2hps, f2sdram, hps2fpga, and lwhps2fpga bridge ready latency logic to improve timing closure</change>
+  <change>13.0.0</change>
+  <change>Added new parameters to FPGA-to-HPS Input Clocks to enable disabling of fabric-facing EMAC TX and PTP reference clock</change>
+  <change>Added legality checking for limited number of FPGA-to-HPS clocks for certain HPS interfaces. Displays parameter error message if limit is exceeded by HPS configuration.</change>
+  <change>14.0.0</change>
+  <change>Disabled parameter for TPIU Trace Clock Select. HPS Clock Manager is now the only valid value for TPIU_Select.</change>
+  <change>Fixed issue with Trace clock detection and CoreSight power gating.</change>
+ </changes>
+</ip>
+
+<ip name="System ID Peripheral IP">
+ <timestamp>2026-08-16T23:43:59.727121100</timestamp>
+ <file></file>
+ <old_version>19.1.8</old_version>
+ <new_version>20.0.0</new_version>
+ <changes>
+  <change>20.0.0</change>
+  <change> Added option to choose either live timestamp or fixed timestamp</change>
+  <change> Added option to choose either manual ID or auto generated HASH as ID </change>
+ </changes>
+</ip>
+
+<ip name="ACE5-Lite Cache Coherency Translator">
+ <timestamp>2026-08-16T23:44:00.394315100</timestamp>
+ <file></file>
+ <old_version>2.1.1</old_version>
+ <new_version>2.1.5</new_version>
+</ip>
+
+<ip name="External Memory Interfaces for HPS IP">
+ <timestamp>2026-08-16T23:44:20.344186500</timestamp>
+ <file></file>
+ <old_version>4.0.0</old_version>
+ <new_version>4.2.0</new_version>
+ <changes>
+  <change>4.2.0</change>
+  <change>Improved debug support</change>
+  <change>VHDL support</change>
+  <change>NOTE: The top-level RTL hierarchy of the IP has been modified</change>
+  <change>GUI display bug fixes</change>
+  <change>EMIF size will now be included in HPS reports</change>
+  <change>Bug fixes/improvements to the memory protocol specifc IPs included within</change>
+ </changes>
+</ip>
+
+<ip name="On-Chip Memory II (RAM or ROM) IP">
+ <timestamp>2026-08-16T23:44:21.601779300</timestamp>
+ <file></file>
+ <old_version>1.4.10</old_version>
+ <new_version>1.4.11</new_version>
+ <changes>
+  <change>1.4.11</change>
+  <change> Bug fix for AXI-4 read transaction hang with ECC enabled. </change>
+ </changes>
+</ip>
+
+<ip name="IOPLL IP">
+ <timestamp>2026-08-16T23:44:23.135754900</timestamp>
+ <file></file>
+ <old_version>20.0.0</old_version>
+ <new_version>21.1.0</new_version>
+</ip>

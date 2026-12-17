@@ -1,0 +1,53 @@
+
+State Machine - Summary
+
+State Machine - soc_inst|lz4|lz4|core|state
+Name state.S_EMIT state.S_SEARCH state.S_LOAD state.S_IDLE 
+state.S_IDLE 0 0 0 0 
+state.S_LOAD 0 0 1 1 
+state.S_SEARCH 0 1 0 1 
+state.S_EMIT 1 0 0 1 
+
+State Machine - soc_inst|lz4|lz4|core|ph
+Name ph.P_OFF ph.P_LEXT ph.P_LIT ph.P_TOKEN ph.P_MEXT 
+ph.P_TOKEN 0 0 0 0 0 
+ph.P_LIT 0 0 1 1 0 
+ph.P_LEXT 0 1 0 1 0 
+ph.P_MEXT 0 0 0 1 1 
+ph.P_OFF 1 0 0 1 0 
+
+State Machine - soc_inst|mm_interconnect_0|dma1_descriptor_slave_burst_adapter|altera_merlin_burst_adapter_new.burst_adapter|state
+Name state.ST_IDLE state.ST_UNCOMP_TRANS state.ST_COMP_TRANS 
+state.ST_IDLE 0 0 0 
+state.ST_COMP_TRANS 1 0 1 
+state.ST_UNCOMP_TRANS 1 1 0 
+
+State Machine - soc_inst|mm_interconnect_0|dma0_descriptor_slave_burst_adapter|altera_merlin_burst_adapter_new.burst_adapter|state
+Name state.ST_IDLE state.ST_UNCOMP_TRANS state.ST_COMP_TRANS 
+state.ST_IDLE 0 0 0 
+state.ST_COMP_TRANS 1 0 1 
+state.ST_UNCOMP_TRANS 1 1 0 
+
+State Machine - soc_inst|mm_interconnect_0|dma1_csr_burst_adapter|altera_merlin_burst_adapter_new.burst_adapter|state
+Name state.ST_IDLE state.ST_UNCOMP_TRANS state.ST_COMP_TRANS 
+state.ST_IDLE 0 0 0 
+state.ST_COMP_TRANS 1 0 1 
+state.ST_UNCOMP_TRANS 1 1 0 
+
+State Machine - soc_inst|mm_interconnect_0|dma0_csr_burst_adapter|altera_merlin_burst_adapter_new.burst_adapter|state
+Name state.ST_IDLE state.ST_UNCOMP_TRANS state.ST_COMP_TRANS 
+state.ST_IDLE 0 0 0 
+state.ST_COMP_TRANS 1 0 1 
+state.ST_UNCOMP_TRANS 1 1 0 
+
+State Machine - soc_inst|mm_interconnect_0|lz4_avalon_slave_0_burst_adapter|altera_merlin_burst_adapter_new.burst_adapter|state
+Name state.ST_IDLE state.ST_UNCOMP_TRANS state.ST_COMP_TRANS 
+state.ST_IDLE 0 0 0 
+state.ST_COMP_TRANS 1 0 1 
+state.ST_UNCOMP_TRANS 1 1 0 
+
+State Machine - soc_inst|mm_interconnect_0|subsys_periph_pb_cpu_0_s0_burst_adapter|altera_merlin_burst_adapter_new.burst_adapter|state
+Name state.ST_IDLE state.ST_UNCOMP_TRANS state.ST_COMP_TRANS 
+state.ST_IDLE 0 0 0 
+state.ST_COMP_TRANS 1 0 1 
+state.ST_UNCOMP_TRANS 1 1 0 

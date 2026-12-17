@@ -1,0 +1,17 @@
+Fitter Status : Successful - Sun Dec  6 01:24:52 2026
+Quartus Prime Version : 26.1.1 Build 130 08/06/2026 SC Pro Edition
+Revision Name : golden_top
+Top-level Entity Name : golden_top
+Family : Agilex 5
+Device : A5EB013BB23BE4SCS
+Timing Models : Final
+Power Models : Final
+Device Status : Final
+Logic utilization (in ALMs) : 4,548 / 46,800 ( 10 % )
+Total dedicated logic registers : 8005
+Total pins : 284 / 351 ( 81 % )
+Total block memory bits : 224,768 / 7,331,840 ( 3 % )
+Total RAM Blocks : 19 / 358 ( 5 % )
+Total DSP Blocks : 0 / 376 ( 0 % )
+Total HSSI HPS : 1 / 1 ( 100 % )
+Total PLLs : 2 / 11 ( 18 % )

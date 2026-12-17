@@ -1,0 +1,883 @@
+ -- Copyright (C) 2026  Altera Corporation. All rights reserved.
+ -- Your use of Altera Corporation's design tools, logic functions 
+ -- and other software and tools, and any partner logic 
+ -- functions, and any output files from any of the foregoing 
+ -- (including device programming or simulation files), and any 
+ -- associated documentation or information are expressly subject 
+ -- to the terms and conditions of the Altera Program License 
+ -- Subscription Agreement, the Altera Quartus Prime License Agreement,
+ -- the Altera IP License Agreement, or other applicable license
+ -- agreement, including, without limitation, that your use is for
+ -- the sole purpose of programming logic devices manufactured by
+ -- Altera and sold by Altera or its authorized distributors.  Please
+ -- refer to the Altera Software License Subscription Agreements 
+ -- on the Quartus Prime software download page.
+ -- 
+ -- This is a Quartus Prime output file. It is for reporting purposes only, and is
+ -- not intended for use as a Quartus Prime input file. This file cannot be used
+ -- to make Quartus Prime pin assignments - for instructions on how to make pin
+ -- assignments, please see Quartus Prime help.
+ ---------------------------------------------------------------------------------
+
+
+
+ ---------------------------------------------------------------------------------
+ -- NC            : No Connect. This pin has no internal connection to the device.
+ -- DNU           : Do Not Use. This pin MUST NOT be connected.
+ -- VCCINT        : Dedicated power pin, which MUST be connected to VCC  (FIX4).
+ -- VCCIO         : Dedicated power pin, which MUST be connected to specific voltage
+ --                 of its bank.
+ --                  Bank 2A_T:       1.1V
+ --                  Bank 2A_B:       1.1V
+ --                  Bank 3A_T:       1.1V
+ --                  Bank 3A_B:       1.1V
+ --                  Bank 6A:  3.3V
+ --                  Bank 6B:  3.3V
+ --                  Bank 6C:  3.3V
+ --                  Bank 6D:  3.3V
+ --                  Bank 6E:  3.3V
+ --                  Bank 6F:  3.3V
+ --                  Bank 6G:  1.8V
+ --                  Bank 6H:  1.8V
+ -- GND           : Dedicated ground pin. Dedicated GND pins MUST be connected to GND.
+ --                  It can also be used to report unused dedicated pins. The connection
+ --                  on the board for unused dedicated pins depends on whether this will
+ --                  be used in a future design. One example is device migration. When
+ --                  using device migration, refer to the device pin-tables. If it is a
+ --                  GND pin in the pin table or if it will not be used in a future design
+ --                  for another purpose the it MUST be connected to GND. If it is an unused
+ --                  dedicated pin, then it can be connected to a valid signal on the board
+ --                  (low, high, or toggling) if that signal is required for a different
+ --                  revision of the design.
+ -- GND+          : Unused input pin. It can also be used to report unused dual-purpose pins.
+ --                  This pin should be connected to GND. It may also be connected  to a
+ --                  valid signal  on the board  (low, high, or toggling)  if that signal
+ --                  is required for a different revision of the design.
+ -- RESERVED      : Unused I/O pin, which MUST be left unconnected.
+ -- RESERVED_INPUT    : Pin is tri-stated and should be connected to the board.
+ -- RESERVED_INPUT_WITHOUT_WEAK_PULLUP : Pin is tri-stated without internal weak pull-up resistor.
+ -- RESERVED_INPUT_WITH_WEAK_PULLUP    : Pin is tri-stated with internal weak pull-up resistor.
+ -- RESERVED_INPUT_WITH_BUS_HOLD       : Pin is tri-stated with bus-hold circuitry.
+ -- RESERVED_OUTPUT_DRIVEN_HIGH        : Pin is output driven high.
+ -- GXB_NC        : Unused GXB Transmitter or dedicated clock output pin. This pin
+ --                 must not be connected.
+ -- VREFP_ADC      : If no external reference is supplied, always connect the VREFP_ADC pin to GND.
+ --                  See Pin Connection Guidelines for details.
+ -- VREFN_ADC      : If no external reference is supplied, always connect the VREFN_ADC pin to GND.
+ --                  See Pin Connection Guidelines for details.
+ -- VSIGP          : Tie this pin to GND if you do not use the Voltage Sensor feature.
+ --                  See Pin Connection Guidelines for details.
+ -- VSIGN          : Tie this pin to GND if you do not use the Voltage Sensor feature.
+ --                  See Pin Connection Guidelines for details.
+ -- DTS_CALIB      : Pins are used for Calibration of the temperature sensor during manufacturing.
+ --                  They can be left open on board when not in use.
+ -- RREF_SDM       : Pin is reference resister input for the PLLs of the SDM interface. 
+ --                  See Pin Connection Guidelines for details.
+ ---------------------------------------------------------------------------------
+
+
+
+ ---------------------------------------------------------------------------------
+ -- Pin directions (input, output or bidir) are based on device operating in user mode.
+ ---------------------------------------------------------------------------------
+
+Quartus Prime Version 26.1.1 Build 130 08/06/2026 SC Pro Edition
+CHIP  "golden_top"  ASSIGNED TO AN: A5EB013BB23BE4SCS
+
+Pin Name/Usage               : Location  : Dir.   : I/O Standard      : Voltage : I/O Bank  : User Assignment : Package Delay
+-----------------------------------------------------------------------------------------------------------------------------
+GND                          : A3        : gnd    :                   :         :           :                 : --           
+GND                          : A5        : gnd    :                   :         :           :                 : --           
+GPIO0_D[19]                  : A10       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 109ps        
+GPIO0_D[23]                  : A13       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 104ps        
+GPIO0_D[18]                  : A15       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 107ps        
+GND                          : A17       : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQ[30]               : A20       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 115ps        
+LPDDR4A_DQ[24]               : A22       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 133ps        
+LPDDR4A_DQ[25]               : A23       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 134ps        
+LPDDR4A_DM[3]                : A25       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 121ps        
+GND                          : A28       : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQS_n[3]             : A30       : bidir  : Differential 1.1-V LVSTL : 1.1V    : 3A_T      : Y               : 96ps         
+LPDDR4A_DQ[26]               : A33       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 115ps        
+LPDDR4A_DQ[29]               : A36       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 99ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : A38       :        :                   : 1.1V    : 3A_T      :                 : 100ps        
+GND                          : A41       : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : A43       :        :                   : 1.1V    : 3A_T      :                 : 91ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : A45       :        :                   : 1.1V    : 3A_T      :                 : 95ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : A47       :        :                   : 1.1V    : 3A_T      :                 : 99ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : A50       :        :                   : 1.1V    : 3A_T      :                 : 116ps        
+GND                          : A53       : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : A55       :        :                   : 1.1V    : 3A_T      :                 : 106ps        
+LPDDR4A_REFCLK_p(n)          : A58       : input  : 1.1-V True Differential Signaling : 1.1V    : 3A_B      : N               : 97ps         
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[3].pad : A60       : bidir  : None              : 1.1V    : 3A_B      : N               : 105ps        
+LPDDR4A_CKE                  : A61       : output : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 113ps        
+GND                          : A63       : gnd    :                   :         :           :                 : --           
+LPDDR4A_CA[5]                : A66       : output : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 126ps        
+LPDDR4A_CA[1]                : A68       : output : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 130ps        
+LPDDR4A_CA[3]                : A70       : output : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 133ps        
+GND                          : A73       : gnd    :                   :         :           :                 : --           
+GND                          : A74       : gnd    :                   :         :           :                 : --           
+HPS_IOB_22                   : AA71      :        :                   :         : HPS       :                 : 108ps        
+GND                          : AA72      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : AB24      :        :                   : 1.1V    : 3A_T      :                 : 92ps         
+GND                          : AB27      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : AB32      :        :                   : 1.1V    : 3A_T      :                 : 96ps         
+GND                          : AB35      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : AB39      :        :                   : 1.1V    : 3A_T      :                 : 86ps         
+GND                          : AB42      : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQ[12]               : AB48      : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 98ps         
+GND                          : AB51      : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQS[1]               : AB56      : bidir  : Differential 1.1-V LVSTL : 1.1V    : 3A_B      : Y               : 116ps        
+GND                          : AB59      : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQ[15]               : AB62      : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 106ps        
+GND                          : AB65      : gnd    :                   :         :           :                 : --           
+DRAM_ADDR[0]                 : AC1       : output : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 99ps         
+DRAM_ADDR[2]                 : AC2       : output : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 101ps        
+HPS_SD_CLK                   : AC74      : output : 1.8-V             :         : HPS       : Y               : 116ps        
+HPS_SD_DATA[1]               : AC75      : bidir  : 1.8-V             :         : HPS       : Y               : 113ps        
+HPS_LED                      : AD71      : bidir  : 1.8-V             :         : HPS       : Y               : 107ps        
+HPS_UART_RX                  : AD72      : input  : 1.8-V             :         : HPS       : Y               : 105ps        
+GND                          : AE4       : gnd    :                   :         :           :                 : --           
+DRAM_CAS_n                   : AE6       : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 94ps         
+DRAM_CKE                     : AE8       : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 87ps         
+DRAM_ADDR[4]                 : AE11      : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 89ps         
+DRAM_CS_n[1]                 : AE14      : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 131ps        
+GND                          : AE16      : gnd    :                   :         :           :                 : --           
+GPIO0_D[24]                  : AE19      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 128ps        
+DRAM_CS_n[0]                 : AF1       : output : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 97ps         
+GND                          : AF2       : gnd    :                   :         :           :                 : --           
+GND                          : AF74      : gnd    :                   :         :           :                 : --           
+HPS_SD_DATA[0]               : AF75      : bidir  : 1.8-V             :         : HPS       : Y               : 110ps        
+DRAM_ADDR[8]                 : AG23      : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 123ps        
+DRAM_ADDR[7]                 : AG26      : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 141ps        
+VCCIO_HVIO_6C                : AG29      : power  :                   : 3.3V    : 6C        :                 : --           
+GPIO0_D[32]                  : AG31      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 141ps        
+GND                          : AG34      : gnd    :                   :         :           :                 : --           
+VCCPT                        : AG37      : power  :                   : 1.8V    :           :                 : --           
+VCCPT                        : AG40      : power  :                   : 1.8V    :           :                 : --           
+GND                          : AG44      : gnd    :                   :         :           :                 : --           
+VCCL_HPS_CORE0_CORE1         : AG46      : power  :                   : 0.8V    :           :                 : --           
+GND                          : AG49      : gnd    :                   :         :           :                 : --           
+GND                          : AG52      : gnd    :                   :         :           :                 : --           
+GND                          : AG54      : gnd    :                   :         :           :                 : --           
+GND                          : AG57      : gnd    :                   :         :           :                 : --           
+GND                          : AG60      : gnd    :                   :         :           :                 : --           
+DRAM_DQ[9]                   : AH4       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 98ps         
+DRAM_ADDR[1]                 : AH6       : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 95ps         
+GND                          : AH8       : gnd    :                   :         :           :                 : --           
+DRAM_ADDR[12]                : AH11      : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 92ps         
+DRAM_ADDR[5]                 : AH14      : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 115ps        
+GPIO0_D[22]                  : AH16      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 138ps        
+GPIO0_D[27]                  : AH19      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 141ps        
+DRAM_DQ[1]                   : AJ1       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 92ps         
+DRAM_DQ[6]                   : AJ2       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 90ps         
+HPS_ENET_RX_DATA[2]          : AJ74      : input  : 1.8-V             :         : HPS       : Y               : 106ps        
+HPS_ENET_RX_DATA[3]          : AJ75      : input  : 1.8-V             :         : HPS       : Y               : 111ps        
+GND                          : AK64      : gnd    :                   :         :           :                 : --           
+HPS_IOB_10                   : AK67      :        :                   :         : HPS       :                 : 84ps         
+HPS_SD_CMD                   : AK69      : bidir  : 1.8-V             :         : HPS       : Y               : 88ps         
+HPS_IOB_20                   : AK71      :        :                   :         : HPS       :                 : 128ps        
+GND                          : AK72      : gnd    :                   :         :           :                 : --           
+GND                          : AL23      : gnd    :                   :         :           :                 : --           
+GND                          : AL26      : gnd    :                   :         :           :                 : --           
+VCCIO_HVIO_6C                : AL29      : power  :                   : 3.3V    : 6C        :                 : --           
+GPIO0_D[33]                  : AL31      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 128ps        
+GPIO0_D[35]                  : AL34      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 134ps        
+GPIO0_D[34]                  : AL37      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 133ps        
+GND                          : AL40      : gnd    :                   :         :           :                 : --           
+GND                          : AL44      : gnd    :                   :         :           :                 : --           
+VCCL_HPS_CORE0_CORE1         : AL46      : power  :                   : 0.8V    :           :                 : --           
+GND                          : AL49      : gnd    :                   :         :           :                 : --           
+VCCL_HPS_CORE2               : AL52      : power  :                   : 0.8V    :           :                 : --           
+VCCL_HPS_CORE2               : AL54      : power  :                   : 0.8V    :           :                 : --           
+GND                          : AL57      : gnd    :                   :         :           :                 : --           
+GND                          : AL60      : gnd    :                   :         :           :                 : --           
+GND                          : AM1       : gnd    :                   :         :           :                 : --           
+DRAM_DQ[4]                   : AM2       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 85ps         
+HPS_ENET_TX_DATA[3]          : AM74      : output : 1.8-V             :         : HPS       : Y               : 98ps         
+GND                          : AM75      : gnd    :                   :         :           :                 : --           
+HPS_SD_DATA[2]               : AN64      : bidir  : 1.8-V             :         : HPS       : Y               : 102ps        
+HPS_CLK_25                   : AN67      : input  : 1.8-V             :         : HPS       : Y               : 83ps         
+GND                          : AN69      : gnd    :                   :         :           :                 : --           
+HPS_ENET_RX_DATA[1]          : AN71      : input  : 1.8-V             :         : HPS       : Y               : 116ps        
+HPS_USB_DATA[0]              : AN72      : bidir  : 1.8-V             :         : HPS       : Y               : 103ps        
+DRAM_DQ[3]                   : AP1       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 88ps         
+DRAM_DQ[7]                   : AP2       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 81ps         
+HPS_ENET_RX_CTL              : AP74      : input  : 1.8-V             :         : HPS       : Y               : 93ps         
+HPS_ENET_TX_DATA[1]          : AP75      : output : 1.8-V             :         : HPS       : Y               : 100ps        
+DNU                          : AR23      :        :                   :         :           :                 : --           
+DNU                          : AR26      :        :                   :         :           :                 : --           
+GND                          : AR29      : gnd    :                   :         :           :                 : --           
+DNU                          : AR31      :        :                   :         :           :                 : --           
+DNU                          : AR34      :        :                   :         :           :                 : --           
+VCCIO_PIO_3A_T               : AR37      : power  :                   : 1.1V    : 3A_T      :                 : --           
+VCCIO_PIO_3A_B               : AR40      : power  :                   : 1.1V    : 3A_B      :                 : --           
+GND                          : AR44      : gnd    :                   :         :           :                 : --           
+GND                          : AR46      : gnd    :                   :         :           :                 : --           
+VCCL_HPS                     : AR49      : power  :                   : 0.8V    :           :                 : --           
+VCCL_HPS                     : AR52      : power  :                   : 0.8V    :           :                 : --           
+GND                          : AR54      : gnd    :                   :         :           :                 : --           
+VCCL_HPS_CORE3               : AR57      : power  :                   : 0.8V    :           :                 : --           
+GND                          : AR60      : gnd    :                   :         :           :                 : --           
+GND                          : AT4       : gnd    :                   :         :           :                 : --           
+DRAM_BA[0]                   : AT6       : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 82ps         
+DRAM_UDQM                    : AT8       : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 102ps        
+HDMI_TX_D[1]                 : AT11      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 108ps        
+HDMI_TX_D[5]                 : AT14      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 107ps        
+GND                          : AT16      : gnd    :                   :         :           :                 : --           
+HDMI_TX_D[4]                 : AT19      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 103ps        
+DRAM_DQ[0]                   : AU1       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 86ps         
+DRAM_DQ[11]                  : AU2       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 80ps         
+HPS_USB_DATA[3]              : AU74      : bidir  : 1.8-V             :         : HPS       : Y               : 88ps         
+HPS_USB_DATA[5]              : AU75      : bidir  : 1.8-V             :         : HPS       : Y               : 91ps         
+DRAM_BA[1]                   : AV4       : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 97ps         
+DRAM_WE_n                    : AV6       : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 84ps         
+GND                          : AV8       : gnd    :                   :         :           :                 : --           
+HDMI_TX_D[7]                 : AV11      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 96ps         
+HDMI_TX_D[3]                 : AV14      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 103ps        
+HDMI_TX_D[6]                 : AV16      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 90ps         
+HDMI_TX_D[0]                 : AV19      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 119ps        
+DNU                          : AW23      :        :                   :         :           :                 : --           
+GND                          : AW26      : gnd    :                   :         :           :                 : --           
+VCCIO_HVIO_6D                : AW29      : power  :                   : 3.3V    : 6D        :                 : --           
+VCCIO_HVIO_6D                : AW31      : power  :                   : 3.3V    : 6D        :                 : --           
+VCCIO_PIO_3A_T               : AW34      : power  :                   : 1.1V    : 3A_T      :                 : --           
+GND                          : AW37      : gnd    :                   :         :           :                 : --           
+VCCIO_PIO_3A_B               : AW40      : power  :                   : 1.1V    : 3A_B      :                 : --           
+GND                          : AW44      : gnd    :                   :         :           :                 : --           
+VCCL_HPS                     : AW46      : power  :                   : 0.8V    :           :                 : --           
+VCCL_HPS                     : AW49      : power  :                   : 0.8V    :           :                 : --           
+GND                          : AW52      : gnd    :                   :         :           :                 : --           
+GND                          : AW54      : gnd    :                   :         :           :                 : --           
+VCCL_HPS_CORE3               : AW57      : power  :                   : 0.8V    :           :                 : --           
+GND                          : AW60      : gnd    :                   :         :           :                 : --           
+GND                          : AY64      : gnd    :                   :         :           :                 : --           
+HPS_USB_DIR                  : AY67      : input  : 1.8-V             :         : HPS       : Y               : 71ps         
+HPS_USB_DATA[1]              : AY69      : bidir  : 1.8-V             :         : HPS       : Y               : 75ps         
+HPS_USB_DATA[4]              : AY71      : bidir  : 1.8-V             :         : HPS       : Y               : 89ps         
+GND                          : AY72      : gnd    :                   :         :           :                 : --           
+DNU                          : B2        :        :                   :         :           :                 : --           
+GPIO0_D[9]                   : B3        : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 113ps        
+GPIO0_D[14]                  : B5        : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 112ps        
+GPIO0_D[17]                  : B10       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 104ps        
+GND                          : B13       : gnd    :                   :         :           :                 : --           
+GPIO0_D[21]                  : B15       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 100ps        
+GPIO0_D[20]                  : B17       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 104ps        
+GND                          : B20       : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQ[31]               : B22       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 115ps        
+GND                          : B23       : gnd    :                   :         :           :                 : --           
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[13].pad : B25       : bidir  : None              : 1.1V    : 3A_T      : N               : 120ps        
+LPDDR4A_DQS[3]               : B28       : bidir  : Differential 1.1-V LVSTL : 1.1V    : 3A_T      : Y               : 96ps         
+LPDDR4A_DQ[28]               : B30       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 117ps        
+LPDDR4A_DQ[27]               : B33       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 97ps         
+GND                          : B36       : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : B38       :        :                   : 1.1V    : 3A_T      :                 : 102ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : B41       :        :                   : 1.1V    : 3A_T      :                 : 91ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : B43       :        :                   : 1.1V    : 3A_T      :                 : 95ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : B45       :        :                   : 1.1V    : 3A_T      :                 : 102ps        
+GND                          : B47       : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : B50       :        :                   : 1.1V    : 3A_T      :                 : 117ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : B53       :        :                   : 1.1V    : 3A_T      :                 : 106ps        
+LPDDR4A_REFCLK_p             : B55       : input  : 1.1-V True Differential Signaling : 1.1V    : 3A_B      : Y               : 98ps         
+LPDDR4A_CS_n                 : B58       : output : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 105ps        
+GND                          : B60       : gnd    :                   :         :           :                 : --           
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[2].pad : B61       : bidir  : None              : 1.1V    : 3A_B      : N               : 112ps        
+LPDDR4A_CA[4]                : B63       : output : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 126ps        
+LPDDR4A_CA[0]                : B66       : output : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 131ps        
+LPDDR4A_CA[2]                : B68       : output : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 133ps        
+GND                          : B70       : gnd    :                   :         :           :                 : --           
+NC                           : B73       :        :                   :         :           :                 : --           
+NC                           : B74       :        :                   :         :           :                 : --           
+GND                          : B75       : gnd    :                   :         :           :                 : --           
+DRAM_DQ[2]                   : BA1       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 83ps         
+GND                          : BA2       : gnd    :                   :         :           :                 : --           
+GND                          : BA74      : gnd    :                   :         :           :                 : --           
+HPS_USB_NXT                  : BA75      : input  : 1.8-V             :         : HPS       : Y               : 92ps         
+GND                          : BB23      : gnd    :                   :         :           :                 : --           
+VCCPT_HVIO                   : BB26      : power  :                   : 1.8V    :           :                 : --           
+VCCPT_HVIO                   : BB29      : power  :                   : 1.8V    :           :                 : --           
+GND                          : BB31      : gnd    :                   :         :           :                 : --           
+VCCP                         : BB34      : power  :                   : 0.8V    :           :                 : --           
+VCCP                         : BB37      : power  :                   : 0.8V    :           :                 : --           
+GND                          : BB40      : gnd    :                   :         :           :                 : --           
+VCCIO_HPS                    : BB44      : power  :                   : 1.8V    :           :                 : --           
+VCCIO_HPS                    : BB46      : power  :                   : 1.8V    :           :                 : --           
+GND                          : BB49      : gnd    :                   :         :           :                 : --           
+VCCPLLDIG2_HPS               : BB52      : power  :                   : 0.8V    :           :                 : --           
+VCCPLLDIG1_HPS               : BB54      : power  :                   : 0.8V    :           :                 : --           
+GND                          : BB57      : gnd    :                   :         :           :                 : --           
+GND                          : BB60      : gnd    :                   :         :           :                 : --           
+HPS_USB_CLK                  : BC64      : input  : 1.8-V             :         : HPS       : Y               : 67ps         
+HPS_USB_STP                  : BC67      : output : 1.8-V             :         : HPS       : Y               : 69ps         
+GND                          : BC69      : gnd    :                   :         :           :                 : --           
+HPS_USB_DATA[2]              : BC71      : bidir  : 1.8-V             :         : HPS       : Y               : 90ps         
+HPS_USB_DATA[6]              : BC72      : bidir  : 1.8-V             :         : HPS       : Y               : 92ps         
+DRAM_LDQM                    : BD1       : output : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 84ps         
+DRAM_DQ[13]                  : BD2       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 79ps         
+HPS_ENET_RX_DATA[0]          : BD74      : input  : 1.8-V             :         : HPS       : Y               : 115ps        
+HPS_ENET_TX_DATA[2]          : BD75      : output : 1.8-V             :         : HPS       : Y               : 118ps        
+GND                          : BE4       : gnd    :                   :         :           :                 : --           
+DRAM_DQ[12]                  : BE6       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 125ps        
+DRAM_ADDR[10]                : BE8       : output : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 134ps        
+HDMI_TX_D[2]                 : BE11      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 106ps        
+HDMI_TX_D[9]                 : BE14      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 110ps        
+GND                          : BE16      : gnd    :                   :         :           :                 : --           
+HDMI_TX_D[10]                : BE19      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 112ps        
+CLOCK2_50                    : BF23      : input  : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 101ps        
+VCCIO_HVIO_6H                : BF26      : power  :                   : 1.8V    : 6H        :                 : --           
+GND                          : BF29      : gnd    :                   :         :           :                 : --           
+VCCPT_HVIO                   : BF31      : power  :                   : 1.8V    :           :                 : --           
+VCCP                         : BF34      : power  :                   : 0.8V    :           :                 : --           
+GND                          : BF37      : gnd    :                   :         :           :                 : --           
+VCCP                         : BF40      : power  :                   : 0.8V    :           :                 : --           
+VCC                          : BF44      : power  :                   : 0.8V    :           :                 : --           
+GND                          : BF46      : gnd    :                   :         :           :                 : --           
+VCC                          : BF49      : power  :                   : 0.8V    :           :                 : --           
+VCCPLL2_HPS                  : BF52      : power  :                   : 1.8V    :           :                 : --           
+GND                          : BF54      : gnd    :                   :         :           :                 : --           
+VCCPLL1_HPS                  : BF57      : power  :                   : 1.8V    :           :                 : --           
+GND                          : BF60      : gnd    :                   :         :           :                 : --           
+GND                          : BG1       : gnd    :                   :         :           :                 : --           
+DRAM_DQ[14]                  : BG2       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 78ps         
+HPS_ENET_TX_DATA[0]          : BG74      : output : 1.8-V             :         : HPS       : Y               : 115ps        
+GND                          : BG75      : gnd    :                   :         :           :                 : --           
+DRAM_DQ[8]                   : BH4       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 95ps         
+DRAM_DQ[10]                  : BH6       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 106ps        
+GND                          : BH8       : gnd    :                   :         :           :                 : --           
+HDMI_TX_D[8]                 : BH11      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 87ps         
+HDMI_TX_D[11]                : BH14      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 93ps         
+HDMI_TX_D[16]                : BH16      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 104ps        
+HDMI_TX_D[18]                : BH19      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 109ps        
+HDMI_TX_D[13]                : BJ23      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 103ps        
+VCCIO_HVIO_6H                : BJ26      : power  :                   : 1.8V    : 6H        :                 : --           
+VCCIO_HVIO_6G                : BJ29      : power  :                   : 1.8V    : 6G        :                 : --           
+VCCPT_HVIO                   : BJ31      : power  :                   : 1.8V    :           :                 : --           
+GND                          : BJ34      : gnd    :                   :         :           :                 : --           
+VCCRCORE                     : BJ37      : power  :                   : 1.2V    :           :                 : --           
+VCC                          : BJ40      : power  :                   : 0.8V    :           :                 : --           
+GND                          : BJ44      : gnd    :                   :         :           :                 : --           
+VCC                          : BJ46      : power  :                   : 0.8V    :           :                 : --           
+VCC                          : BJ49      : power  :                   : 0.8V    :           :                 : --           
+GND                          : BJ52      : gnd    :                   :         :           :                 : --           
+VCC_HSSI_L1                  : BJ54      : power  :                   : 0.8V    :           :                 : --           
+GND                          : BJ57      : gnd    :                   :         :           :                 : --           
+DNU                          : BJ60      :        :                   :         :           :                 : --           
+GND                          : BK64      : gnd    :                   :         :           :                 : --           
+SDM_IO0                      : BK67      :        :                   :         : SDM       :                 : 160ps        
+SDM_IO12                     : BK69      :        :                   :         : SDM       :                 : 154ps        
+nCONFIG                      : BK71      :        :                   :         : SDM       :                 : 143ps        
+GND                          : BK72      : gnd    :                   :         :           :                 : --           
+DRAM_DQ[5]                   : BL1       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 81ps         
+DRAM_DQ[15]                  : BL2       : bidir  : 1.8-V LVCMOS      : 1.8V    : 6H        : Y               : 75ps         
+HPS_ENET_TX_CTL              : BL74      : output : 1.8-V             :         : HPS       : Y               : 119ps        
+HPS_ENET_RX_CLK              : BL75      : input  : 1.8-V             :         : HPS       : Y               : 122ps        
+GND                          : BM64      : gnd    :                   :         :           :                 : --           
+GND                          : BM67      : gnd    :                   :         :           :                 : --           
+GND                          : BM69      : gnd    :                   :         :           :                 : --           
+nSTATUS                      : BM71      :        :                   :         : SDM       :                 : 136ps        
+DNU                          : BM72      :        :                   :         :           :                 : --           
+GND                          : BN23      : gnd    :                   :         :           :                 : --           
+VCCIO_HVIO_6F                : BN26      : power  :                   : 3.3V    : 6F        :                 : --           
+VCCIO_HVIO_6G                : BN29      : power  :                   : 1.8V    : 6G        :                 : --           
+GND                          : BN31      : gnd    :                   :         :           :                 : --           
+VCC                          : BN34      : power  :                   : 0.8V    :           :                 : --           
+VCC                          : BN37      : power  :                   : 0.8V    :           :                 : --           
+GND                          : BN40      : gnd    :                   :         :           :                 : --           
+GNDSENSE                     : BN44      :        :                   :         :           :                 : --           
+VCCLSENSE                    : BN46      :        :                   :         :           :                 : --           
+GND                          : BN49      : gnd    :                   :         :           :                 : --           
+VCCRCORE                     : BN52      : power  :                   : 1.2V    :           :                 : --           
+VCC_HSSI_L1                  : BN54      : power  :                   : 0.8V    :           :                 : --           
+GND                          : BN57      : gnd    :                   :         :           :                 : --           
+DNU                          : BN60      :        :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : BP1       :        :                   : 3.3V    : 6F        :                 : 85ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : BP2       :        :                   : 3.3V    : 6F        :                 : 77ps         
+HPS_USB_DATA[7]              : BP74      : bidir  : 1.8-V             :         : HPS       : Y               : 112ps        
+HPS_ENET_TX_CLK              : BP75      : output : 1.8-V             :         : HPS       : Y               : 124ps        
+GND                          : BR4       : gnd    :                   :         :           :                 : --           
+HDMI_LRCLK                   : BR6       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 96ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : BR8       :        :                   : 3.3V    : 6F        :                 : 93ps         
+HDMI_TX_HS                   : BR11      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 90ps         
+HDMI_TX_VS                   : BR14      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 88ps         
+GND                          : BR16      : gnd    :                   :         :           :                 : --           
+FPGA_UART_RX                 : BR19      : input  : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 83ps         
+HDMI_I2C_SCL                 : BT1       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 79ps         
+GND                          : BT2       : gnd    :                   :         :           :                 : --           
+GND                          : BT74      : gnd    :                   :         :           :                 : --           
+NC                           : BT75      :        :                   :         :           :                 : --           
+HDMI_TX_D[15]                : BU23      : output : 3.3-V LVCMOS      : 3.3V    : 6E        : Y               : 82ps         
+VCCIO_HVIO_6F                : BU26      : power  :                   : 3.3V    : 6F        :                 : --           
+GND                          : BU29      : gnd    :                   :         :           :                 : --           
+VCCPT_HVIO                   : BU31      : power  :                   : 1.8V    :           :                 : --           
+VCC                          : BU34      : power  :                   : 0.8V    :           :                 : --           
+GND                          : BU37      : gnd    :                   :         :           :                 : --           
+VCC                          : BU40      : power  :                   : 0.8V    :           :                 : --           
+VCC                          : BU44      : power  :                   : 0.8V    :           :                 : --           
+GND                          : BU46      : gnd    :                   :         :           :                 : --           
+VCC                          : BU49      : power  :                   : 0.8V    :           :                 : --           
+VCCRCORE                     : BU52      : power  :                   : 1.2V    :           :                 : --           
+GND                          : BU54      : gnd    :                   :         :           :                 : --           
+GND                          : BU57      : gnd    :                   :         :           :                 : --           
+GND                          : BU60      : gnd    :                   :         :           :                 : --           
+HDMI_TX_D[14]                : BV4       : output : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 103ps        
+HDMI_TX_D[12]                : BV6       : output : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 122ps        
+GND                          : BV8       : gnd    :                   :         :           :                 : --           
+GPIO1_D[34]                  : BV11      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 117ps        
+GPIO1_D[0]                   : BV14      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 107ps        
+GPIO1_D[35]                  : BV16      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 97ps         
+GPIO1_D[32]                  : BV19      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 72ps         
+HDMI_SCLK                    : BW1       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 79ps         
+HDMI_I2C_SDA                 : BW2       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 74ps         
+VSIGN_0                      : BW74      :        :                   :         : SDM       :                 : 118ps        
+VSIGP_0                      : BW75      :        :                   :         : SDM       :                 : 119ps        
+GND                          : BY64      : gnd    :                   :         :           :                 : --           
+TDO                          : BY67      : output :                   :         : SDM       :                 : 98ps         
+SDM_IO14                     : BY69      :        :                   :         : SDM       :                 : 132ps        
+~ALTERA_AS_nCSO0,ALTERA_MSEL0~ : BY71      : output, input : 1.8-V             :         : SDM       : N               : 133ps        
+GND                          : BY72      : gnd    :                   :         :           :                 : --           
+GND                          : C1        : gnd    :                   :         :           :                 : --           
+GPIO0_D[2]                   : C2        : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 107ps        
+GND                          : C4        : gnd    :                   :         :           :                 : --           
+GPIO0_D[12]                  : C6        : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 120ps        
+KEY[0]                       : C8        : input  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 130ps        
+KEY[1]                       : C11       : input  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 133ps        
+GPIO0_D[16]                  : C14       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 131ps        
+GND                          : C16       : gnd    :                   :         :           :                 : --           
+GPIO0_D[25]                  : C19       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 103ps        
+HPS_ENET_MDIO                : C74       : bidir  : 1.8-V             :         : HPS       : Y               : 148ps        
+GND                          : C75       : gnd    :                   :         :           :                 : --           
+GPIO1_D[6]                   : CA23      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 119ps        
+GND                          : CA26      : gnd    :                   :         :           :                 : --           
+VCCIO_HVIO_6E                : CA29      : power  :                   : 3.3V    : 6E        :                 : --           
+VCCPT_HVIO                   : CA31      : power  :                   : 1.8V    :           :                 : --           
+GND                          : CA34      : gnd    :                   :         :           :                 : --           
+VCC                          : CA37      : power  :                   : 0.8V    :           :                 : --           
+VCC                          : CA40      : power  :                   : 0.8V    :           :                 : --           
+GND                          : CA44      : gnd    :                   :         :           :                 : --           
+VCCL_SDM                     : CA46      : power  :                   : 0.8V    :           :                 : --           
+VCCL_SDM                     : CA49      : power  :                   : 0.8V    :           :                 : --           
+GND                          : CA52      : gnd    :                   :         :           :                 : --           
+VCCL_SDM                     : CA54      : power  :                   : 0.8V    :           :                 : --           
+VCCL_SDM                     : CA57      : power  :                   : 0.8V    :           :                 : --           
+GND                          : CA60      : gnd    :                   :         :           :                 : --           
+GND                          : CB1       : gnd    :                   :         :           :                 : --           
+HDMI_I2S                     : CB2       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 81ps         
+NC                           : CB74      :        :                   :         :           :                 : --           
+GND                          : CB75      : gnd    :                   :         :           :                 : --           
+TCK                          : CC64      : input  :                   :         : SDM       :                 : 110ps        
+TDI                          : CC67      : input  :                   :         : SDM       :                 : 93ps         
+GND                          : CC69      : gnd    :                   :         :           :                 : --           
+DNU                          : CC71      :        :                   :         :           :                 : --           
+NC                           : CC72      :        :                   :         :           :                 : --           
+GPIO1_D[3]                   : CD23      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 114ps        
+DNU                          : CD26      :        :                   :         :           :                 : --           
+VCCIO_HVIO_6E                : CD29      : power  :                   : 3.3V    : 6E        :                 : --           
+GND                          : CD31      : gnd    :                   :         :           :                 : --           
+VCCP                         : CD34      : power  :                   : 0.8V    :           :                 : --           
+VCCP                         : CD37      : power  :                   : 0.8V    :           :                 : --           
+GND                          : CD40      : gnd    :                   :         :           :                 : --           
+VCC                          : CD44      : power  :                   : 0.8V    :           :                 : --           
+VCC                          : CD46      : power  :                   : 0.8V    :           :                 : --           
+GND                          : CD49      : gnd    :                   :         :           :                 : --           
+VCCFUSEWR_SDM                : CD52      : power  :                   : 1.8V    :           :                 : --           
+VCCH_SDM                     : CD54      : power  :                   : 1.0V    :           :                 : --           
+GND                          : CD57      : gnd    :                   :         :           :                 : --           
+DNU                          : CD60      :        :                   :         :           :                 : --           
+GND                          : CE4       : gnd    :                   :         :           :                 : --           
+GPIO1_D[33]                  : CE6       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 151ps        
+GPIO1_D[25]                  : CE8       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 114ps        
+GPIO1_D[24]                  : CE11      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 125ps        
+GPIO1_D[5]                   : CE14      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 65ps         
+GND                          : CE16      : gnd    :                   :         :           :                 : --           
+ADC_CS_n                     : CE19      : output : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 78ps         
+HDMI_MCLK                    : CF1       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 80ps         
+HDMI_TX_INT                  : CF2       : input  : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 81ps         
+VREFN_ADC                    : CF74      :        :                   :         : SDM       :                 : 97ps         
+VREFP_ADC                    : CF75      :        :                   :         : SDM       :                 : 96ps         
+GPIO1_D[4]                   : CG23      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 101ps        
+GPIO1_D[1]                   : CG26      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 105ps        
+GND                          : CG29      : gnd    :                   :         :           :                 : --           
+VCCIO_PIO_2A_T               : CG31      : power  :                   : 1.1V    : 2A_T      :                 : --           
+VCCP                         : CG34      : power  :                   : 0.8V    :           :                 : --           
+GND                          : CG37      : gnd    :                   :         :           :                 : --           
+VCC                          : CG40      : power  :                   : 0.8V    :           :                 : --           
+VCC                          : CG44      : power  :                   : 0.8V    :           :                 : --           
+GND                          : CG46      : gnd    :                   :         :           :                 : --           
+VCCBAT                       : CG49      : power  :                   : 1.8V    :           :                 : --           
+VCCADC                       : CG52      : power  :                   : 1.8V    :           :                 : --           
+GND                          : CG54      : gnd    :                   :         :           :                 : --           
+DNU                          : CG57      :        :                   :         :           :                 : --           
+DNU                          : CG60      :        :                   :         :           :                 : --           
+GPIO1_D[29]                  : CH4       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 120ps        
+ADC_SCK                      : CH6       : output : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 146ps        
+GND                          : CH8       : gnd    :                   :         :           :                 : --           
+GPIO1_D[11]                  : CH11      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 127ps        
+GPIO1_D[9]                   : CH14      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 63ps         
+GPIO1_D[7]                   : CH16      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 54ps         
+ADC_SDO                      : CH19      : input  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 69ps         
+FPGA_UART_TX                 : CJ1       : output : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 82ps         
+HDMI_TX_DE                   : CJ2       : output : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 82ps         
+VSIGP_1                      : CJ74      :        :                   :         : SDM       :                 : 104ps        
+VSIGN_1                      : CJ75      :        :                   :         : SDM       :                 : 108ps        
+GND                          : CK64      : gnd    :                   :         :           :                 : --           
+~ALTERA_AS_DATA1~            : CK67      : bidir  : 1.8-V             :         : SDM       : N               : 132ps        
+SDM_IO10                     : CK69      :        :                   :         : SDM       :                 : 143ps        
+TEMPDIODE0Ap                 : CK71      :        :                   :         : SDM       :                 : 101ps        
+GND                          : CK72      : gnd    :                   :         :           :                 : --           
+GND                          : CL23      : gnd    :                   :         :           :                 : --           
+GND                          : CL26      : gnd    :                   :         :           :                 : --           
+VCCIO_HVIO_6A                : CL29      : power  :                   : 3.3V    : 6A        :                 : --           
+VCCIO_PIO_2A_T               : CL31      : power  :                   : 1.1V    : 2A_T      :                 : --           
+GND                          : CL34      : gnd    :                   :         :           :                 : --           
+VCCIO_PIO_2A_B               : CL37      : power  :                   : 1.1V    : 2A_B      :                 : --           
+VCC                          : CL40      : power  :                   : 0.8V    :           :                 : --           
+GND                          : CL44      : gnd    :                   :         :           :                 : --           
+VCCPLL_SDM                   : CL46      : power  :                   : 1.8V    :           :                 : --           
+VCCPLLDIG_SDM                : CL49      : power  :                   : 0.8V    :           :                 : --           
+GND                          : CL52      : gnd    :                   :         :           :                 : --           
+VCCPT                        : CL54      : power  :                   : 1.8V    :           :                 : --           
+VCCPT                        : CL57      : power  :                   : 1.8V    :           :                 : --           
+GND                          : CL60      : gnd    :                   :         :           :                 : --           
+HDMI_TX_D[20]                : CM1       : output : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 87ps         
+GND                          : CM2       : gnd    :                   :         :           :                 : --           
+GND                          : CM74      : gnd    :                   :         :           :                 : --           
+NC                           : CM75      :        :                   :         :           :                 : --           
+~ALTERA_AS_DATA0~            : CN64      : bidir  : 1.8-V             :         : SDM       : N               : 77ps         
+~ALTERA_AS_nCSO2,ALTERA_MSEL1~ : CN67      : output, input : 1.8-V             :         : SDM       : N               : 148ps        
+GND                          : CN69      : gnd    :                   :         :           :                 : --           
+~ALTERA_AS_nCSO1,ALTERA_MSEL2~ : CN71      : output, input : 1.8-V             :         : SDM       : N               : 111ps        
+TEMPDIODE0An                 : CN72      :        :                   :         : SDM       :                 : 99ps         
+HDMI_TX_D[22]                : CP1       : output : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 86ps         
+HDMI_TX_D[19]                : CP2       : output : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 86ps         
+DNU                          : CP74      :        :                   :         :           :                 : --           
+DNU                          : CP75      :        :                   :         :           :                 : --           
+GND                          : CR4       : gnd    :                   :         :           :                 : --           
+GPIO1_D[10]                  : CR6       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 98ps         
+ADC_SDI                      : CR8       : output : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 98ps         
+GPIO1_D[15]                  : CR11      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 66ps         
+GPIO1_D[13]                  : CR14      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 66ps         
+GND                          : CR16      : gnd    :                   :         :           :                 : --           
+GPIO1_D[14]                  : CR19      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 76ps         
+DNU                          : CT23      :        :                   :         :           :                 : --           
+VCCIO_HVIO_6B                : CT26      : power  :                   : 3.3V    : 6B        :                 : --           
+VCCIO_HVIO_6A                : CT29      : power  :                   : 3.3V    : 6A        :                 : --           
+GND                          : CT31      : gnd    :                   :         :           :                 : --           
+DNU                          : CT34      :        :                   :         :           :                 : --           
+VCCIO_PIO_2A_B               : CT37      : power  :                   : 1.1V    : 2A_B      :                 : --           
+GND                          : CT40      : gnd    :                   :         :           :                 : --           
+VCC                          : CT44      : power  :                   : 0.8V    :           :                 : --           
+NC                           : CT46      :        :                   :         :           :                 : --           
+GND                          : CT49      : gnd    :                   :         :           :                 : --           
+DNU                          : CT52      :        :                   :         :           :                 : --           
+VCC_IO_SDM                   : CT54      : power  :                   : 0.8V    :           :                 : --           
+GND                          : CT57      : gnd    :                   :         :           :                 : --           
+VCCPT_HVIO                   : CT60      : power  :                   : 1.8V    :           :                 : --           
+GND                          : CU1       : gnd    :                   :         :           :                 : --           
+HDMI_TX_D[23]                : CU2       : output : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 90ps         
+GND                          : CU74      : gnd    :                   :         :           :                 : --           
+GND                          : CU75      : gnd    :                   :         :           :                 : --           
+GPIO1_D[22]                  : CV4       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 81ps         
+GPIO1_D[12]                  : CV6       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 84ps         
+GND                          : CV8       : gnd    :                   :         :           :                 : --           
+GPIO1_D[17]                  : CV11      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 71ps         
+GPIO1_D[18]                  : CV14      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 90ps         
+GPIO1_D[8]                   : CV16      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 90ps         
+GPIO1_D[16]                  : CV19      : bidir  : 3.3-V LVCMOS      : 3.3V    : 6A        : Y               : 79ps         
+DNU                          : CW23      :        :                   :         :           :                 : --           
+VCCIO_HVIO_6B                : CW26      : power  :                   : 3.3V    : 6B        :                 : --           
+GND                          : CW29      : gnd    :                   :         :           :                 : --           
+VCCPT_HVIO                   : CW31      : power  :                   : 1.8V    :           :                 : --           
+VCCPT_HVIO                   : CW34      : power  :                   : 1.8V    :           :                 : --           
+GND                          : CW37      : gnd    :                   :         :           :                 : --           
+VCC                          : CW40      : power  :                   : 0.8V    :           :                 : --           
+VCC                          : CW44      : power  :                   : 0.8V    :           :                 : --           
+GND                          : CW46      : gnd    :                   :         :           :                 : --           
+VCCIO_SDM                    : CW49      : power  :                   : 1.8V    :           :                 : --           
+VCCL_ADC_SDM                 : CW52      : power  :                   : 0.8V    :           :                 : --           
+GND                          : CW54      : gnd    :                   :         :           :                 : --           
+VCCIO_PIO_SDM                : CW57      : power  :                   : 1.2V    :           :                 : --           
+VCCPT_HVIO                   : CW60      : power  :                   : 1.8V    :           :                 : --           
+GND                          : CY64      : gnd    :                   :         :           :                 : --           
+TMS                          : CY67      : input  :                   :         : SDM       :                 : 147ps        
+~ALTERA_AS_CLK~              : CY69      : output : 1.8-V             :         : SDM       : N               : 147ps        
+~ALTERA_AS_nRST~             : CY71      : output : 1.8-V             :         : SDM       : N               : 96ps         
+GND                          : CY72      : gnd    :                   :         :           :                 : --           
+HPS_ENET_MDC                 : D71       : output : 1.8-V             :         : HPS       : Y               : 135ps        
+GND                          : D72       : gnd    :                   :         :           :                 : --           
+HDMI_TX_D[17]                : DA1       : output : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 93ps         
+HDMI_TX_D[21]                : DA2       : output : 3.3-V LVCMOS      : 3.3V    : 6F        : Y               : 93ps         
+~CONF_DONE~                  : DA74      : output : 1.8-V             :         : SDM       : N               : 104ps        
+SDM_IO13                     : DA75      :        :                   :         : SDM       :                 : 106ps        
+~ALTERA_AS_nCSO3~            : DB71      : output : 1.8-V             :         : SDM       : N               : 108ps        
+~ALTERA_OSC_CLK_1~           : DB72      : input  : 1.8-V             :         : SDM       : N               : 111ps        
+GPIO1_D[31]                  : DC1       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 92ps         
+GPIO1_D[30]                  : DC2       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 88ps         
+~ALTERA_AS_DATA2~            : DC74      : bidir  : 1.8-V             :         : SDM       : N               : 108ps        
+~ALTERA_AS_DATA3~            : DC75      : bidir  : 1.8-V             :         : SDM       : N               : 111ps        
+GPIO1_D[23]                  : DD3       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 92ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD9       :        :                   : 1.1V    : 2A_T      :                 : 100ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD12      :        :                   : 1.1V    : 2A_T      :                 : 99ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD18      :        :                   : 1.1V    : 2A_T      :                 : 85ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD21      :        :                   : 1.1V    : 2A_T      :                 : 84ps         
+SW[1]                        : DD24      : input  : 1.1-V             : 1.1V    : 2A_T      : Y               : 81ps         
+SW[2]                        : DD27      : input  : 1.1-V             : 1.1V    : 2A_T      : Y               : 81ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD32      :        :                   : 1.1V    : 2A_T      :                 : 89ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD35      :        :                   : 1.1V    : 2A_T      :                 : 90ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD39      :        :                   : 1.1V    : 2A_B      :                 : 80ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD42      :        :                   : 1.1V    : 2A_B      :                 : 79ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD48      :        :                   : 1.1V    : 2A_B      :                 : 103ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD51      :        :                   : 1.1V    : 2A_B      :                 : 104ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD56      :        :                   : 1.1V    : 2A_B      :                 : 105ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD59      :        :                   : 1.1V    : 2A_B      :                 : 104ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD62      :        :                   : 1.1V    : 2A_B      :                 : 126ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DD65      :        :                   : 1.1V    : 2A_B      :                 : 126ps        
+GPIO1_D[26]                  : DE1       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 96ps         
+GND                          : DE2       : gnd    :                   :         :           :                 : --           
+GND                          : DE74      : gnd    :                   :         :           :                 : --           
+NC                           : DE75      :        :                   :         :           :                 : --           
+GPIO1_D[20]                  : DF3       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 89ps         
+GND                          : DF9       : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DF12      :        :                   : 1.1V    : 2A_T      :                 : 92ps         
+GND                          : DF18      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DF21      :        :                   : 1.1V    : 2A_T      :                 : 96ps         
+GND                          : DF24      : gnd    :                   :         :           :                 : --           
+SW[3]                        : DF27      : input  : 1.1-V             : 1.1V    : 2A_T      : Y               : 83ps         
+GND                          : DF32      : gnd    :                   :         :           :                 : --           
+LED[0]                       : DF35      : output : 1.1-V             : 1.1V    : 2A_T      : Y               : 88ps         
+GND                          : DF39      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DF42      :        :                   : 1.1V    : 2A_B      :                 : 83ps         
+GND                          : DF48      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DF51      :        :                   : 1.1V    : 2A_B      :                 : 81ps         
+GND                          : DF56      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DF59      :        :                   : 1.1V    : 2A_B      :                 : 94ps         
+GND                          : DF62      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DF65      :        :                   : 1.1V    : 2A_B      :                 : 123ps        
+~HPS_COLD_nRESET~            : DG71      : bidir  : 1.8-V             :         : SDM       : N               : 98ps         
+GND                          : DG72      : gnd    :                   :         :           :                 : --           
+GPIO1_D[27]                  : DH1       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 99ps         
+GPIO1_D[28]                  : DH2       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 96ps         
+NC                           : DH74      :        :                   :         :           :                 : --           
+RREF_SDM                     : DH75      :        :                   :         : SDM       :                 : 143ps        
+GPIO1_D[19]                  : DJ3       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 91ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DJ9       :        :                   : 1.1V    : 2A_T      :                 : 89ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DJ12      :        :                   : 1.1V    : 2A_T      :                 : 94ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DJ18      :        :                   : 1.1V    : 2A_T      :                 : 80ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DJ21      :        :                   : 1.1V    : 2A_T      :                 : 96ps         
+HDMI_TX_CLK                  : DJ24      : output : 1.1-V             : 1.1V    : 2A_T      : Y               : 74ps         
+LED[6]                       : DJ27      : output : 1.1-V             : 1.1V    : 2A_T      : Y               : 83ps         
+LED[1]                       : DJ32      : output : 1.1-V             : 1.1V    : 2A_T      : Y               : 68ps         
+CLOCK0_50                    : DJ35      : input  : 1.1-V             : 1.1V    : 2A_T      : Y               : 89ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DJ39      :        :                   : 1.1V    : 2A_B      :                 : 64ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DJ42      :        :                   : 1.1V    : 2A_B      :                 : 84ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DJ48      :        :                   : 1.1V    : 2A_B      :                 : 81ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DJ51      :        :                   : 1.1V    : 2A_B      :                 : 83ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DJ56      :        :                   : 1.1V    : 2A_B      :                 : 78ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DJ59      :        :                   : 1.1V    : 2A_B      :                 : 95ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DJ62      :        :                   : 1.1V    : 2A_B      :                 : 107ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DJ65      :        :                   : 1.1V    : 2A_B      :                 : 123ps        
+GND                          : DK3       : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DK9       :        :                   : 1.1V    : 2A_T      :                 : 89ps         
+GND                          : DK12      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DK18      :        :                   : 1.1V    : 2A_T      :                 : 82ps         
+GND                          : DK21      : gnd    :                   :         :           :                 : --           
+SW[0]                        : DK24      : input  : 1.1-V             : 1.1V    : 2A_T      : Y               : 75ps         
+GND                          : DK27      : gnd    :                   :         :           :                 : --           
+FAN_ALERT_n                  : DK32      : input  : 1.1-V             : 1.1V    : 2A_T      : Y               : 69ps         
+GND                          : DK35      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DK39      :        :                   : 1.1V    : 2A_B      :                 : 65ps         
+GND                          : DK42      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DK48      :        :                   : 1.1V    : 2A_B      :                 : 82ps         
+GND                          : DK51      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DK56      :        :                   : 1.1V    : 2A_B      :                 : 79ps         
+GND                          : DK59      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DK62      :        :                   : 1.1V    : 2A_B      :                 : 107ps        
+GND                          : DK65      : gnd    :                   :         :           :                 : --           
+NC                           : DL71      :        :                   :         :           :                 : --           
+GND                          : DL72      : gnd    :                   :         :           :                 : --           
+GND                          : DM1       : gnd    :                   :         :           :                 : --           
+GPIO1_D[2]                   : DM2       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 97ps         
+GND                          : DM74      : gnd    :                   :         :           :                 : --           
+GND                          : DM75      : gnd    :                   :         :           :                 : --           
+GND                          : DN1       : gnd    :                   :         :           :                 : --           
+GPIO1_D[21]                  : DN2       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6B        : Y               : 105ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN3       :        :                   : 1.1V    : 2A_T      :                 : 107ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN7       :        :                   : 1.1V    : 2A_T      :                 : 107ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN10      :        :                   : 1.1V    : 2A_T      :                 : 97ps         
+GND                          : DN13      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN15      :        :                   : 1.1V    : 2A_T      :                 : 95ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN17      :        :                   : 1.1V    : 2A_T      :                 : 88ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN20      :        :                   : 1.1V    : 2A_T      :                 : 86ps         
+LED[2]                       : DN22      : output : 1.1-V             : 1.1V    : 2A_T      : Y               : 85ps         
+GND                          : DN23      : gnd    :                   :         :           :                 : --           
+LED[4]                       : DN25      : output : 1.1-V             : 1.1V    : 2A_T      : Y               : 83ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN28      :        :                   : 1.1V    : 2A_T      :                 : 79ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN30      :        :                   : 1.1V    : 2A_T      :                 : 87ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN33      :        :                   : 1.1V    : 2A_T      :                 : 89ps         
+GND                          : DN36      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN38      :        :                   : 1.1V    : 2A_T      :                 : 88ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN41      :        :                   : 1.1V    : 2A_B      :                 : 75ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN43      :        :                   : 1.1V    : 2A_B      :                 : 77ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN45      :        :                   : 1.1V    : 2A_B      :                 : 81ps         
+GND                          : DN47      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN50      :        :                   : 1.1V    : 2A_B      :                 : 87ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN53      :        :                   : 1.1V    : 2A_B      :                 : 95ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN55      :        :                   : 1.1V    : 2A_B      :                 : 95ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN58      :        :                   : 1.1V    : 2A_B      :                 : 88ps         
+GND                          : DN60      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN61      :        :                   : 1.1V    : 2A_B      :                 : 96ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN63      :        :                   : 1.1V    : 2A_B      :                 : 99ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN66      :        :                   : 1.1V    : 2A_B      :                 : 112ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN68      :        :                   : 1.1V    : 2A_B      :                 : 126ps        
+GND                          : DN70      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN73      :        :                   : 1.1V    : 2A_B      :                 : 134ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DN74      :        :                   : 1.1V    : 2A_B      :                 : 134ps        
+GND                          : DN75      : gnd    :                   :         :           :                 : --           
+GND                          : DP2       : gnd    :                   :         :           :                 : --           
+GND                          : DP3       : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP7       :        :                   : 1.1V    : 2A_T      :                 : 98ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP10      :        :                   : 1.1V    : 2A_T      :                 : 123ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP13      :        :                   : 1.1V    : 2A_T      :                 : 121ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP15      :        :                   : 1.1V    : 2A_T      :                 : 96ps         
+GND                          : DP17      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP20      :        :                   : 1.1V    : 2A_T      :                 : 90ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP22      :        :                   : 1.1V    : 2A_T      :                 : 87ps         
+LED[3]                       : DP23      : output : 1.1-V             : 1.1V    : 2A_T      : Y               : 86ps         
+LED[5]                       : DP25      : output : 1.1-V             : 1.1V    : 2A_T      : Y               : 85ps         
+GND                          : DP28      : gnd    :                   :         :           :                 : --           
+LED[7]                       : DP30      : output : 1.1-V             : 1.1V    : 2A_T      : Y               : 80ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP33      :        :                   : 1.1V    : 2A_T      :                 : 88ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP36      :        :                   : 1.1V    : 2A_T      :                 : 89ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP38      :        :                   : 1.1V    : 2A_T      :                 : 90ps         
+GND                          : DP41      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP43      :        :                   : 1.1V    : 2A_B      :                 : 74ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP45      :        :                   : 1.1V    : 2A_B      :                 : 76ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP47      :        :                   : 1.1V    : 2A_B      :                 : 80ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP50      :        :                   : 1.1V    : 2A_B      :                 : 88ps         
+GND                          : DP53      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP55      :        :                   : 1.1V    : 2A_B      :                 : 96ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP58      :        :                   : 1.1V    : 2A_B      :                 : 95ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP60      :        :                   : 1.1V    : 2A_B      :                 : 89ps         
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP61      :        :                   : 1.1V    : 2A_B      :                 : 97ps         
+GND                          : DP63      : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP66      :        :                   : 1.1V    : 2A_B      :                 : 101ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP68      :        :                   : 1.1V    : 2A_B      :                 : 113ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : DP70      :        :                   : 1.1V    : 2A_B      :                 : 125ps        
+GND                          : DP73      : gnd    :                   :         :           :                 : --           
+GND                          : DP74      : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQ[17]               : E24       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 85ps         
+GND                          : E27       : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQS_n[2]             : E32       : bidir  : Differential 1.1-V LVSTL : 1.1V    : 3A_T      : Y               : 81ps         
+GND                          : E35       : gnd    :                   :         :           :                 : --           
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[11].pad : E39       : bidir  : None              : 1.1V    : 3A_B      : N               : 82ps         
+GND                          : E42       : gnd    :                   :         :           :                 : --           
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[7].pad : E48       : bidir  : None              : 1.1V    : 3A_B      : N               : 92ps         
+GND                          : E51       : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQ[3]                : E56       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 107ps        
+GND                          : E59       : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQS_n[0]             : E62       : bidir  : Differential 1.1-V LVSTL : 1.1V    : 3A_B      : Y               : 111ps        
+GND                          : E65       : gnd    :                   :         :           :                 : --           
+GND                          : F1        : gnd    :                   :         :           :                 : --           
+GPIO0_D[7]                   : F2        : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 107ps        
+HPS_IOB_21                   : F74       :        :                   :         : HPS       :                 : 145ps        
+HPS_KEY                      : F75       : bidir  : 1.8-V             :         : HPS       : Y               : 138ps        
+LPDDR4A_DQ[16]               : G24       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 85ps         
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[12].pad : G27       : bidir  : None              : 1.1V    : 3A_T      : N               : 93ps         
+LPDDR4A_DQS[2]               : G32       : bidir  : Differential 1.1-V LVSTL : 1.1V    : 3A_T      : Y               : 81ps         
+LPDDR4A_DQ[22]               : G35       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 91ps         
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[10].pad : G39       : bidir  : None              : 1.1V    : 3A_B      : N               : 83ps         
+LPDDR4A_CK_n                 : G42       : output : Differential 1.1-V LVSTL : 1.1V    : 3A_B      : Y               : 98ps         
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[6].pad : G48       : bidir  : None              : 1.1V    : 3A_B      : N               : 93ps         
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[5].pad : G51       : bidir  : None              : 1.1V    : 3A_B      : N               : 100ps        
+LPDDR4A_DQ[2]                : G56       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 108ps        
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[0].pad : G59       : bidir  : None              : 1.1V    : 3A_B      : N               : 112ps        
+LPDDR4A_DQS[0]               : G62       : bidir  : Differential 1.1-V LVSTL : 1.1V    : 3A_B      : Y               : 112ps        
+LPDDR4A_DQ[4]                : G65       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 121ps        
+GPIO0_D[10]                  : H4        : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 111ps        
+GPIO0_D[13]                  : H6        : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 107ps        
+GND                          : H8        : gnd    :                   :         :           :                 : --           
+GPIO0_D[15]                  : H11       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 100ps        
+GPIO0_D[11]                  : H14       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 94ps         
+GPIO0_D[0]                   : H16       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 93ps         
+GPIO0_D[26]                  : H19       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 93ps         
+GND                          : J24       : gnd    :                   :         :           :                 : --           
+LPDDR4A_DM[2]                : J27       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 93ps         
+GND                          : J32       : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQ[18]               : J35       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 91ps         
+GND                          : J39       : gnd    :                   :         :           :                 : --           
+LPDDR4A_CK                   : J42       : output : Differential 1.1-V LVSTL : 1.1V    : 3A_B      : Y               : 100ps        
+GND                          : J48       : gnd    :                   :         :           :                 : --           
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[4].pad : J51       : bidir  : None              : 1.1V    : 3A_B      : N               : 100ps        
+GND                          : J56       : gnd    :                   :         :           :                 : --           
+LPDDR4A_DM[0]                : J59       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 113ps        
+GND                          : J62       : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQ[5]                : J65       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 122ps        
+HPS_IOB_19                   : K71       :        :                   :         : HPS       :                 : 130ps        
+GND                          : K72       : gnd    :                   :         :           :                 : --           
+GPIO0_D[6]                   : L1        : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 103ps        
+GND                          : L2        : gnd    :                   :         :           :                 : --           
+GND                          : L74       : gnd    :                   :         :           :                 : --           
+HPS_I2C_SDA                  : L75       : bidir  : 1.8-V             :         : HPS       : Y               : 131ps        
+LPDDR4A_DQ[23]               : M24       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 101ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : M27       :        :                   : 1.1V    : 3A_T      :                 : 86ps         
+LPDDR4A_DQ[20]               : M32       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 102ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : M35       :        :                   : 1.1V    : 3A_T      :                 : 81ps         
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[9].pad : M39       : bidir  : None              : 1.1V    : 3A_B      : N               : 103ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : M42       :        :                   : 1.1V    : 3A_T      :                 : 92ps         
+LPDDR4A_RESET_n              : M48       : output : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 116ps        
+LPDDR4A_DQ[10]               : M51       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 97ps         
+LPDDR4A_DQ[6]                : M56       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 122ps        
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[1].pad : M59       : bidir  : None              : 1.1V    : 3A_B      : N               : 90ps         
+LPDDR4A_DQ[7]                : M62       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 132ps        
+LPDDR4A_DQ[9]                : M65       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 114ps        
+HPS_UART_TX                  : N71       : output : 1.8-V             :         : HPS       : Y               : 120ps        
+HPS_I2C_SCL                  : N72       : bidir  : 1.8-V             :         : HPS       : Y               : 124ps        
+GPIO0_D[3]                   : P1        : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 101ps        
+GPIO0_D[8]                   : P2        : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 94ps         
+HPS_IOB_12                   : P74       :        :                   :         : HPS       :                 : 125ps        
+HPS_GSENSOR_I2C_EN           : P75       : bidir  : 1.8-V             :         : HPS       : Y               : 123ps        
+GND                          : R4        : gnd    :                   :         :           :                 : --           
+DRAM_ADDR[11]                : R6        : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 100ps        
+DRAM_ADDR[3]                 : R8        : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 93ps         
+DRAM_CLK                     : R11       : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 92ps         
+GPIO0_D[29]                  : R14       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 129ps        
+GND                          : R16       : gnd    :                   :         :           :                 : --           
+GPIO0_D[28]                  : R19       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 121ps        
+LPDDR4A_DQ[21]               : T24       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 101ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : T27       :        :                   : 1.1V    : 3A_T      :                 : 85ps         
+LPDDR4A_DQ[19]               : T32       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_T      : Y               : 103ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : T35       :        :                   : 1.1V    : 3A_T      :                 : 83ps         
+soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_UNUSED[8].pad : T39       : bidir  : None              : 1.1V    : 3A_B      : N               : 102ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : T42       :        :                   : 1.1V    : 3A_T      :                 : 90ps         
+LPDDR4A_RZQ                  : T48       : input  : 1.1-V             : 1.1V    : 3A_B      : Y               : 116ps        
+LPDDR4A_DQ[11]               : T51       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 97ps         
+LPDDR4A_DQ[1]                : T56       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 122ps        
+LPDDR4A_DM[1]                : T59       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 89ps         
+LPDDR4A_DQ[0]                : T62       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 133ps        
+LPDDR4A_DQ[14]               : T65       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 113ps        
+GND                          : U1        : gnd    :                   :         :           :                 : --           
+GPIO0_D[5]                   : U2        : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 92ps         
+HPS_IOB_9                    : U74       :        :                   :         : HPS       :                 : 116ps        
+GND                          : U75       : gnd    :                   :         :           :                 : --           
+DRAM_ADDR[6]                 : V4        : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 102ps        
+DRAM_RAS_n                   : V6        : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 97ps         
+GND                          : V8        : gnd    :                   :         :           :                 : --           
+DRAM_ADDR[9]                 : V11       : output : 1.8-V LVCMOS      : 1.8V    : 6G        : Y               : 95ps         
+GPIO0_D[31]                  : V14       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 138ps        
+CLOCK1_50                    : V16       : input  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 110ps        
+GPIO0_D[30]                  : V19       : bidir  : 3.3-V LVCMOS      : 3.3V    : 6C        : Y               : 108ps        
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : W24       :        :                   : 1.1V    : 3A_T      :                 : 93ps         
+GND                          : W27       : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : W32       :        :                   : 1.1V    : 3A_T      :                 : 95ps         
+GND                          : W35       : gnd    :                   :         :           :                 : --           
+RESERVED_INPUT_WITHOUT_WEAK_PULLUP : W39       :        :                   : 1.1V    : 3A_T      :                 : 85ps         
+GND                          : W42       : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQ[13]               : W48       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 98ps         
+GND                          : W51       : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQS_n[1]             : W56       : bidir  : Differential 1.1-V LVSTL : 1.1V    : 3A_B      : Y               : 117ps        
+GND                          : W59       : gnd    :                   :         :           :                 : --           
+LPDDR4A_DQ[8]                : W62       : bidir  : 1.1-V LVSTL       : 1.1V    : 3A_B      : Y               : 105ps        
+GND                          : W65       : gnd    :                   :         :           :                 : --           
+GPIO0_D[1]                   : Y1        : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 104ps        
+GPIO0_D[4]                   : Y2        : bidir  : 3.3-V LVCMOS      : 3.3V    : 6D        : Y               : 117ps        
+HPS_SD_DATA[3]               : Y74       : bidir  : 1.8-V             :         : HPS       : Y               : 118ps        
+HPS_GSENSOR_INT              : Y75       : bidir  : 1.8-V             :         : HPS       : Y               : 120ps        

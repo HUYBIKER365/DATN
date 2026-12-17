@@ -1,0 +1,36 @@
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_TOOL_NAME "QsysPrimePro"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_TOOL_VERSION "26.1.1"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_TOOL_ENV "QsysPrimePro"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_TOOL_VENDOR_NAME "RSF"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_TOP_LEVEL_COMPONENT_NAME "f2sdram_adapter"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name PRE_COMPILED_MODULE "ON"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name OCS_IP_FILE [file join $::quartus(qip_path) "../hps_subsys_f2sdram_adapter_0.ip"]
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name OCS_IP_TYPE "f2sdram_adapter"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name OCS_IP_VERSION "1.0"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name OCS_IP_HASH "ebbsmiq"
+set_global_assignment -library "hps_subsys_f2sdram_adapter_0" -name SOPCINFO_FILE [file join $::quartus(qip_path) "hps_subsys_f2sdram_adapter_0.sopcinfo"]
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name SLD_INFO "QSYS_NAME hps_subsys_f2sdram_adapter_0 HAS_SOPCINFO 1 GENERATION_ID 0"
+set_global_assignment -library "hps_subsys_f2sdram_adapter_0" -name MISC_FILE [file join $::quartus(qip_path) "hps_subsys_f2sdram_adapter_0.cmp"]
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_TARGETED_DEVICE_FAMILY "Agilex 5"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_GENERATED_DEVICE_FAMILY "{Agilex 5}"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_QSYS_MODE "STANDALONE"
+set_global_assignment -name SYNTHESIS_ONLY_QIP ON
+set_global_assignment -library "hps_subsys_f2sdram_adapter_0" -name MISC_FILE [file join $::quartus(qip_path) "../hps_subsys_f2sdram_adapter_0.ip"]
+
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0_f2sdram_adapter_10_ebbsmiq" -library "f2sdram_adapter_10" -name IP_COMPONENT_NAME "aHBzX3N1YnN5c19mMnNkcmFtX2FkYXB0ZXJfMF9mMnNkcmFtX2FkYXB0ZXJfMTBfZWJic21pcQ=="
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0_f2sdram_adapter_10_ebbsmiq" -library "f2sdram_adapter_10" -name IP_COMPONENT_DISPLAY_NAME "ZjJzZHJhbV9hZGFwdGVy"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0_f2sdram_adapter_10_ebbsmiq" -library "f2sdram_adapter_10" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0_f2sdram_adapter_10_ebbsmiq" -library "f2sdram_adapter_10" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0_f2sdram_adapter_10_ebbsmiq" -library "f2sdram_adapter_10" -name IP_COMPONENT_AUTHOR "UlNG"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0_f2sdram_adapter_10_ebbsmiq" -library "f2sdram_adapter_10" -name IP_COMPONENT_VERSION "MS4w"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_COMPONENT_NAME "aHBzX3N1YnN5c19mMnNkcmFtX2FkYXB0ZXJfMA=="
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_COMPONENT_DISPLAY_NAME "c3lzdGVt"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_COMPONENT_REPORT_HIERARCHY "On"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_COMPONENT_AUTHOR "UlNG"
+set_global_assignment -entity "hps_subsys_f2sdram_adapter_0" -library "hps_subsys_f2sdram_adapter_0" -name IP_COMPONENT_VERSION "MS4w"
+
+
+set_global_assignment -library "f2sdram_adapter_10" -name VERILOG_FILE [file join $::quartus(qip_path) "f2sdram_adapter_10/synth/hps_subsys_f2sdram_adapter_0_f2sdram_adapter_10_ebbsmiq.v"]
+set_global_assignment -library "hps_subsys_f2sdram_adapter_0" -name VERILOG_FILE [file join $::quartus(qip_path) "synth/hps_subsys_f2sdram_adapter_0.v"]
+

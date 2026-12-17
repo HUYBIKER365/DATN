@@ -1,0 +1,5 @@
+# TCL commands history
+# Sat Sep 12 00:40:20 2026
+dni::selection -action set -object {unfolded_instance::golden_top::debounce_inst}
+dni::selection -action set -object {}
+dni::selection -action set -object {unfolded_instance_bus::golden_top::heartbeat_count}

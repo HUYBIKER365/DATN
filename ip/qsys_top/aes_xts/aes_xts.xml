@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<deploy
+ date="2026.09.07.22:19:04"
+ outputDirectory="C:/Users/Lytn04/Desktop/Agilex_5/GHRD/ip/qsys_top/aes_xts/">
+ <perimeter>
+  <parameter
+     name="AUTO_GENERATION_ID"
+     type="Integer"
+     defaultValue="0"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_UNIQUE_ID"
+     type="String"
+     defaultValue=""
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_FAMILY"
+     type="String"
+     defaultValue="Agilex 5"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE"
+     type="String"
+     defaultValue="A5EB013BB23BE4SCS"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_SPEEDGRADE"
+     type="String"
+     defaultValue="4"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_BOARD"
+     type="String"
+     defaultValue="default"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_CLOCK_CLOCK_RATE"
+     type="Long"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_CLOCK_CLOCK_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_CLOCK_RESET_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_AVALON_SLAVE_CPU_INFO_ID"
+     type="String"
+     defaultValue=""
+     onHdl="0"
+     affectsHdl="1" />
+  <interface name="clock" kind="clock" start="0">
+   <property name="clockRate" value="0" />
+   <property name="externallyDriven" value="false" />
+   <property name="ptfSchematicName" value="" />
+   <port name="clk" direction="input" role="clk" width="1" />
+  </interface>
+  <interface name="reset_sink" kind="reset" start="0">
+   <property name="associatedClock" value="clock" />
+   <property name="synchronousEdges" value="DEASSERT" />
+   <port name="rst_n" direction="input" role="reset_n" width="1" />
+  </interface>
+  <interface name="avalon_streaming_sink" kind="avalon_streaming" start="0">
+   <property name="associatedClock" value="clock" />
+   <property name="associatedReset" value="reset_sink" />
+   <property name="beatsPerCycle" value="1" />
+   <property name="dataBitsPerSymbol" value="8" />
+   <property name="emptyWithinPacket" value="false" />
+   <property name="errorDescriptor" value="" />
+   <property name="firstSymbolInHighOrderBits" value="true" />
+   <property name="highOrderSymbolAtMSB" value="false" />
+   <property name="maxChannel" value="0" />
+   <property name="packetDescription" value="" />
+   <property name="prSafe" value="false" />
+   <property name="readyAllowance" value="0" />
+   <property name="readyLatency" value="0" />
+   <property name="symbolsPerBeat" value="1" />
+   <port name="valid_in" direction="input" role="valid" width="1" />
+   <port name="data_in" direction="input" role="data" width="128" />
+   <port name="ready_in" direction="output" role="ready" width="1" />
+  </interface>
+  <interface name="avalon_streaming_source" kind="avalon_streaming" start="1">
+   <property name="associatedClock" value="clock" />
+   <property name="associatedReset" value="reset_sink" />
+   <property name="beatsPerCycle" value="1" />
+   <property name="dataBitsPerSymbol" value="8" />
+   <property name="emptyWithinPacket" value="false" />
+   <property name="errorDescriptor" value="" />
+   <property name="firstSymbolInHighOrderBits" value="true" />
+   <property name="highOrderSymbolAtMSB" value="false" />
+   <property name="maxChannel" value="0" />
+   <property name="packetDescription" value="" />
+   <property name="prSafe" value="false" />
+   <property name="readyAllowance" value="0" />
+   <property name="readyLatency" value="0" />
+   <property name="symbolsPerBeat" value="1" />
+   <port name="valid_out" direction="output" role="valid" width="1" />
+   <port name="data_out" direction="output" role="data" width="128" />
+   <port name="ready_out" direction="input" role="ready" width="1" />
+  </interface>
+  <interface name="avalon_slave" kind="avalon" start="0">
+   <property name="addressAlignment" value="DYNAMIC" />
+   <property name="addressGroup" value="0" />
+   <property name="addressSpan" value="128" />
+   <property name="addressUnits" value="SYMBOLS" />
+   <property name="alwaysBurstMaxBurst" value="false" />
+   <property name="associatedClock" value="clock" />
+   <property name="associatedReset" value="reset_sink" />
+   <property name="bitsPerSymbol" value="8" />
+   <property name="bridgedAddressOffset" value="0" />
+   <property name="bridgesToMaster" value="" />
+   <property name="burstOnBurstBoundariesOnly" value="false" />
+   <property name="burstcountUnits" value="WORDS" />
+   <property name="constantBurstBehavior" value="false" />
+   <property name="explicitAddressSpan" value="0" />
+   <property name="holdTime" value="0" />
+   <property name="interleaveBursts" value="false" />
+   <property name="isBigEndian" value="false" />
+   <property name="isFlash" value="false" />
+   <property name="isMemoryDevice" value="false" />
+   <property name="isNonVolatileStorage" value="false" />
+   <property name="linewrapBursts" value="false" />
+   <property name="maximumPendingReadTransactions" value="0" />
+   <property name="maximumPendingWriteTransactions" value="0" />
+   <property name="minimumReadLatency" value="1" />
+   <property name="minimumResponseLatency" value="1" />
+   <property name="minimumUninterruptedRunLength" value="1" />
+   <property name="prSafe" value="false" />
+   <property name="printableDevice" value="false" />
+   <property name="readLatency" value="0" />
+   <property name="readWaitStates" value="1" />
+   <property name="readWaitTime" value="1" />
+   <property name="registerIncomingSignals" value="false" />
+   <property name="registerOutgoingSignals" value="false" />
+   <property name="setupTime" value="0" />
+   <property name="timingUnits" value="Cycles" />
+   <property name="transparentBridge" value="false" />
+   <property name="waitrequestAllowance" value="0" />
+   <property name="waitrequestTimeout" value="1024" />
+   <property name="wellBehavedWaitrequest" value="false" />
+   <property name="writeLatency" value="0" />
+   <property name="writeWaitStates" value="0" />
+   <property name="writeWaitTime" value="0" />
+   <property name="dfhFeatureGuid" value="0" />
+   <property name="dfhGroupId" value="0" />
+   <property name="dfhParameterId" value="" />
+   <property name="dfhParameterName" value="" />
+   <property name="dfhParameterVersion" value="" />
+   <property name="dfhParameterData" value="" />
+   <property name="dfhParameterDataLength" value="" />
+   <property name="dfhFeatureMajorVersion" value="0" />
+   <property name="dfhFeatureMinorVersion" value="0" />
+   <property name="dfhFeatureId" value="35" />
+   <property name="dfhFeatureType" value="3" />
+   <port name="address" direction="input" role="address" width="7" />
+   <port name="read" direction="input" role="read" width="1" />
+   <port name="write" direction="input" role="write" width="1" />
+   <port name="writedata" direction="input" role="writedata" width="32" />
+   <port name="readdata" direction="output" role="readdata" width="32" />
+  </interface>
+ </perimeter>
+ <entity kind="aes_xts" version="1.0" name="aes_xts">
+  <parameter name="AUTO_CLOCK_CLOCK_RATE" value="-1" />
+  <parameter name="AUTO_CLOCK_CLOCK_DOMAIN" value="-1" />
+  <parameter name="AUTO_CLOCK_RESET_DOMAIN" value="-1" />
+  <parameter name="AUTO_AVALON_SLAVE_CPU_INFO_ID" value="" />
+  <parameter name="AUTO_GENERATION_ID" value="0" />
+  <parameter name="AUTO_DEVICE" value="A5EB013BB23BE4SCS" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Agilex 5" />
+  <parameter name="AUTO_BOARD" value="default" />
+  <parameter name="AUTO_UNIQUE_ID" value="" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="4" />
+  <generatedFiles>
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\synth\aes_xts.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\synth\aes_xts.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file path="C:/Users/Lytn04/Desktop/Agilex_5/GHRD/ip/qsys_top/aes_xts.ip" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file path="C:/Users/Lytn04/Desktop/Agilex_5/GHRD/aes_xts_hw.tcl" />
+  </childSourceFiles>
+  <messages>
+   <message level="Info" culprit="aes_xts">"Generating: aes_xts"</message>
+   <message level="Info" culprit="aes_xts">"Generating: aes_xts_top_module"</message>
+  </messages>
+ </entity>
+ <entity kind="aes_xts" version="1.0" name="aes_xts_top_module">
+  <generatedFiles>
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_inv_sbox.hex"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_pipeline_cores.v"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_round_transforms.v"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_sbox.hex"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_sbox_m20k.v"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_setup_engine.v"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_xts_top_module.v"
+       attributes="TOP_LEVEL_FILE" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\auth_fifo.v"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\ghash_core.v"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_inv_sbox.hex"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_pipeline_cores.v"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_round_transforms.v"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_sbox.hex"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_sbox_m20k.v"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_setup_engine.v"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\aes_xts_top_module.v"
+       attributes="TOP_LEVEL_FILE" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\auth_fifo.v"
+       attributes="" />
+   <file
+       path="C:\Users\Lytn04\Desktop\Agilex_5\GHRD\ip\qsys_top\aes_xts\aes_xts_10\synth\ghash_core.v"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file path="C:/Users/Lytn04/Desktop/Agilex_5/GHRD/aes_xts_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator instantiator="aes_xts" as="aes_xts" />
+  <messages>
+   <message level="Info" culprit="aes_xts">"Generating: aes_xts_top_module"</message>
+  </messages>
+ </entity>
+</deploy>

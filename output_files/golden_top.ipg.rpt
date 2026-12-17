@@ -1,0 +1,107 @@
+IP Generation Report
+Sun Dec  6 01:19:41 2026
+Quartus Prime Version 26.1.1 Build 130 08/06/2026 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Settings
+  2. IP Summary
+  3. Generation Stages
+
+
+
++-----------------------------------------------+
+; Settings                                      ;
++------------------------+----------------------+
+; Option                 ; Setting              ;
++------------------------+----------------------+
+; IP Regeneration Policy ; Never Regenerate IPs ;
+; Parallel Enabled       ; true                 ;
+; Processes Spawned      ; 6                    ;
++------------------------+----------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; IP Summary                                                                                                                                                                                                            ;
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------+
+; IP File                                                                                                                                                                                            ; Elapsed Time (s) ;
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------+
+; C:/Users/Lytn04/AppData/Local/Temp/alt0692_11422980666404516561.dir/0023_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge.ip ; 0.864            ;
+; C:/Users/Lytn04/AppData/Local/Temp/alt0692_11422980666404516561.dir/0023_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio.ip   ; 0.627            ;
+; C:/Users/Lytn04/AppData/Local/Temp/alt0692_11422980666404516561.dir/0023_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4.ip ; 4.793            ;
+; C:/Users/Lytn04/AppData/Local/Temp/alt0692_11422980666404516561.dir/0023_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq.qsys                                                          ; 1.992            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/ip/qsys_top/clk_100.ip                                                                                                                                       ; 1.813            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/jtag_subsys/ip/jtag_subsys/jtag_clk.ip                                                                                                                       ; 1.318            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/ip/qsys_top/user_rst_clkgate_0.ip                                                                                                                            ; 1.305            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/hps_subsys/ip/hps_subsys/hps_subsys_f2sdram_adapter_0.ip                                                                                                     ; 1.986            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/hps_subsys/ip/hps_subsys/agilex_hps.ip                                                                                                                       ; 11.499           ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/jtag_subsys/jtag_subsys.qsys                                                                                                                                 ; 4.508            ;
+; C:/Users/Lytn04/AppData/Local/Temp/alt0703_5930066993440838056.dir/0017_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge.ip  ; 0.948            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/peripheral_subsys/ip/peripheral_subsys/periph_clk.ip                                                                                                         ; 0.452            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/ip/qsys_top/aes_xts.ip                                                                                                                                       ; 0.546            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/jtag_subsys/ip/jtag_subsys/hps_m.ip                                                                                                                          ; 2.085            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/peripheral_subsys/peripheral_subsys.qsys                                                                                                                     ; 11.777           ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/ip/qsys_top/dma1.ip                                                                                                                                          ; 2.407            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/jtag_subsys/ip/jtag_subsys/jtag_rst_in.ip                                                                                                                    ; 0.726            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/qsys_top.qsys                                                                                                                                                ; 17.031           ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid.ip                                                                                                              ; 0.639            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/peripheral_subsys/ip/peripheral_subsys/button_pio.ip                                                                                                         ; 1.403            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/ip/pll.ip                                                                                                                                                    ; 1.483            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/ip/qsys_top/rst_in.ip                                                                                                                                        ; 0.254            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/peripheral_subsys/ip/peripheral_subsys/dipsw_pio.ip                                                                                                          ; 1.66             ;
+; C:/Users/Lytn04/AppData/Local/Temp/alt0703_5930066993440838056.dir/0017_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4.ip  ; 6.277            ;
+; C:/Users/Lytn04/AppData/Local/Temp/alt0703_5930066993440838056.dir/0017_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio.ip    ; 1.153            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/jtag_subsys/ip/jtag_subsys/fpga_m.ip                                                                                                                         ; 1.009            ;
+; C:/Users/Lytn04/AppData/Local/Temp/alt0703_5930066993440838056.dir/0017_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq.qsys                                                           ; 2.979            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/hps_subsys/hps_subsys.qsys                                                                                                                                   ; 3.029            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/peripheral_subsys/ip/peripheral_subsys/pb_cpu_0.ip                                                                                                           ; 0.682            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/peripheral_subsys/ip/peripheral_subsys/periph_rst_in.ip                                                                                                      ; 0.231            ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps.ip                                                                                                                     ; 60.109           ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/jtag_subsys/ip/jtag_subsys/hps_f2sdram.ip                                                                                                                    ; 1.24             ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/ip/qsys_top/dma0.ip                                                                                                                                          ; 0.68             ;
+; C:/Users/Lytn04/Desktop/Agilex_5/GHRD/peripheral_subsys/ip/peripheral_subsys/led_pio.ip                                                                                                            ; 0.708            ;
+; C:/GHRD/jtag_subsys/ip/jtag_subsys/hps_m.ip                                                                                                                                                        ; 3.087            ;
+; C:/GHRD/ip/qsys_top/rst_in.ip                                                                                                                                                                      ; 1.443            ;
+; C:/GHRD/ip/qsys_top/user_rst_clkgate_0.ip                                                                                                                                                          ; 1.349            ;
+; C:/GHRD/peripheral_subsys/ip/peripheral_subsys/periph_rst_in.ip                                                                                                                                    ; 1.478            ;
+; C:/Users/Lytn04/AppData/Local/Temp/alt0724_8836081945230444699.dir/0013_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_bridge.ip  ; 1.036            ;
+; C:/GHRD/ip/qsys_top/clk_100.ip                                                                                                                                                                     ; 1.186            ;
+; C:/GHRD/jtag_subsys/ip/jtag_subsys/jtag_rst_in.ip                                                                                                                                                  ; 0.242            ;
+; C:/GHRD/qsys_top.qsys                                                                                                                                                                              ; 18.389           ;
+; C:/GHRD/peripheral_subsys/ip/peripheral_subsys/led_pio.ip                                                                                                                                          ; 1.833            ;
+; C:/GHRD/ip/qsys_top/dma1.ip                                                                                                                                                                        ; 1.838            ;
+; C:/GHRD/peripheral_subsys/ip/peripheral_subsys/dipsw_pio.ip                                                                                                                                        ; 2.064            ;
+; C:/Users/Lytn04/AppData/Local/Temp/alt0724_8836081945230444699.dir/0013_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_refclk_gpio.ip    ; 1.557            ;
+; C:/GHRD/peripheral_subsys/ip/peripheral_subsys/periph_clk.ip                                                                                                                                       ; 0.41             ;
+; C:/GHRD/jtag_subsys/jtag_subsys.qsys                                                                                                                                                               ; 1.623            ;
+; C:/GHRD/hps_subsys/ip/qsys_top/emif_io96b_hps.ip                                                                                                                                                   ; 62.477           ;
+; C:/GHRD/hps_subsys/hps_subsys.qsys                                                                                                                                                                 ; 2.751            ;
+; C:/Users/Lytn04/AppData/Local/Temp/alt0724_8836081945230444699.dir/0013_packageGeneration/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4.ip  ; 6.462            ;
+; C:/GHRD/peripheral_subsys/ip/peripheral_subsys/sysid.ip                                                                                                                                            ; 0.483            ;
+; C:/GHRD/hps_subsys/ip/hps_subsys/hps_subsys_f2sdram_adapter_0.ip                                                                                                                                   ; 0.399            ;
+; C:/GHRD/peripheral_subsys/ip/peripheral_subsys/pb_cpu_0.ip                                                                                                                                         ; 0.446            ;
+; C:/GHRD/ip/pll.ip                                                                                                                                                                                  ; 1.228            ;
+; C:/GHRD/hps_subsys/ip/hps_subsys/agilex_hps.ip                                                                                                                                                     ; 7.919            ;
+; C:/GHRD/ip/qsys_top/dma0.ip                                                                                                                                                                        ; 1.858            ;
+; C:/GHRD/jtag_subsys/ip/jtag_subsys/fpga_m.ip                                                                                                                                                       ; 0.597            ;
+; C:/GHRD/jtag_subsys/ip/jtag_subsys/jtag_clk.ip                                                                                                                                                     ; 0.15             ;
+; C:/GHRD/jtag_subsys/ip/jtag_subsys/hps_f2sdram.ip                                                                                                                                                  ; 1.135            ;
+; C:/GHRD/peripheral_subsys/ip/peripheral_subsys/button_pio.ip                                                                                                                                       ; 1.492            ;
+; C:/Users/Lytn04/AppData/Local/Temp/alt0724_8836081945230444699.dir/0013_packageGeneration/emif_io96b_hps_emif_io96b_hps_420_dyxenzq.qsys                                                           ; 4.249            ;
+; C:/GHRD/ip/qsys_top/lz4.ip                                                                                                                                                                         ; 0.224            ;
+; C:/GHRD/peripheral_subsys/peripheral_subsys.qsys                                                                                                                                                   ; 6.098            ;
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------+
+
+
++------------------------------------+
+; Generation Stages                  ;
++-----------------+------------------+
+; Stage           ; Elapsed Time (s) ;
++-----------------+------------------+
+; Qsys Validation ; 0                ;
+; Qsys Generation ; 0                ;
++-----------------+------------------+
+
+

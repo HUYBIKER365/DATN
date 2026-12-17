@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<internal_error>
+	<sub_system>ERR</sub_system>
+	<callstack>	0x7ffb1f6f18a0: dni_orch + 0x118a0 (?is_developer_debug@ORCH_UTIL@@YA_NXZ + 0x3590)
+	0x7ffb43db42d5: ucrtbase + 0x142d5 (_execute_onexit_table + 0x155)
+	0x7ffb43db41fa: ucrtbase + 0x141fa (_execute_onexit_table + 0x7a)
+	0x7ffb43db41b3: ucrtbase + 0x141b3 (_execute_onexit_table + 0x33)
+	0x7ffb1f6ef5a0: dni_orch + 0xf5a0 (?is_developer_debug@ORCH_UTIL@@YA_NXZ + 0x1290)
+	0x7ffb1f6ee68d: dni_orch + 0xe68d (?is_developer_debug@ORCH_UTIL@@YA_NXZ + 0x37d)
+	0x7ffb1f6ee96d: dni_orch + 0xe96d (?is_developer_debug@ORCH_UTIL@@YA_NXZ + 0x65d)
+	0x7ffb462a9a1c: ntdll + 0x19a1c (RtlActivateActivationContextUnsafeFast + 0x11c)
+	0x7ffb462faaaa: ntdll + 0x6aaaa (LdrUnloadAlternateResourceModuleEx + 0x2fa)
+	0x7ffb462fa506: ntdll + 0x6a506 (RtlPushFrame + 0x86)
+	0x7ffb462fa757: ntdll + 0x6a757 (RtlPushFrame + 0x2d7)
+	0x7ffb462fa757: ntdll + 0x6a757 (RtlPushFrame + 0x2d7)
+	0x7ffb462fa757: ntdll + 0x6a757 (RtlPushFrame + 0x2d7)
+	0x7ffb462fa757: ntdll + 0x6a757 (RtlPushFrame + 0x2d7)
+	0x7ffb462fa757: ntdll + 0x6a757 (RtlPushFrame + 0x2d7)
+	0x7ffb462fa757: ntdll + 0x6a757 (RtlPushFrame + 0x2d7)
+	0x7ffb4629fd09: ntdll + 0xfd09 (LdrUnloadDll + 0x119)
+	0x7ffb4629fc83: ntdll + 0xfc83 (LdrUnloadDll + 0x93)
+	0x7ffb4399acfd: KERNELBASE + 0x2acfd (FreeLibrary + 0x1d)
+	0x7ffb12bd1fc8: mega_qsysipc_jni_stub + 0x1fc8 (Java_com_altera_qsys_ipc_QsysIPCNativeInterface_nativeShutDownJNIModule + 0x6c8)
+	0x7ffb12bd1908: mega_qsysipc_jni_stub + 0x1908 (Java_com_altera_qsys_ipc_QsysIPCNativeInterface_nativeShutDownJNIModule + 0x8)
+	0x1400753d620:
+	0x1405871d7cf:
+	0x1405bf4ebff:
+	0x13fffffffff:
+	0x1c9d8ff2e7:
+	0x1c9d8ff297:
+	0x1400753d2f5:
+	0x1c9d8ff22f:
+	0x1405871d7cf:
+	0x1c9d8ff297:
+	0x14058720617:
+</callstack>
+	<error>*** Fatal Error: Access Violation at 00007FFB1F6F18A1</error>
+	<date>Tue Oct 28 11:34:22 2025
+</date>
+	<version>Version 25.1.1 Build 125 07/31/2025 SC Pro Edition</version>
+</internal_error>

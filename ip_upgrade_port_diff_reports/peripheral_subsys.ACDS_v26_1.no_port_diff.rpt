@@ -1,0 +1,23 @@
+IP Ports Diff Report for peripheral_subsys
+Sun Aug 16 23:49:50 2026
+Quartus Prime Version 26.1.0 Build 110 03/26/2026 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. IP Information
+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; IP Information                                                                                                                                                                           ;
++----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; IP Variation Name    ; peripheral_subsys                                                                                                                                                 ;
+; Prior Version        ; ACDS_v25.1.1                                                                                                                                                      ;
+; New Version          ; ACDS_v26.1                                                                                                                                                        ;
+; New File             ; C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/peripheral_subsys/peripheral_subsys/synth/peripheral_subsys.v ;
+; Has Port Differences ; No                                                                                                                                                                ;
++----------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+

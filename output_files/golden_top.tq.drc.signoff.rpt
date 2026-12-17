@@ -1,0 +1,1130 @@
+Design Assistant report for golden_top
+Sun Oct 25 00:01:44 2026
+Quartus Prime Version 26.1.0 Build 110 03/26/2026 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Design Assistant (Signoff) Results - 6 of 85 Rules Failed
+  3. RES-50001 - Asynchronous Reset Is Not Synchronized
+  4. TMC-20012 - Missing Output Delay Constraint
+  5. TMC-20025 - Ignored or Overridden Constraints
+  6. TMC-20026 - Empty Collection Due To Unmatched Filter
+  7. CLK-30032 - Improper Clock Targets
+  8. RDC-50003 - Multiple Asynchronous Reset Synchronizers in the Same Clock Domain
+  9. CDC-50001 - 1-Bit Asynchronous Transfer Not Synchronized
+ 10. CDC-50002 - 1-Bit Asynchronous Transfer with Insufficient Constraints
+ 11. CDC-50003 - CE-Type CDC Transfer with Insufficient Constraints
+ 12. CDC-50004 - MUX-type CDC Transfer with Insufficient Constraints
+ 13. CDC-50005 - CDC Bus Constructed with Multi-bit Synchronizer Chains of Different Lengths
+ 14. CDC-50006 - CDC Bus Constructed with Unsynchronized Registers
+ 15. CDC-50007 - CDC Bus Constructed with Multi-bit Synchronizer Chains with Insufficient Constraints
+ 16. CDC-50011 - Combinational Logic Before Synchronizer Chain
+ 17. CDC-50012 - Multiple Clock Domains Driving a Synchronizer Chain
+ 18. CLK-30026 - Missing Clock Assignment
+ 19. CLK-30027 - Multiple Clock Assignments Found
+ 20. CLK-30028 - Invalid Generated Clock
+ 21. CLK-30029 - Invalid Clock Assignments
+ 22. CLK-30030 - PLL Setting Violation
+ 23. CLK-30033 - Invalid Clock Group Assignment
+ 24. CLK-30034 - Clock Pairs Missing Logically Exclusive Clock Group Assignment
+ 25. CLK-30035 - Clock Pairs Missing Physically Exclusive Clock Group Assignment
+ 26. CLK-30042 - Incorrect Clock Group Type
+ 27. RES-50002 - Asynchronous Reset is Insufficiently Synchronized
+ 28. RES-50003 - Asynchronous Reset with Insufficient Constraints
+ 29. RES-50004 - Multiple Asynchronous Resets within Reset Synchronizer Chain
+ 30. TMC-20011 - Missing Input Delay Constraint
+ 31. TMC-20013 - Partial Input Delay
+ 32. TMC-20014 - Partial Output Delay
+ 33. TMC-20015 - Inconsistent Min-Max Delay
+ 34. TMC-20016 - Invalid Reference Pin
+ 35. TMC-20017 - Loops Detected
+ 36. TMC-20019 - Partial Multicycle Assignment
+ 37. TMC-20022 - I/O Delay Assignment Missing Parameters
+ 38. TMC-20023 - Invalid Set Net Delay Assignment
+ 39. TMC-20027 - Collection Filter Matching Multiple Types
+ 40. TMC-30041 - Constraint with Invalid Clock Reference
+ 41. CDC-50103 - Unsynchronized Intra-Clock Forced Synchronizer
+ 42. CLK-30031 - Input Delay Assigned to Clock
+ 43. FLP-10000 - Physical RAM with Utilization Below Threshold
+ 44. FLP-10501 - Top-Level Ports Without Pin Location Assignment
+ 45. LNT-30023 - Reset Nets with Polarity Conflict
+ 46. TMC-20018 - Unsupported Latches Detected
+ 47. TMC-20021 - Partial Min-Max Delay Assignment
+ 48. TMC-20024 - Synchronous Data Delay Assignment
+ 49. TMC-20200 - Paths Failing Setup Analysis with Impossible Requirements
+ 50. TMC-20201 - Paths Failing Setup Analysis with High Clock Skew
+ 51. TMC-20204 - Endpoints of Paths Failing Setup Analysis with Retiming Restrictions
+ 52. TMC-20205 - Endpoints of Paths Failing Setup Analysis with Explicit Power-Up States that Restrict Retiming
+ 53. TMC-20206 - DSP Blocks with Unregistered Outputs that are the Source of Paths Failing Setup Analysis
+ 54. TMC-20207 - DSP Blocks with Unregistered Inputs that are the Destination of Paths Failing Setup Analysis
+ 55. TMC-20208 - RAM Blocks with Unregistered Outputs that are the Source of Paths Failing Setup Analysis
+ 56. TMC-20209 - Paths Failing Setup Analysis with High Routing Delay due to Congestion
+ 57. TMC-20210 - Paths Failing Setup Analysis with High Routing Delay Added for Hold
+ 58. TMC-20212 - Paths Failing Setup Analysis with Global Routing in Data Path
+ 59. TMC-20213 - Paths Failing Setup Analysis with Locally Routed Clock
+ 60. TMC-20214 - Buses with Incoming Paths Failing Setup Analysis with Multiple Sequential Adder Chains
+ 61. TMC-20215 - Buses with Incoming Paths Failing Setup Analysis with Multipliers Implemented in Logic
+ 62. TMC-20216 - Paths Failing Setup Analysis with Inferred-RAM Shift Register Endpoints
+ 63. TMC-20217 - Paths Failing Setup Analysis with Clock-As-Data
+ 64. TMC-20219 - DSP Blocks with Restricted Fmax below Required Fmax
+ 65. TMC-20220 - RAM Blocks with Restricted Fmax below Required Fmax
+ 66. TMC-20221 - Nodes Failing Minimum Pulse Width Due to Clock Pulse Collapse
+ 67. TMC-20312 - Paths Failing Hold Analysis with Global Routing in Data Path
+ 68. TMC-20313 - Paths Failing Hold Analysis with Locally Routed Clock
+ 69. TMC-20712 - Paths Failing Recovery Analysis with Global Routing in Data Path
+ 70. TMC-20713 - Paths Failing Recovery Analysis with Locally Routed Clock
+ 71. TMC-20812 - Paths Failing Removal Analysis with Global Routing in Data Path
+ 72. TMC-20813 - Paths Failing Removal Analysis with Locally Routed Clock
+ 73. CDC-50008 - CDC Bus Constructed with Multi-bit Synchronizer Chains
+ 74. CDC-50101 - Intra-Clock False Path Synchronizer
+ 75. CDC-50102 - Synchronizer after CDC Topology with Control Signal
+ 76. FLP-40006 - Pipelining Registers That Might Be Recoverable
+ 77. LNT-30010 - Nets Driving both Reset and Clock Enable Signals
+ 78. RES-50010 - Reset Synchronizer Chains with Constant Output
+ 79. RES-50101 - Intra-Clock False Path Reset Synchronizer
+ 80. TMC-20020 - Invalid Multicycle Assignment
+ 81. TMC-20550 - Automatically Selected Duplication Candidate Rejected for Placement Constraint
+ 82. TMC-20551 - Automatically Selected Duplication Candidate Likely Requires More Duplication
+ 83. TMC-20552 - User Selected Duplication Candidate was Rejected
+ 84. TMC-20601 - Registers with High Immediate Fan-Out Tension
+ 85. TMC-20602 - Registers with High Timing Path Endpoint Tension
+ 86. TMC-20603 - Registers with High Immediate Fan-Out Span
+ 87. TMC-20604 - Registers with High Timing Path Endpoint Span
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2026  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Design Assistant (Signoff) Results - 6 of 85 Rules Failed                                                                                                                                    ;
++------------------------------------------------------------------------------------------------------------+----------+------------+--------+------------------------------------------------+
+; Rule                                                                                                       ; Severity ; Violations ; Waived ; Tags                                           ;
++------------------------------------------------------------------------------------------------------------+----------+------------+--------+------------------------------------------------+
+; RES-50001 - Asynchronous Reset Is Not Synchronized                                                         ; High     ; 1          ; 0      ; synchronizer                                   ;
+; TMC-20012 - Missing Output Delay Constraint                                                                ; High     ; 1          ; 0      ; sdc, system                                    ;
+; TMC-20025 - Ignored or Overridden Constraints                                                              ; Medium   ; 15         ; 0      ; sdc                                            ;
+; TMC-20026 - Empty Collection Due To Unmatched Filter                                                       ; Medium   ; 13         ; 0      ; sdc                                            ;
+; CLK-30032 - Improper Clock Targets                                                                         ; Medium   ; 1          ; 0      ; sdc                                            ;
+; RDC-50003 - Multiple Asynchronous Reset Synchronizers in the Same Clock Domain                             ; Medium   ; 1          ; 0      ; reset-usage, reset-reachability                ;
+; CDC-50001 - 1-Bit Asynchronous Transfer Not Synchronized                                                   ; High     ; 0          ; 0      ; synchronizer                                   ;
+; CDC-50002 - 1-Bit Asynchronous Transfer with Insufficient Constraints                                      ; High     ; 0          ; 0      ; synchronizer                                   ;
+; CDC-50003 - CE-Type CDC Transfer with Insufficient Constraints                                             ; High     ; 0          ; 0      ; cdc-bus                                        ;
+; CDC-50004 - MUX-type CDC Transfer with Insufficient Constraints                                            ; High     ; 0          ; 0      ; cdc-bus                                        ;
+; CDC-50005 - CDC Bus Constructed with Multi-bit Synchronizer Chains of Different Lengths                    ; High     ; 0          ; 0      ; synchronizer, cdc-bus                          ;
+; CDC-50006 - CDC Bus Constructed with Unsynchronized Registers                                              ; High     ; 0          ; 0      ; synchronizer, cdc-bus                          ;
+; CDC-50007 - CDC Bus Constructed with Multi-bit Synchronizer Chains with Insufficient Constraints           ; High     ; 0          ; 0      ; synchronizer, cdc-bus                          ;
+; CDC-50011 - Combinational Logic Before Synchronizer Chain                                                  ; High     ; 0          ; 0      ; synchronizer                                   ;
+; CDC-50012 - Multiple Clock Domains Driving a Synchronizer Chain                                            ; High     ; 0          ; 0      ; synchronizer                                   ;
+; CLK-30026 - Missing Clock Assignment                                                                       ; High     ; 0          ; 0      ; sdc                                            ;
+; CLK-30027 - Multiple Clock Assignments Found                                                               ; High     ; 0          ; 0      ; sdc                                            ;
+; CLK-30028 - Invalid Generated Clock                                                                        ; High     ; 0          ; 0      ; sdc                                            ;
+; CLK-30029 - Invalid Clock Assignments                                                                      ; High     ; 0          ; 0      ; sdc                                            ;
+; CLK-30030 - PLL Setting Violation                                                                          ; High     ; 0          ; 0      ; sdc                                            ;
+; CLK-30033 - Invalid Clock Group Assignment                                                                 ; High     ; 0          ; 0      ; sdc                                            ;
+; CLK-30034 - Clock Pairs Missing Logically Exclusive Clock Group Assignment                                 ; High     ; 0          ; 0      ; sdc                                            ;
+; CLK-30035 - Clock Pairs Missing Physically Exclusive Clock Group Assignment                                ; High     ; 0          ; 0      ; sdc                                            ;
+; CLK-30042 - Incorrect Clock Group Type                                                                     ; High     ; 0          ; 0      ; sdc                                            ;
+; RES-50002 - Asynchronous Reset is Insufficiently Synchronized                                              ; High     ; 0          ; 0      ; synchronizer                                   ;
+; RES-50003 - Asynchronous Reset with Insufficient Constraints                                               ; High     ; 0          ; 0      ; synchronizer                                   ;
+; RES-50004 - Multiple Asynchronous Resets within Reset Synchronizer Chain                                   ; High     ; 0          ; 0      ; synchronizer                                   ;
+; TMC-20011 - Missing Input Delay Constraint                                                                 ; High     ; 0          ; 0      ; sdc, system                                    ;
+; TMC-20013 - Partial Input Delay                                                                            ; High     ; 0          ; 0      ; sdc, system                                    ;
+; TMC-20014 - Partial Output Delay                                                                           ; High     ; 0          ; 0      ; sdc, system                                    ;
+; TMC-20015 - Inconsistent Min-Max Delay                                                                     ; High     ; 0          ; 0      ; sdc                                            ;
+; TMC-20016 - Invalid Reference Pin                                                                          ; High     ; 0          ; 0      ; sdc, system                                    ;
+; TMC-20017 - Loops Detected                                                                                 ; High     ; 0          ; 0      ; sdc                                            ;
+; TMC-20019 - Partial Multicycle Assignment                                                                  ; High     ; 0          ; 0      ; sdc                                            ;
+; TMC-20022 - I/O Delay Assignment Missing Parameters                                                        ; High     ; 0          ; 0      ; sdc, system                                    ;
+; TMC-20023 - Invalid Set Net Delay Assignment                                                               ; High     ; 0          ; 0      ; sdc                                            ;
+; TMC-20027 - Collection Filter Matching Multiple Types                                                      ; High     ; 0          ; 0      ; sdc                                            ;
+; TMC-30041 - Constraint with Invalid Clock Reference                                                        ; High     ; 0          ; 0      ; sdc                                            ;
+; CDC-50103 - Unsynchronized Intra-Clock Forced Synchronizer                                                 ; Medium   ; 0          ; 0      ; synchronizer                                   ;
+; CLK-30031 - Input Delay Assigned to Clock                                                                  ; Medium   ; 0          ; 0      ; sdc, system                                    ;
+; FLP-10000 - Physical RAM with Utilization Below Threshold                                                  ; Medium   ; 0          ; 0      ; ram, resource-usage                            ;
+; FLP-10501 - Top-Level Ports Without Pin Location Assignment                                                ; Medium   ; 0          ; 0      ; system                                         ;
+; LNT-30023 - Reset Nets with Polarity Conflict                                                              ; Medium   ; 0          ; 0      ; reset-usage                                    ;
+; TMC-20018 - Unsupported Latches Detected                                                                   ; Medium   ; 0          ; 0      ; latch                                          ;
+; TMC-20021 - Partial Min-Max Delay Assignment                                                               ; Medium   ; 0          ; 0      ; sdc                                            ;
+; TMC-20024 - Synchronous Data Delay Assignment                                                              ; Medium   ; 0          ; 0      ; sdc                                            ;
+; TMC-20200 - Paths Failing Setup Analysis with Impossible Requirements                                      ; Medium   ; 0          ; 0      ; intrinsic-margin, impossible-requirements, sdc ;
+; TMC-20201 - Paths Failing Setup Analysis with High Clock Skew                                              ; Medium   ; 0          ; 0      ; intrinsic-margin                               ;
+; TMC-20204 - Endpoints of Paths Failing Setup Analysis with Retiming Restrictions                           ; Medium   ; 0          ; 0      ; retime                                         ;
+; TMC-20205 - Endpoints of Paths Failing Setup Analysis with Explicit Power-Up States that Restrict Retiming ; Medium   ; 0          ; 0      ; retime                                         ;
+; TMC-20206 - DSP Blocks with Unregistered Outputs that are the Source of Paths Failing Setup Analysis       ; Medium   ; 0          ; 0      ; dsp                                            ;
+; TMC-20207 - DSP Blocks with Unregistered Inputs that are the Destination of Paths Failing Setup Analysis   ; Medium   ; 0          ; 0      ; dsp                                            ;
+; TMC-20208 - RAM Blocks with Unregistered Outputs that are the Source of Paths Failing Setup Analysis       ; Medium   ; 0          ; 0      ; ram                                            ;
+; TMC-20209 - Paths Failing Setup Analysis with High Routing Delay due to Congestion                         ; Medium   ; 0          ; 0      ; route                                          ;
+; TMC-20210 - Paths Failing Setup Analysis with High Routing Delay Added for Hold                            ; Medium   ; 0          ; 0      ; route                                          ;
+; TMC-20212 - Paths Failing Setup Analysis with Global Routing in Data Path                                  ; Medium   ; 0          ; 0      ; global-signal, route                           ;
+; TMC-20213 - Paths Failing Setup Analysis with Locally Routed Clock                                         ; Medium   ; 0          ; 0      ; global-signal, clock-skew                      ;
+; TMC-20214 - Buses with Incoming Paths Failing Setup Analysis with Multiple Sequential Adder Chains         ; Medium   ; 0          ; 0      ; logic-levels                                   ;
+; TMC-20215 - Buses with Incoming Paths Failing Setup Analysis with Multipliers Implemented in Logic         ; Medium   ; 0          ; 0      ; logic-levels, dsp                              ;
+; TMC-20216 - Paths Failing Setup Analysis with Inferred-RAM Shift Register Endpoints                        ; Medium   ; 0          ; 0      ; ram                                            ;
+; TMC-20217 - Paths Failing Setup Analysis with Clock-As-Data                                                ; Medium   ; 0          ; 0      ; nonstandard-timing                             ;
+; TMC-20219 - DSP Blocks with Restricted Fmax below Required Fmax                                            ; Medium   ; 0          ; 0      ; dsp, minimum-pulse-width                       ;
+; TMC-20220 - RAM Blocks with Restricted Fmax below Required Fmax                                            ; Medium   ; 0          ; 0      ; ram, minimum-pulse-width                       ;
+; TMC-20221 - Nodes Failing Minimum Pulse Width Due to Clock Pulse Collapse                                  ; Medium   ; 0          ; 0      ; minimum-pulse-width                            ;
+; TMC-20312 - Paths Failing Hold Analysis with Global Routing in Data Path                                   ; Medium   ; 0          ; 0      ; global-signal, route                           ;
+; TMC-20313 - Paths Failing Hold Analysis with Locally Routed Clock                                          ; Medium   ; 0          ; 0      ; global-signal, clock-skew                      ;
+; TMC-20712 - Paths Failing Recovery Analysis with Global Routing in Data Path                               ; Medium   ; 0          ; 0      ; global-signal, route                           ;
+; TMC-20713 - Paths Failing Recovery Analysis with Locally Routed Clock                                      ; Medium   ; 0          ; 0      ; global-signal, clock-skew                      ;
+; TMC-20812 - Paths Failing Removal Analysis with Global Routing in Data Path                                ; Medium   ; 0          ; 0      ; global-signal, route                           ;
+; TMC-20813 - Paths Failing Removal Analysis with Locally Routed Clock                                       ; Medium   ; 0          ; 0      ; global-signal, clock-skew                      ;
+; CDC-50008 - CDC Bus Constructed with Multi-bit Synchronizer Chains                                         ; Low      ; 0          ; 0      ; synchronizer, cdc-bus                          ;
+; CDC-50101 - Intra-Clock False Path Synchronizer                                                            ; Low      ; 0          ; 0      ; synchronizer, false-positive-synchronizer      ;
+; CDC-50102 - Synchronizer after CDC Topology with Control Signal                                            ; Low      ; 0          ; 0      ; synchronizer, false-positive-synchronizer      ;
+; FLP-40006 - Pipelining Registers That Might Be Recoverable                                                 ; Low      ; 0          ; 0      ; resource-usage                                 ;
+; LNT-30010 - Nets Driving both Reset and Clock Enable Signals                                               ; Low      ; 0          ; 0      ; reset-usage                                    ;
+; RES-50010 - Reset Synchronizer Chains with Constant Output                                                 ; Low      ; 0          ; 0      ; synchronizer                                   ;
+; RES-50101 - Intra-Clock False Path Reset Synchronizer                                                      ; Low      ; 0          ; 0      ; synchronizer, false-positive-synchronizer      ;
+; TMC-20020 - Invalid Multicycle Assignment                                                                  ; Low      ; 0          ; 0      ; sdc                                            ;
+; TMC-20550 - Automatically Selected Duplication Candidate Rejected for Placement Constraint                 ; Low      ; 0          ; 0      ; register-duplication, place                    ;
+; TMC-20551 - Automatically Selected Duplication Candidate Likely Requires More Duplication                  ; Low      ; 0          ; 0      ; register-duplication, place                    ;
+; TMC-20552 - User Selected Duplication Candidate was Rejected                                               ; Low      ; 0          ; 0      ; register-duplication, place                    ;
+; TMC-20601 - Registers with High Immediate Fan-Out Tension                                                  ; Low      ; 0          ; 0      ; register-duplication, register-spread, place   ;
+; TMC-20602 - Registers with High Timing Path Endpoint Tension                                               ; Low      ; 0          ; 0      ; register-duplication, register-spread, place   ;
+; TMC-20603 - Registers with High Immediate Fan-Out Span                                                     ; Low      ; 0          ; 0      ; register-duplication, register-spread, place   ;
+; TMC-20604 - Registers with High Timing Path Endpoint Span                                                  ; Low      ; 0          ; 0      ; register-duplication, register-spread, place   ;
++------------------------------------------------------------------------------------------------------------+----------+------------+--------+------------------------------------------------+
+
+
+Status:		FAIL
+Severity:		High
+Number of violations: 	1
+Rule Parameters:      	max_violations = 500
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; RES-50001 - Asynchronous Reset Is Not Synchronized                                                                                                                                                                                                              ;
++--------------------------------------------------------------------------------------------------------------------+----------------------------------------+--------------------------+---------------------------------+-----------------------------+--------+
+; Reset Source                                                                                                       ; Reset Source Clock                     ; Register Clock           ; Number of Registers Being Reset ; Sample Register Being Reset ; Waived ;
++--------------------------------------------------------------------------------------------------------------------+----------------------------------------+--------------------------+---------------------------------+-----------------------------+--------+
+; auto_fab_0|alt_sld_fab_0|alt_sld_fab_0|agilexconfigreset|user_reset|sdm_gpo_out_user_reset~internal_ctrl_clock.reg ; internal_clk   internal_clk (INVERTED) ; pll_inst|iopll_0_outclk0 ; 89                              ; debounce_inst|counter[0][4] ;        ;
++--------------------------------------------------------------------------------------------------------------------+----------------------------------------+--------------------------+---------------------------------+-----------------------------+--------+
+
+
+Status:		FAIL
+Severity:		High
+Number of violations: 	1
+Rule Parameters:      	max_violations = 5000
++---------------------------------------------------------------+
+; TMC-20012 - Missing Output Delay Constraint                   ;
++--------+---------------------------------------------+--------+
+; Port   ; Reason                                      ; Waived ;
++--------+---------------------------------------------+--------+
+; LED[7] ; No output delay was set on the output port. ;        ;
++--------+---------------------------------------------+--------+
+
+
+Status:		FAIL
+Severity:		Medium
+Number of violations: 	15
+Rule Parameters:      	max_violations = 5000
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; TMC-20025 - Ignored or Overridden Constraints                                                                                                                                                                                                                                             ;
++-------------------------------------------------------------------------------------------------------------------------------------------------+--------------------+-----------------------------------------------------------------------------------------------------------+--------+
+; Ignored Constraint                                                                                                                              ; Location           ; Reason                                                                                                    ; Waived ;
++-------------------------------------------------------------------------------------------------------------------------------------------------+--------------------+-----------------------------------------------------------------------------------------------------------+--------+
+; set_false_path -from [get_ports {CPU_RESET_n}]                                                                                                  ; ghrd_timing.sdc:24 ; Exception contains errors and will not be analyzed. Run report_exceptions for the more detailed analysis. ;        ;
+; set_input_delay -add_delay -min -clock_fall -clock [get_clocks {altera_reserved_tck}] -8.079 [get_ports {altera_reserved_tdi}]                  ; jtag.sdc:185       ; Assignment contains errors and will not be analyzed. Verify that the assignment is entered correctly.     ;        ;
+; set_output_delay -add_delay -max -clock_fall -clock [get_clocks {altera_reserved_tck}] 44.688 [get_ports {altera_reserved_tdo}]                 ; jtag.sdc:229       ; Assignment contains errors and will not be analyzed. Verify that the assignment is entered correctly.     ;        ;
+; set_output_delay -add_delay -min -clock_fall -clock [get_clocks {altera_reserved_tck}] 36.454 [get_ports {altera_reserved_tdo}]                 ; jtag.sdc:230       ; Assignment contains errors and will not be analyzed. Verify that the assignment is entered correctly.     ;        ;
+; create_clock -name {MAIN_CLOCK} -period 20.000 -waveform { 0.000 10.000 } [get_ports {CLOCK2_50}]                                               ; ghrd_timing.sdc:10 ; Assignment contains errors and will not be analyzed. Verify that the assignment is entered correctly.     ;        ;
+; create_clock -name {EMIF_REF_CLOCK} -period 6.000 -waveform { 0.000 3.000 } [get_ports {DDR4_REFCLK_p}]                                         ; ghrd_timing.sdc:11 ; Assignment contains errors and will not be analyzed. Verify that the assignment is entered correctly.     ;        ;
+; create_clock -name {altera_reserved_tck} -period 62.500 -waveform { 0.000 31.250 } [get_ports {altera_reserved_tck}]                            ; jtag.sdc:115       ; Assignment contains errors and will not be analyzed. Verify that the assignment is entered correctly.     ;        ;
+; set_false_path -from [get_ports {altera_reserved_tdi}] -to [get_ports {altera_reserved_tdo}]                                                    ; jtag.sdc:97        ; Exception contains errors and will not be analyzed. Run report_exceptions for the more detailed analysis. ;        ;
+; set_false_path -from [get_clocks {fpga_reset_n_debounced}] -to [get_keepers {soc_inst|rst_controller_*|altera_reset_synchronizer_int_chain[1]}] ; ghrd_timing.sdc:35 ; Exception contains errors and will not be analyzed. Run report_exceptions for the more detailed analysis. ;        ;
+; set_false_path -from [get_registers {*bist_state*}] -to [get_registers {*u_aes_tweak_gen*}]                                                     ; ghrd_timing.sdc:38 ; Exception contains errors and will not be analyzed. Run report_exceptions for the more detailed analysis. ;        ;
+; set_clock_groups -asynchronous -group [get_clocks {altera_reserved_tck}]                                                                        ; jtag.sdc:116       ; Exception contains errors and will not be analyzed. Run report_exceptions for the more detailed analysis. ;        ;
+; set_clock_groups -asynchronous -group [get_clocks {MAIN_CLOCK}] -group [get_clocks {pll_inst|*|outclk_0}] -group [get_clocks {EMIF_REF_CLOCK}]  ; ghrd_timing.sdc:40 ; Exception contains errors and will not be analyzed. Run report_exceptions for the more detailed analysis. ;        ;
+; set_input_delay -add_delay -max -clock_fall -clock [get_clocks {altera_reserved_tck}] -3.108 [get_ports {altera_reserved_tms}]                  ; jtag.sdc:162       ; Assignment contains errors and will not be analyzed. Verify that the assignment is entered correctly.     ;        ;
+; set_input_delay -add_delay -min -clock_fall -clock [get_clocks {altera_reserved_tck}] -7.162 [get_ports {altera_reserved_tms}]                  ; jtag.sdc:163       ; Assignment contains errors and will not be analyzed. Verify that the assignment is entered correctly.     ;        ;
+; set_input_delay -add_delay -max -clock_fall -clock [get_clocks {altera_reserved_tck}] -4.025 [get_ports {altera_reserved_tdi}]                  ; jtag.sdc:184       ; Assignment contains errors and will not be analyzed. Verify that the assignment is entered correctly.     ;        ;
++-------------------------------------------------------------------------------------------------------------------------------------------------+--------------------+-----------------------------------------------------------------------------------------------------------+--------+
+
+
+Status:		FAIL
+Severity:		Medium
+Number of violations: 	13
+Rule Parameters:      	max_violations = 5000
++------------------------------------------------------------------------------------------------------------------------------------+
+; TMC-20026 - Empty Collection Due To Unmatched Filter                                                                               ;
++-------------------------+----------------------------------------------------------------------------+--------------------+--------+
+; Empty Collection Filter ; SDC Command                                                                ; Location           ; Waived ;
++-------------------------+----------------------------------------------------------------------------+--------------------+--------+
+; DDR4_REFCLK_p           ; get_ports DDR4_REFCLK_p                                                    ; ghrd_timing.sdc:11 ;        ;
+; *u_aes_tweak_gen*       ; get_registers {*u_aes_tweak_gen*}                                          ; ghrd_timing.sdc:38 ;        ;
+; MAIN_CLOCK              ; set_clock_groups -asynchronous \                                           ; ghrd_timing.sdc:40 ;        ;
+;                         ;     -group {MAIN_CLOCK} \                                                  ;                    ;        ;
+;                         ;     -group {pll_inst|*|outclk_0} \                                         ;                    ;        ;
+;                         ;     -group {EMIF_REF_CLOCK}                                                ;                    ;        ;
+; pll_inst|*|outclk_0     ; set_clock_groups -asynchronous \                                           ; ghrd_timing.sdc:40 ;        ;
+;                         ;     -group {MAIN_CLOCK} \                                                  ;                    ;        ;
+;                         ;     -group {pll_inst|*|outclk_0} \                                         ;                    ;        ;
+;                         ;     -group {EMIF_REF_CLOCK}                                                ;                    ;        ;
+; EMIF_REF_CLOCK          ; set_clock_groups -asynchronous \                                           ; ghrd_timing.sdc:40 ;        ;
+;                         ;     -group {MAIN_CLOCK} \                                                  ;                    ;        ;
+;                         ;     -group {pll_inst|*|outclk_0} \                                         ;                    ;        ;
+;                         ;     -group {EMIF_REF_CLOCK}                                                ;                    ;        ;
+; CPU_RESET_n             ; get_ports {CPU_RESET_n}                                                    ; ghrd_timing.sdc:24 ;        ;
+; altera_reserved_tck     ; get_ports {altera_reserved_tck}                                            ; jtag.sdc:115       ;        ;
+; altera_reserved_tck     ; set_clock_groups -asynchronous -group {altera_reserved_tck}                ; jtag.sdc:116       ;        ;
+; altera_reserved_tms     ; get_ports {altera_reserved_tms}                                            ; jtag.sdc:162       ;        ;
+; altera_reserved_tdi     ; get_ports {altera_reserved_tdi}                                            ; jtag.sdc:184       ;        ;
+; altera_reserved_tdo     ; get_ports {altera_reserved_tdo}                                            ; jtag.sdc:229       ;        ;
+; fpga_reset_n_debounced  ; set_false_path -from fpga_reset_n_debounced \                              ; ghrd_timing.sdc:35 ;        ;
+;                         ;     -to {soc_inst|rst_controller_*|altera_reset_synchronizer_int_chain[1]} ;                    ;        ;
+; *bist_state*            ; get_registers {*bist_state*}                                               ; ghrd_timing.sdc:38 ;        ;
++-------------------------+----------------------------------------------------------------------------+--------------------+--------+
+
+
+Status:		FAIL
+Severity:		Medium
+Number of violations: 	1
+Rule Parameters:      	max_violations = 5000
++--------------------------------------------------------------------------------------------+
+; CLK-30032 - Improper Clock Targets                                                         ;
++-------------------------+------------------------------------+--------------------+--------+
+; Assignment              ; Reason                             ; Location           ; Waived ;
++-------------------------+------------------------------------+--------------------+--------+
+; [get_ports {CLOCK2_50}] ; Target already has clock assigned. ; ghrd_timing.sdc:10 ;        ;
++-------------------------+------------------------------------+--------------------+--------+
+
+
+Status:		FAIL
+Severity:		Medium
+Number of violations: 	1
+Rule Parameters:      	max_violations = 5000
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; RDC-50003 - Multiple Asynchronous Reset Synchronizers in the Same Clock Domain                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               ;
++--------------------------+------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+--------+
+; Reset Clock Domain       ; Number of Reset Chains ; Reset Chain Register Heads                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 ; Reset Sources                                                                                                      ; Waived ;
++--------------------------+------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+--------+
+; pll_inst|iopll_0_outclk0 ; 5                      ; soc_inst|subsys_periph|rst_controller|alt_rst_sync_uq1|altera_reset_synchronizer_int_chain[1]   soc_inst|rst_controller_001|alt_rst_sync_uq1|altera_reset_synchronizer_int_chain[1]   soc_inst|subsys_hps|agilex_hps|intel_agilex_5_soc_inst|sm_mpfe|hps_ready_latency_adp_axi4_reset_sync|sync_reg[0]   soc_inst|subsys_hps|agilex_hps|intel_agilex_5_soc_inst|sm_hps|lwhps2fpga_axi4_rl_adp_inst_reset_sync|sync_reg[0]   soc_inst|subsys_hps|agilex_hps|intel_agilex_5_soc_inst|sm_hps|hps2fpga_axi4_rl_adp_inst_reset_sync|sync_reg[0] ; auto_fab_0|alt_sld_fab_0|alt_sld_fab_0|agilexconfigreset|user_reset|sdm_gpo_out_user_reset~internal_ctrl_clock.reg ;        ;
++--------------------------+------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+--------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++----------------------------------------------------------+
+; CDC-50001 - 1-Bit Asynchronous Transfer Not Synchronized ;
++----------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++-----------------------------------------------------------------------+
+; CDC-50002 - 1-Bit Asynchronous Transfer with Insufficient Constraints ;
++-----------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++----------------------------------------------------------------+
+; CDC-50003 - CE-Type CDC Transfer with Insufficient Constraints ;
++----------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++-----------------------------------------------------------------+
+; CDC-50004 - MUX-type CDC Transfer with Insufficient Constraints ;
++-----------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++-----------------------------------------------------------------------------------------+
+; CDC-50005 - CDC Bus Constructed with Multi-bit Synchronizer Chains of Different Lengths ;
++-----------------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++---------------------------------------------------------------+
+; CDC-50006 - CDC Bus Constructed with Unsynchronized Registers ;
++---------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++--------------------------------------------------------------------------------------------------+
+; CDC-50007 - CDC Bus Constructed with Multi-bit Synchronizer Chains with Insufficient Constraints ;
++--------------------------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++-----------------------------------------------------------+
+; CDC-50011 - Combinational Logic Before Synchronizer Chain ;
++-----------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++-----------------------------------------------------------------+
+; CDC-50012 - Multiple Clock Domains Driving a Synchronizer Chain ;
++-----------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++--------------------------------------+
+; CLK-30026 - Missing Clock Assignment ;
++--------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++----------------------------------------------+
+; CLK-30027 - Multiple Clock Assignments Found ;
++----------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++-------------------------------------+
+; CLK-30028 - Invalid Generated Clock ;
++-------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++---------------------------------------+
+; CLK-30029 - Invalid Clock Assignments ;
++---------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++-----------------------------------+
+; CLK-30030 - PLL Setting Violation ;
++-----------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++--------------------------------------------+
+; CLK-30033 - Invalid Clock Group Assignment ;
++--------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++----------------------------------------------------------------------------+
+; CLK-30034 - Clock Pairs Missing Logically Exclusive Clock Group Assignment ;
++----------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++-----------------------------------------------------------------------------+
+; CLK-30035 - Clock Pairs Missing Physically Exclusive Clock Group Assignment ;
++-----------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++----------------------------------------+
+; CLK-30042 - Incorrect Clock Group Type ;
++----------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++---------------------------------------------------------------+
+; RES-50002 - Asynchronous Reset is Insufficiently Synchronized ;
++---------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++--------------------------------------------------------------+
+; RES-50003 - Asynchronous Reset with Insufficient Constraints ;
++--------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++--------------------------------------------------------------------------+
+; RES-50004 - Multiple Asynchronous Resets within Reset Synchronizer Chain ;
++--------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++--------------------------------------------+
+; TMC-20011 - Missing Input Delay Constraint ;
++--------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++---------------------------------+
+; TMC-20013 - Partial Input Delay ;
++---------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++----------------------------------+
+; TMC-20014 - Partial Output Delay ;
++----------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++----------------------------------------+
+; TMC-20015 - Inconsistent Min-Max Delay ;
++----------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++-----------------------------------+
+; TMC-20016 - Invalid Reference Pin ;
++-----------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++----------------------------+
+; TMC-20017 - Loops Detected ;
++----------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++-------------------------------------------+
+; TMC-20019 - Partial Multicycle Assignment ;
++-------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++-----------------------------------------------------+
+; TMC-20022 - I/O Delay Assignment Missing Parameters ;
++-----------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++----------------------------------------------+
+; TMC-20023 - Invalid Set Net Delay Assignment ;
++----------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++-------------------------------------------------------+
+; TMC-20027 - Collection Filter Matching Multiple Types ;
++-------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		High
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++-----------------------------------------------------+
+; TMC-30041 - Constraint with Invalid Clock Reference ;
++-----------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++------------------------------------------------------------+
+; CDC-50103 - Unsynchronized Intra-Clock Forced Synchronizer ;
++------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++-------------------------------------------+
+; CLK-30031 - Input Delay Assigned to Clock ;
++-------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		device_ram_occupation = 80
+		low_utilization = 10
++-----------------------------------------------------------+
+; FLP-10000 - Physical RAM with Utilization Below Threshold ;
++-----------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++-------------------------------------------------------------+
+; FLP-10501 - Top-Level Ports Without Pin Location Assignment ;
++-------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++-----------------------------------------------+
+; LNT-30023 - Reset Nets with Polarity Conflict ;
++-----------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++------------------------------------------+
+; TMC-20018 - Unsupported Latches Detected ;
++------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++----------------------------------------------+
+; TMC-20021 - Partial Min-Max Delay Assignment ;
++----------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++-----------------------------------------------+
+; TMC-20024 - Synchronous Data Delay Assignment ;
++-----------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++-----------------------------------------------------------------------+
+; TMC-20200 - Paths Failing Setup Analysis with Impossible Requirements ;
++-----------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++---------------------------------------------------------------+
+; TMC-20201 - Paths Failing Setup Analysis with High Clock Skew ;
++---------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++----------------------------------------------------------------------------------+
+; TMC-20204 - Endpoints of Paths Failing Setup Analysis with Retiming Restrictions ;
++----------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++------------------------------------------------------------------------------------------------------------+
+; TMC-20205 - Endpoints of Paths Failing Setup Analysis with Explicit Power-Up States that Restrict Retiming ;
++------------------------------------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++------------------------------------------------------------------------------------------------------+
+; TMC-20206 - DSP Blocks with Unregistered Outputs that are the Source of Paths Failing Setup Analysis ;
++------------------------------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++----------------------------------------------------------------------------------------------------------+
+; TMC-20207 - DSP Blocks with Unregistered Inputs that are the Destination of Paths Failing Setup Analysis ;
++----------------------------------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++------------------------------------------------------------------------------------------------------+
+; TMC-20208 - RAM Blocks with Unregistered Outputs that are the Source of Paths Failing Setup Analysis ;
++------------------------------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++------------------------------------------------------------------------------------+
+; TMC-20209 - Paths Failing Setup Analysis with High Routing Delay due to Congestion ;
++------------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++---------------------------------------------------------------------------------+
+; TMC-20210 - Paths Failing Setup Analysis with High Routing Delay Added for Hold ;
++---------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++---------------------------------------------------------------------------+
+; TMC-20212 - Paths Failing Setup Analysis with Global Routing in Data Path ;
++---------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++--------------------------------------------------------------------+
+; TMC-20213 - Paths Failing Setup Analysis with Locally Routed Clock ;
++--------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
+		minimum_number_of_adders = 3
++----------------------------------------------------------------------------------------------------+
+; TMC-20214 - Buses with Incoming Paths Failing Setup Analysis with Multiple Sequential Adder Chains ;
++----------------------------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
+		minimum_number_of_soft_mult_chains = 2
++----------------------------------------------------------------------------------------------------+
+; TMC-20215 - Buses with Incoming Paths Failing Setup Analysis with Multipliers Implemented in Logic ;
++----------------------------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++-------------------------------------------------------------------------------------+
+; TMC-20216 - Paths Failing Setup Analysis with Inferred-RAM Shift Register Endpoints ;
++-------------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++-------------------------------------------------------------+
+; TMC-20217 - Paths Failing Setup Analysis with Clock-As-Data ;
++-------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_pulse_width_slack = 0
++-----------------------------------------------------------------+
+; TMC-20219 - DSP Blocks with Restricted Fmax below Required Fmax ;
++-----------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_pulse_width_slack = 0
++-----------------------------------------------------------------+
+; TMC-20220 - RAM Blocks with Restricted Fmax below Required Fmax ;
++-----------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_pulse_width_slack = 0
++---------------------------------------------------------------------------+
+; TMC-20221 - Nodes Failing Minimum Pulse Width Due to Clock Pulse Collapse ;
++---------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_hold_slack = 0
+		to_clock_filter = "*"
++--------------------------------------------------------------------------+
+; TMC-20312 - Paths Failing Hold Analysis with Global Routing in Data Path ;
++--------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_hold_slack = 0
+		to_clock_filter = "*"
++-------------------------------------------------------------------+
+; TMC-20313 - Paths Failing Hold Analysis with Locally Routed Clock ;
++-------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_recovery_slack = 0
+		to_clock_filter = "*"
++------------------------------------------------------------------------------+
+; TMC-20712 - Paths Failing Recovery Analysis with Global Routing in Data Path ;
++------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_recovery_slack = 0
+		to_clock_filter = "*"
++-----------------------------------------------------------------------+
+; TMC-20713 - Paths Failing Recovery Analysis with Locally Routed Clock ;
++-----------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_removal_slack = 0
+		to_clock_filter = "*"
++-----------------------------------------------------------------------------+
+; TMC-20812 - Paths Failing Removal Analysis with Global Routing in Data Path ;
++-----------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Medium
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_removal_slack = 0
+		to_clock_filter = "*"
++----------------------------------------------------------------------+
+; TMC-20813 - Paths Failing Removal Analysis with Locally Routed Clock ;
++----------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++--------------------------------------------------------------------+
+; CDC-50008 - CDC Bus Constructed with Multi-bit Synchronizer Chains ;
++--------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++-------------------------------------------------+
+; CDC-50101 - Intra-Clock False Path Synchronizer ;
++-------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++-----------------------------------------------------------------+
+; CDC-50102 - Synchronizer after CDC Topology with Control Signal ;
++-----------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		max_stage_adjustment = -1
+		min_width = 16
+		min_depth = 3
++------------------------------------------------------------+
+; FLP-40006 - Pipelining Registers That Might Be Recoverable ;
++------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++--------------------------------------------------------------+
+; LNT-30010 - Nets Driving both Reset and Clock Enable Signals ;
++--------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++------------------------------------------------------------+
+; RES-50010 - Reset Synchronizer Chains with Constant Output ;
++------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	max_violations = 500
++-------------------------------------------------------+
+; RES-50101 - Intra-Clock False Path Reset Synchronizer ;
++-------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++-------------------------------------------+
+; TMC-20020 - Invalid Multicycle Assignment ;
++-------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++--------------------------------------------------------------------------------------------+
+; TMC-20550 - Automatically Selected Duplication Candidate Rejected for Placement Constraint ;
++--------------------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		avg_dup_fanout = 1000
++-------------------------------------------------------------------------------------------+
+; TMC-20551 - Automatically Selected Duplication Candidate Likely Requires More Duplication ;
++-------------------------------------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	max_violations = 5000
++--------------------------------------------------------------+
+; TMC-20552 - User Selected Duplication Candidate was Rejected ;
++--------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		minimum_tension = 100000
+		minimum_sinks = 2
++-----------------------------------------------------------+
+; TMC-20601 - Registers with High Immediate Fan-Out Tension ;
++-----------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		minimum_tension = 100000
+		ignore_high_fanout_tension = False
+		minimum_sinks = 2
++--------------------------------------------------------------+
+; TMC-20602 - Registers with High Timing Path Endpoint Tension ;
++--------------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		minimum_span = 250
+		minimum_sinks = 2
++--------------------------------------------------------+
+; TMC-20603 - Registers with High Immediate Fan-Out Span ;
++--------------------------------------------------------+
+
+
+Status:		PASS
+Severity:		Low
+Number of violations: 	0
+Rule Parameters:      	
+		max_violations = 5000
+		minimum_span = 250
+		ignore_high_fanout_span = False
+		minimum_sinks = 2
++-----------------------------------------------------------+
+; TMC-20604 - Registers with High Timing Path Endpoint Span ;
++-----------------------------------------------------------+
+
+

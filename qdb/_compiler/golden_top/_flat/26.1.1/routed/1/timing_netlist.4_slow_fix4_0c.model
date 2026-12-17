@@ -1,0 +1,7 @@
+{
+	"type" : "tdbc",
+	"trait" : "cache",
+	"temp_payload_path" : "",
+	"signature" : "e1e5e83f9287edd9ee08ec5287fd8590",
+	"bak" : false
+}

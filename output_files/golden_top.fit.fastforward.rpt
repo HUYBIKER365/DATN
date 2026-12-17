@@ -1,0 +1,272 @@
+Fitter Fastforward Stage Report for golden_top
+Sun Oct 25 00:01:31 2026
+Quartus Prime Version 26.1.0 Build 110 03/26/2026 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Summary
+  3. Settings
+  4. Clock Fmax Summary
+  5. Clock Worst-Case Slack Summary
+  6. Fast Forward Summary for Clock Domain pll_inst|iopll_0_outclk0
+  7. Critical Chain for Base Result
+  8. Meets timing requirements: No further analysis performed.
+  9. Fastforward Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2026  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++--------------------------------------------------------------------+
+; Summary                                                            ;
++-----------------------+--------------------------------------------+
+; Fast Forward Status   ; Successful - Sun Oct 25 00:01:31 2026      ;
+; Quartus Prime Version ; 26.1.0 Build 110 03/26/2026 SC Pro Edition ;
+; Revision Name         ; golden_top                                 ;
+; Top-level Entity Name ; golden_top                                 ;
+; Family                ; Agilex 5                                   ;
+; Device                ; A5EB013BB23BE4SCS                          ;
++-----------------------+--------------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------+
+; Settings                                                                                          ;
++-------------------------------------------------------------------------+---------+---------------+
+; Option                                                                  ; Setting ; Default Value ;
++-------------------------------------------------------------------------+---------+---------------+
+; Enable Hyper-Retimer Fast Forward analysis during compilation           ; On      ; Off           ;
+; Enable Hyper-Retimer Fast Forward Hierarchy analysis during compilation ; On      ; On            ;
+; Fast Forward Compile Maximum Additional Pipeline Stages                 ; -1      ; -1            ;
+; Fast Forward Compile Asynchronous Clears                                ; Auto    ; Auto          ;
+; Fast Forward Compile User Preserve Directives                           ; Auto    ; Auto          ;
+; Fast Forward Compile Fully Register DSP blocks                          ; On      ; On            ;
+; Fast Forward Compile Fully Register RAM blocks                          ; On      ; On            ;
+; Enable Critical Chain Viewer                                            ; On      ; On            ;
++-------------------------------------------------------------------------+---------+---------------+
+To turn on Fast Forward analysis during Quartus compilation, edit the setting in the HyperFlex settings menu in the Quartus GUI or set_global_assignment -name FLOW_ENABLE_HYPER_RETIMER_FAST_FORWARD ON in your QSF
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clock Fmax Summary                                                                                                                                      ;
++--------------------------+---------+------------------------------+--------------------------------+----------------------------------+-----------------+
+; Clock Name               ; Fmax    ; Achieved with Hyper-Retiming ; Achieved with Hyper-Pipelining ; Achieved with Hyper-Optimization ; Restricted Fmax ;
++--------------------------+---------+------------------------------+--------------------------------+----------------------------------+-----------------+
+; pll_inst|iopll_0_outclk0 ; 159 MHz ; 159 MHz                      ; 159 MHz                        ; 159 MHz                          ; 159 MHz         ;
++--------------------------+---------+------------------------------+--------------------------------+----------------------------------+-----------------+
+Fast Forward Compilation enabled: Post-place & route results are analyzed to provide step-by-step recommendations for suggested RTL changes and show the estimated performance improvement from making these changes
+- Fmax/Slack: Estimated performance from retiming existing registers in the design
+- Relationship: Timing relationship between launch and latch clock edge
+- Achieved with Hyper-Retiming: Estimated performance from analyzing optimizations to remove restrictions that prevent registers from retiming
+- Achieved with Hyper-Pipelining: Estimated performance from analyzing optimizations to add new registers to the design to pipeline paths better
+- Achieved with Hyper-Optimization: Estimated performance from analyzing optimizations to further improve the design
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clock Worst-Case Slack Summary                                                                                                                           ;
++--------------------------+----------------------------+------------------------------+--------------------------------+----------------------------------+
+; Clock Name               ; Slack                      ; Achieved with Hyper-Retiming ; Achieved with Hyper-Pipelining ; Achieved with Hyper-Optimization ;
++--------------------------+----------------------------+------------------------------+--------------------------------+----------------------------------+
+; pll_inst|iopll_0_outclk0 ; 0.395 (6.666 Relationship) ; 0.395 (6.666 Relationship)   ; 0.395 (6.666 Relationship)     ; 0.395 (6.666 Relationship)       ;
++--------------------------+----------------------------+------------------------------+--------------------------------+----------------------------------+
+Fast Forward Compilation enabled: Post-place & route results are analyzed to provide step-by-step recommendations for suggested RTL changes and show the estimated performance improvement from making these changes
+- Fmax/Slack: Estimated performance from retiming existing registers in the design
+- Relationship: Timing relationship between launch and latch clock edge
+- Achieved with Hyper-Retiming: Estimated performance from analyzing optimizations to remove restrictions that prevent registers from retiming
+- Achieved with Hyper-Pipelining: Estimated performance from analyzing optimizations to add new registers to the design to pipeline paths better
+- Achieved with Hyper-Optimization: Estimated performance from analyzing optimizations to further improve the design
+
+
++------------------------------------------------------------------------------------------------------------------------+
+; Fast Forward Summary for Clock Domain pll_inst|iopll_0_outclk0                                                         ;
++--------------------+-----------------------------------------------------------+----------------+-------+--------------+
+; Step               ; Fast Forward Optimizations Analyzed                       ; Estimated Fmax ; Slack ; Relationship ;
++--------------------+-----------------------------------------------------------+----------------+-------+--------------+
+; Base Performance   ; None                                                      ; 159 MHz        ; 0.395 ; 6.666        ;
+; Fast Forward Limit ; Meets timing requirements: No further analysis performed. ; --             ; --    ; --           ;
++--------------------+-----------------------------------------------------------+----------------+-------+--------------+
+
+
+Critical Chain for Base Result
+===============================================================================
++--------------------------------------------------------------------+
+; Critical Chain for Base Result                                     ;
++--------------------------------------------------------------------+
+; Critical Chain for Base Result                                     ;
++--------------------------------------------------------------------+
+; See 'Retiming Limit Details' results in Fitter Retime Stage folder ;
++--------------------------------------------------------------------+
+
+
+
+Meets timing requirements: No further analysis performed.
+===============================================================================
++-----------------------------------------------------------+
+; Optimizations Analyzed (Cumulative)                       ;
++-----------------------------------------------------------+
+; Optimizations Analyzed (Cumulative)                       ;
++-----------------------------------------------------------+
+; Meets timing requirements: No further analysis performed. ;
++-----------------------------------------------------------+
+
+
+
++----------------------+
+; Fastforward Messages ;
++----------------------+
+Can't read Quartus Prime message file C:/Users/Lytn04/Desktop/GHRD/qdb/_compiler/golden_top/_flat/26.1.0/legacy/1/golden_top.fit.fastforward.header.qmsgdb.
+Make sure the file exists and is up to date, and you have permission to read and write the file.
+Info (16677): Loading routed database.
+Info (16734): Loading "routed" snapshot for partition "root_partition".
+Info (16734): Loading "routed" snapshot for partition "auto_fab_0".
+Info (16678): Successfully loaded routed database: elapsed time is 00:00:03.
+Info (16303): High Performance Effort with Maximum Placement Effort optimization mode selected -- timing performance will be prioritized at the potential cost of increased compilation time
+Info (24604): Global preservation of unused transceiver channels is enabled. All unused transceiver channels will be preserved.
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '100'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '100'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (19539): Reading the HDL-embedded SDC files elapsed 00:00:00.
+Info (332104): Reading SDC File: 'ip/pll/altera_iopll_2110/synth/pll_altera_iopll_2110_7y7mg2y.sdc'
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (332104): Reading SDC File: 'ghrd_timing.sdc'
+Warning (332049): Ignored create_clock at ghrd_timing.sdc(10): Incorrect assignment for clock. Source node: CLOCK2_50 already has one or more clocks assigned to it. Use the -add option to assign multiple clocks to this node. Clock was not created or updated. File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 10
+    Info (332050): create_clock -name MAIN_CLOCK -period 20 [get_ports CLOCK2_50] File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 10
+Warning (332174): Ignored filter at ghrd_timing.sdc(11): DDR4_REFCLK_p could not be matched with a port File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 11
+Warning (332049): Ignored create_clock at ghrd_timing.sdc(11): The <targets> positional collection with value { [get_ports {DDR4_REFCLK_p}] } contains zero objects. File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 11
+    Info (332050): create_clock -name EMIF_REF_CLOCK -period "166.6666MHz" [get_ports DDR4_REFCLK_p] File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 11
+Warning (19049): The derive_pll_clocks command is not supported in this family.
+    Info (19050): This command is deprecated because all PLL clocks are automatically generated by the SDC files generated alongside the PLL IP. No user action is required.
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Warning (332174): Ignored filter at ghrd_timing.sdc(24): CPU_RESET_n could not be matched with a port File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 24
+Warning (332049): Ignored set_false_path at ghrd_timing.sdc(24): The -from collection with value { [get_ports {CPU_RESET_n}] } contains zero objects. File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 24
+    Info (332050): set_false_path -from [get_ports {CPU_RESET_n}] File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 24
+Warning (332174): Ignored filter at jtag.sdc(49): altera_reserved_tck could not be matched with a port File: C:/Users/Lytn04/Desktop/GHRD/jtag.sdc Line: 49
+Warning (332049): Ignored create_clock at jtag.sdc(49): The <targets> positional collection with value { [get_ports {altera_reserved_tck}] } contains zero objects. File: C:/Users/Lytn04/Desktop/GHRD/jtag.sdc Line: 49
+    Info (332050): create_clock -name {altera_reserved_tck} -period $jtag_33Mhz_t_period [get_ports {altera_reserved_tck}]  File: C:/Users/Lytn04/Desktop/GHRD/jtag.sdc Line: 49
+Warning (332049): Ignored set_clock_groups at jtag.sdc(50): The -group collection with value { altera_reserved_tck } could not match any objects of the following types: ( clk ). File: C:/Users/Lytn04/Desktop/GHRD/jtag.sdc Line: 50
+    Info (332050): set_clock_groups -asynchronous -group {altera_reserved_tck}  File: C:/Users/Lytn04/Desktop/GHRD/jtag.sdc Line: 50
+Warning (332049): Ignored set_clock_groups at jtag.sdc(50): Argument -group is not an object ID. File: C:/Users/Lytn04/Desktop/GHRD/jtag.sdc Line: 50
+Warning (332174): Ignored filter at jtag.sdc(53): altera_reserved_tdo could not be matched with a port File: C:/Users/Lytn04/Desktop/GHRD/jtag.sdc Line: 53
+Warning (332049): Ignored set_max_delay at jtag.sdc(53): The -to collection with value { [get_ports { altera_reserved_tdo }] } contains zero objects. File: C:/Users/Lytn04/Desktop/GHRD/jtag.sdc Line: 53
+    Info (332050): set_max_delay -to [get_ports { altera_reserved_tdo } ] 0  File: C:/Users/Lytn04/Desktop/GHRD/jtag.sdc Line: 53
+Warning (332049): Ignored set_false_path at ghrd_timing.sdc(35): The -from collection with value { fpga_reset_n_debounced } could not match any objects of the following types: ( clk kpr reg port pin cell partition ). File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 35
+    Info (332050): set_false_path -from fpga_reset_n_debounced \
+    -to {soc_inst|rst_controller_*|altera_reset_synchronizer_int_chain[1]} File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 35
+Warning (332049): Ignored set_false_path at ghrd_timing.sdc(35): Argument -from is not an object ID. File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 35
+Warning (332174): Ignored filter at ghrd_timing.sdc(38): *bist_state* could not be matched with a register File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 38
+Warning (332174): Ignored filter at ghrd_timing.sdc(38): *u_aes_tweak_gen* could not be matched with a register File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 38
+Warning (332049): Ignored set_false_path at ghrd_timing.sdc(38): The -from collection with value { [get_registers {*bist_state*}] } contains zero objects. File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 38
+    Info (332050): set_false_path -from [get_registers {*bist_state*}] -to [get_registers {*u_aes_tweak_gen*}] File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 38
+Warning (332049): Ignored set_false_path at ghrd_timing.sdc(38): The -to collection with value { [get_registers {*u_aes_tweak_gen*}] } contains zero objects. File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 38
+Warning (332049): Ignored set_clock_groups at ghrd_timing.sdc(40): The -group collection with value { MAIN_CLOCK } could not match any objects of the following types: ( clk ). File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 40
+    Info (332050): set_clock_groups -asynchronous \
+    -group {MAIN_CLOCK} \
+    -group {pll_inst|*|outclk_0} \
+    -group {EMIF_REF_CLOCK} File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 40
+Warning (332049): Ignored set_clock_groups at ghrd_timing.sdc(40): Argument -group is not an object ID. File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 40
+Warning (332049): Ignored set_clock_groups at ghrd_timing.sdc(40): The -group collection with value { pll_inst|*|outclk_0 } could not match any objects of the following types: ( clk ). File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 40
+Warning (332049): Ignored set_clock_groups at ghrd_timing.sdc(40): Argument -group is not an object ID. File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 40
+Warning (332049): Ignored set_clock_groups at ghrd_timing.sdc(40): The -group collection with value { EMIF_REF_CLOCK } could not match any objects of the following types: ( clk ). File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 40
+Warning (332049): Ignored set_clock_groups at ghrd_timing.sdc(40): Argument -group is not an object ID. File: C:/Users/Lytn04/Desktop/GHRD/ghrd_timing.sdc Line: 40
+Info (18794): Reading SDC File: 'jtag_subsys/ip/jtag_subsys/hps_f2sdram/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|subsys_periph|rst_controller'
+Info (18794): Reading SDC File: 'jtag_subsys/ip/jtag_subsys/hps_f2sdram/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|subsys_periph|rst_controller_001'
+Info (18794): Reading SDC File: 'jtag_subsys/ip/jtag_subsys/hps_f2sdram/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|rst_controller'
+Info (18794): Reading SDC File: 'jtag_subsys/ip/jtag_subsys/hps_f2sdram/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|rst_controller_001'
+Info (332104): Reading SDC File: 'ip/qsys_top/user_rst_clkgate_0/intel_user_rst_clkgate_101/synth/intel_user_rst_clkgate_agilex.sdc'
+Info (18794): Reading SDC File: 'hps_subsys/ip/hps_subsys/agilex_hps/intel_sundancemesa_hps_100/synth/agilex_hps_intel_sundancemesa_hps_100_672uiai.sdc' for instance: 'soc_inst|subsys_hps|agilex_hps|intel_agilex_5_soc_inst|sm_hps'
+Info (18794): Reading SDC File: 'jtag_subsys/ip/jtag_subsys/hps_m/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|subsys_periph|rst_controller'
+Info (18794): Reading SDC File: 'jtag_subsys/ip/jtag_subsys/hps_m/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|subsys_periph|rst_controller_001'
+Info (18794): Reading SDC File: 'jtag_subsys/ip/jtag_subsys/hps_m/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|rst_controller'
+Info (18794): Reading SDC File: 'jtag_subsys/ip/jtag_subsys/hps_m/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|rst_controller_001'
+Info (18794): Reading SDC File: 'jtag_subsys/ip/jtag_subsys/fpga_m/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|subsys_periph|rst_controller'
+Info (18794): Reading SDC File: 'jtag_subsys/ip/jtag_subsys/fpga_m/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|subsys_periph|rst_controller_001'
+Info (18794): Reading SDC File: 'jtag_subsys/ip/jtag_subsys/fpga_m/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|rst_controller'
+Info (18794): Reading SDC File: 'jtag_subsys/ip/jtag_subsys/fpga_m/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|rst_controller_001'
+Info (18794): Reading SDC File: 'qsys_top/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|subsys_periph|rst_controller'
+Info (18794): Reading SDC File: 'qsys_top/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|subsys_periph|rst_controller_001'
+Info (18794): Reading SDC File: 'qsys_top/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|rst_controller'
+Info (18794): Reading SDC File: 'qsys_top/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|rst_controller_001'
+Info (18794): Reading SDC File: 'peripheral_subsys/peripheral_subsys/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|subsys_periph|rst_controller'
+Info (18794): Reading SDC File: 'peripheral_subsys/peripheral_subsys/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|subsys_periph|rst_controller_001'
+Info (18794): Reading SDC File: 'peripheral_subsys/peripheral_subsys/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|rst_controller'
+Info (18794): Reading SDC File: 'peripheral_subsys/peripheral_subsys/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|rst_controller_001'
+Info (18794): Reading SDC File: 'hps_subsys/ip/qsys_top/emif_io96b_hps/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/synth/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|subsys_periph|rst_controller'
+Info (18794): Reading SDC File: 'hps_subsys/ip/qsys_top/emif_io96b_hps/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/synth/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|subsys_periph|rst_controller_001'
+Info (18794): Reading SDC File: 'hps_subsys/ip/qsys_top/emif_io96b_hps/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/synth/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|rst_controller'
+Info (18794): Reading SDC File: 'hps_subsys/ip/qsys_top/emif_io96b_hps/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/synth/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/altera_reset_controller_1924/synth/altera_reset_controller.sdc' for instance: 'soc_inst|rst_controller_001'
+Info (332104): Reading SDC File: 'hps_subsys/ip/qsys_top/emif_io96b_hps/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/synth/ip/emif_io96b_hps_emif_io96b_hps_420_dyxenzq/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4/emif_io96b_lpddr4_420/synth/emif_io96b_hps_emif_io96b_hps_420_dyxenzq_emif_0_lpddr4_emif_io96b_lpddr4_420_cy5n3cq.sdc'
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (19449): Reading SDC files elapsed 00:00:03.
+Info (332097): The following timing edges are non-unate.  The Timing Analyzer will assume pos-unate behavior for these edges in the clock network.
+    Info (332098): Cell: soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_MEM_DQS_T_0_out[0].obuf  from: i  to: o
+    Info (332098): Cell: soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_MEM_DQS_T_0_out[1].obuf  from: i  to: o
+    Info (332098): Cell: soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_MEM_DQS_T_0_out[2].obuf  from: i  to: o
+    Info (332098): Cell: soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4|emif_arch_top|arch_emif_0.arch0_1ch_per_io.arch_0|wrapper_bufs_mem|g_MEM_DQS_T_0_out[3].obuf  from: i  to: o
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332152): Existing clock uncertainty assignments were detected. They will take precedence over the derive_clock_uncertainty command
+Info (332129): Detected timing requirements -- optimizing circuit to achieve only the specified requirements
+Info (332111): Found 35 clocks
+    Info (332111):   Period   Clock Name
+    Info (332111): ======== ============
+    Info (332111):    2.500 fpga_tpiu_clkin
+    Info (332111):   10.000 internal_clk
+    Info (332111):   20.000 pll_inst|iopll_0_m_cnt_clk
+    Info (332111):   20.000 pll_inst|iopll_0_n_cnt_clk
+    Info (332111):    6.666 pll_inst|iopll_0_outclk0
+    Info (332111):   20.000 pll_inst|iopll_0_refclk
+    Info (332111):   20.000 pll_inst|iopll_0|tennm_ph2_iopll|ref_clk0
+    Info (332111):    1.500 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_c0_cntr_0
+    Info (332111):    6.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_c1_cntr_0
+    Info (332111):   10.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_lane_0_byte_rx_gated
+    Info (332111):   10.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_lane_0_rxclk_gated
+    Info (332111):   10.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_lane_1_byte_rx_gated
+    Info (332111):   10.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_lane_1_rxclk_gated
+    Info (332111):   10.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_lane_2_byte_rx_gated
+    Info (332111):   10.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_lane_2_rxclk_gated
+    Info (332111):   10.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_lane_3_byte_rx_gated
+    Info (332111):   10.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_lane_3_rxclk_gated
+    Info (332111):   10.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_lane_4_byte_rx_gated
+    Info (332111):   10.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_lane_4_rxclk_gated
+    Info (332111):   10.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_lane_5_byte_rx_gated
+    Info (332111):   10.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_lane_5_rxclk_gated
+    Info (332111):    0.750 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_LPDDR4A_DQS[0]_in
+    Info (332111):    0.750 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_LPDDR4A_DQS[0]_nff
+    Info (332111):    0.750 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_LPDDR4A_DQS[1]_in
+    Info (332111):    0.750 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_LPDDR4A_DQS[1]_nff
+    Info (332111):    0.750 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_LPDDR4A_DQS[2]_in
+    Info (332111):    0.750 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_LPDDR4A_DQS[2]_nff
+    Info (332111):    0.750 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_LPDDR4A_DQS[3]_in
+    Info (332111):    0.750 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_LPDDR4A_DQS[3]_nff
+    Info (332111):    1.500 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_phy_clk_0
+    Info (332111):    6.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_phy_clk_sync_0
+    Info (332111):    6.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_pll_ncntr
+    Info (332111):    6.000 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_ref_clock
+    Info (332111):    0.750 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_vco_base_0
+    Info (332111):    0.750 soc_inst|subsys_hps|emif_hps|emif_io96b_hps|emif_0_lpddr4|emif_0_lpddr4_0_vco_clk_periph_0
+Info (18747): Starting Fast Forward Timing Closure Recommendations analysis.
+Info (19245): Unable to provide further Fast Forward analysis of the design due to retiming restrictions (RTL or timing constraints).
+Info (18748): Completed Fast Forward Timing Closure Recommendations analysis.
+Info (18821): Fitter Hyper-Retimer operations ending: elapsed time is 00:00:02
+
+

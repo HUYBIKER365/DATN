@@ -1,0 +1,73 @@
+--altdpram ACF_BLOCK_RAM_AND_MLAB_EQUIVALENT_PAUSED_READ_CAPABILITIES="CARE" CBX_DECLARE_ALL_CONNECTED_PORTS="OFF" DEVICE_FAMILY="Agilex 5" INDATA_ACLR="OFF" INDATA_REG="INCLOCK" NUMWORDS=8 OUTDATA_ACLR="OFF" OUTDATA_REG="UNREGISTERED" RAM_BLOCK_TYPE="MLAB" RDADDRESS_ACLR="OFF" RDADDRESS_REG="OUTCLOCK" RDCONTROL_ACLR="OFF" RDCONTROL_REG="UNREGISTERED" WIDTH=1 WIDTHAD=3 WRADDRESS_ACLR="OFF" WRADDRESS_REG="INCLOCK" WRCONTROL_ACLR="OFF" WRCONTROL_REG="INCLOCK" data inclock outclock rdaddress wraddress wren CARRY_CHAIN="MANUAL" CYCLONEII_M4K_COMPATIBILITY="ON" LOW_POWER_MODE="AUTO"
+--VERSION_BEGIN 26.1 cbx_altdpram 2026:07:25:08:17:06:SC cbx_altera_syncram 2026:07:25:08:17:06:SC cbx_altera_syncram_ltm 2026:07:25:08:17:06:SC cbx_altera_syncram_nd_impl 2026:07:25:08:17:06:SC cbx_altsyncram 2026:07:25:08:17:05:SC cbx_libertymesa 2026:07:25:08:17:05:SC cbx_lpm_add_sub 2026:07:25:08:17:06:SC cbx_lpm_compare 2026:07:25:08:17:05:SC cbx_lpm_decode 2026:07:25:08:17:05:SC cbx_lpm_mux 2026:07:25:08:17:05:SC cbx_mgl 2026:07:25:08:17:10:SC cbx_nadder 2026:07:25:08:17:05:SC cbx_stratix 2026:07:25:08:17:05:SC cbx_stratixii 2026:07:25:08:17:06:SC cbx_stratixiii 2026:07:25:08:17:06:SC cbx_stratixv 2026:07:25:08:17:06:SC cbx_util_mgl 2026:07:25:08:17:06:SC  VERSION_END
+
+
+-- Copyright (C) 2026  Altera Corporation. All rights reserved.
+--  Your use of Altera Corporation's design tools, logic functions 
+--  and other software and tools, and any partner logic 
+--  functions, and any output files from any of the foregoing 
+--  (including device programming or simulation files), and any 
+--  associated documentation or information are expressly subject 
+--  to the terms and conditions of the Altera Program License 
+--  Subscription Agreement, the Altera Quartus Prime License Agreement,
+--  the Altera IP License Agreement, or other applicable license
+--  agreement, including, without limitation, that your use is for
+--  the sole purpose of programming logic devices manufactured by
+--  Altera and sold by Altera or its authorized distributors.  Please
+--  refer to the Altera Software License Subscription Agreements 
+--  on the Quartus Prime software download page.
+
+
+FUNCTION tennm_mlab_cell (clk0, clk1, clr, ena0, ena1, ena2, portaaddr[address_width-1..0], portabyteenamasks[byte_enable_mask_width-1..0], portadatain[data_width-1..0], portbaddr[address_width-1..0])
+WITH ( address_width = 1, byte_enable_mask_width = 2, data_width = 1, first_address, first_bit_number, init_file, last_address, logical_ram_depth, logical_ram_name, logical_ram_width, mem_init0, mixed_port_feed_through_mode, port_b_data_out_clear, port_b_data_out_clock)
+RETURNS ( portbdataout[data_width-1..0]);
+
+--synthesis_resources = MLAB 1 reg 3 
+SUBDESIGN dpram_1ccm1
+( 
+	data[0..0]	:	input;
+	inclock	:	input;
+	outclock	:	input;
+	q[0..0]	:	output;
+	rdaddress[2..0]	:	input;
+	wraddress[2..0]	:	input;
+	wren	:	input;
+) 
+VARIABLE 
+	lutrama0 : tennm_mlab_cell
+		WITH (
+			address_width = 3,
+			data_width = 1,
+			first_address = 0,
+			first_bit_number = 0,
+			last_address = 7,
+			logical_ram_depth = 8,
+			logical_ram_name = "ALTDPRAM_INSTANCE",
+			logical_ram_width = 1,
+			mixed_port_feed_through_mode = "dont care"
+		);
+	rdaddr_reg[2..0] : dffe;
+	datain_wire[0..0]	: WIRE;
+	dataout_latch[0..0]	: WIRE;
+	dataout_wire[0..0]	: WIRE;
+	rdaddr_wire[2..0]	: WIRE;
+	wr_en	: WIRE;
+	wraddr_wire[2..0]	: WIRE;
+
+BEGIN 
+	lutrama[0..0].clk0 = inclock;
+	lutrama[0..0].ena0 = wr_en;
+	lutrama[0].portaaddr[2..0] = wraddr_wire[2..0];
+	lutrama[0].portadatain[0..0] = datain_wire[0..0];
+	lutrama[0].portbaddr[2..0] = rdaddr_wire[2..0];
+	rdaddr_reg[].clk = outclock;
+	rdaddr_reg[].d = rdaddress[];
+	datain_wire[] = data[];
+	dataout_latch[] = dataout_wire[];
+	dataout_wire[] = lutrama[0..0].portbdataout[];
+	q[] = dataout_latch[];
+	rdaddr_wire[] = rdaddr_reg[].q;
+	wr_en = wren;
+	wraddr_wire[] = wraddress[];
+END;
+--VALID FILE

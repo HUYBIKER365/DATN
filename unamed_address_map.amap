@@ -1,0 +1,144 @@
+<?xml version="1.0" ?>
+<!--Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.-->
+<ipxact:component xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014" xmlns:altera="http://www.altera.com/XMLSchema/IPXact2014/extensions">
+  <ipxact:vendor>Intel Corporation</ipxact:vendor>
+  <ipxact:library>unamed_address_map.amap</ipxact:library>
+  <ipxact:name>unamed_address_map.amap</ipxact:name>
+  <ipxact:version>1.0</ipxact:version>
+  <ipxact:busInterfaces>
+    <ipxact:busInterface>
+      <ipxact:name>subsys_hps.f2sdram_adapter_axi4_sub</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.1"></ipxact:busType>
+      <ipxact:slave></ipxact:slave>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>dma0.mm_read</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.1"></ipxact:busType>
+      <ipxact:master>
+        <ipxact:addressSpaceRef addressSpaceRef="dma0.mm_read">
+          <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
+        </ipxact:addressSpaceRef>
+      </ipxact:master>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>subsys_hps.f2sdram_adapter_axi4_sub</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.1"></ipxact:busType>
+      <ipxact:slave></ipxact:slave>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>dma1.mm_write</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.1"></ipxact:busType>
+      <ipxact:master>
+        <ipxact:addressSpaceRef addressSpaceRef="dma1.mm_write">
+          <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
+        </ipxact:addressSpaceRef>
+      </ipxact:master>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>dma0.csr</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.1"></ipxact:busType>
+      <ipxact:slave></ipxact:slave>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>dma0.descriptor_slave</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.1"></ipxact:busType>
+      <ipxact:slave></ipxact:slave>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>dma1.csr</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.1"></ipxact:busType>
+      <ipxact:slave></ipxact:slave>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>dma1.descriptor_slave</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.1"></ipxact:busType>
+      <ipxact:slave></ipxact:slave>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>lz4.avalon_slave_0</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.1"></ipxact:busType>
+      <ipxact:slave></ipxact:slave>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>subsys_periph.pb_cpu_0_s0</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.1"></ipxact:busType>
+      <ipxact:slave></ipxact:slave>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>subsys_hps.lwhps2fpga</ipxact:name>
+      <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.1"></ipxact:busType>
+      <ipxact:master>
+        <ipxact:addressSpaceRef addressSpaceRef="subsys_hps.lwhps2fpga">
+          <ipxact:baseAddress>0x0002_00a0</ipxact:baseAddress>
+        </ipxact:addressSpaceRef>
+      </ipxact:master>
+    </ipxact:busInterface>
+  </ipxact:busInterfaces>
+  <ipxact:addressSpaces>
+    <ipxact:addressSpace>
+      <ipxact:name>dma0.mm_read</ipxact:name>
+      <ipxact:segments>
+        <ipxact:segment>
+          <ipxact:name>subsys_hps.f2sdram_adapter_axi4_sub</ipxact:name>
+          <ipxact:addressOffset>0x0000_0000_0000_0000</ipxact:addressOffset>
+          <ipxact:range>0x0000_0000_ffff_ffff</ipxact:range>
+        </ipxact:segment>
+      </ipxact:segments>
+    </ipxact:addressSpace>
+    <ipxact:addressSpace>
+      <ipxact:name>dma1.mm_write</ipxact:name>
+      <ipxact:segments>
+        <ipxact:segment>
+          <ipxact:name>subsys_hps.f2sdram_adapter_axi4_sub</ipxact:name>
+          <ipxact:addressOffset>0x0000_0000_0000_0000</ipxact:addressOffset>
+          <ipxact:range>0x0000_0000_ffff_ffff</ipxact:range>
+        </ipxact:segment>
+      </ipxact:segments>
+    </ipxact:addressSpace>
+    <ipxact:addressSpace>
+      <ipxact:name>subsys_hps.lwhps2fpga</ipxact:name>
+      <ipxact:segments>
+        <ipxact:segment>
+          <ipxact:name>dma0.csr</ipxact:name>
+          <ipxact:addressOffset>0x0002_00a0</ipxact:addressOffset>
+          <ipxact:range>0x0002_00bf</ipxact:range>
+        </ipxact:segment>
+        <ipxact:segment>
+          <ipxact:name>dma0.descriptor_slave</ipxact:name>
+          <ipxact:addressOffset>0x0002_0060</ipxact:addressOffset>
+          <ipxact:range>0x0002_007f</ipxact:range>
+        </ipxact:segment>
+        <ipxact:segment>
+          <ipxact:name>dma1.csr</ipxact:name>
+          <ipxact:addressOffset>0x0002_0080</ipxact:addressOffset>
+          <ipxact:range>0x0002_009f</ipxact:range>
+        </ipxact:segment>
+        <ipxact:segment>
+          <ipxact:name>dma1.descriptor_slave</ipxact:name>
+          <ipxact:addressOffset>0x0002_0040</ipxact:addressOffset>
+          <ipxact:range>0x0002_005f</ipxact:range>
+        </ipxact:segment>
+        <ipxact:segment>
+          <ipxact:name>lz4.avalon_slave_0</ipxact:name>
+          <ipxact:addressOffset>0x0002_0000</ipxact:addressOffset>
+          <ipxact:range>0x0002_003f</ipxact:range>
+        </ipxact:segment>
+        <ipxact:segment>
+          <ipxact:name>subsys_periph.pb_cpu_0_s0</ipxact:name>
+          <ipxact:addressOffset>0x0000_0000</ipxact:addressOffset>
+          <ipxact:range>0x0001_ffff</ipxact:range>
+        </ipxact:segment>
+      </ipxact:segments>
+    </ipxact:addressSpace>
+  </ipxact:addressSpaces>
+</ipxact:component>

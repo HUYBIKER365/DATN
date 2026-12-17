@@ -1,0 +1,23 @@
+IP Ports Diff Report for qsys_top_ace5lite_cache_coherency_translator_0
+Sun Aug 16 23:49:50 2026
+Quartus Prime Version 26.1.0 Build 110 03/26/2026 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. IP Information
+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; IP Information                                                                                                                                                                                                                               ;
++----------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; IP Variation Name    ; qsys_top_ace5lite_cache_coherency_translator_0                                                                                                                                                                        ;
+; Prior Version        ; 2.1.1                                                                                                                                                                                                                 ;
+; New Version          ; 2.1.5                                                                                                                                                                                                                 ;
+; New File             ; C:/Users/Lytn04/Desktop/Agilex_5/DE25-Nano_revB_v.1.0.0_ResourcePackage/Demonstration/SoC_FPGA/GHRD/ip/qsys_top/qsys_top_ace5lite_cache_coherency_translator_0/synth/qsys_top_ace5lite_cache_coherency_translator_0.v ;
+; Has Port Differences ; No                                                                                                                                                                                                                    ;
++----------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
